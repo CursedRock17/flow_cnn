@@ -1,0 +1,67 @@
+{
+  "checkpoint_sha256": "50da815d7bfb772e6da7d8291d639410246d6cc27b4dfe6cc7f215f562137f8e",
+  "train": {
+    "mae_xy_mps": [
+      0.08199526369571686,
+      0.1005575880408287
+    ],
+    "rmse_vector_mps": 0.2666776180267334,
+    "p95_vector_error_mps": 0.5320002436637878
+  },
+  "test": {
+    "mae_xy_mps": [
+      0.08766321837902069,
+      0.11294062435626984
+    ],
+    "rmse_vector_mps": 0.31743794679641724,
+    "p95_vector_error_mps": 0.6078978180885315
+  },
+  "train_pairs": 94145,
+  "test_pairs": 19524,
+  "stress_tests": {
+    "Clean": {
+      "mae_xy_mps": [
+        0.08766321837902069,
+        0.11294062435626984
+      ],
+      "rmse_vector_mps": 0.31743794679641724,
+      "p95_vector_error_mps": 0.6078978180885315
+    },
+    "Gaussian \u03c3=5/255": {
+      "mae_xy_mps": [
+        0.11671442538499832,
+        0.16111457347869873
+      ],
+      "rmse_vector_mps": 0.3951588571071625,
+      "p95_vector_error_mps": 0.881035327911377
+    },
+    "Gaussian \u03c3=15/255": {
+      "mae_xy_mps": [
+        0.21785639226436615,
+        0.5034661889076233
+      ],
+      "rmse_vector_mps": 0.856856644153595,
+      "p95_vector_error_mps": 1.9901317358016968
+    },
+    "50% shadow": {
+      "mae_xy_mps": [
+        0.19343030452728271,
+        0.20286107063293457
+      ],
+      "rmse_vector_mps": 0.544457733631134,
+      "p95_vector_error_mps": 1.2272496223449707
+    },
+    "80% shadow": {
+      "mae_xy_mps": [
+        0.2224063128232956,
+        0.23635020852088928
+      ],
+      "rmse_vector_mps": 0.5885579586029053,
+      "p95_vector_error_mps": 1.2806533575057983
+    }
+  },
+  "gif_selection": {
+    "median": "flight-197",
+    "highest-error": "flight-183"
+  }
+}

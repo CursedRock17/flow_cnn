@@ -1,0 +1,6238 @@
+[
+  {
+    "id": "flight-024",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1024,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1580,
+      "poses": 2607,
+      "duration_s": 52.08,
+      "max_height_m": 1.4513196622013957,
+      "max_speed_mps": 0.5371109048781884,
+      "recorded_horizontal_path_m": 9.784112485327373,
+      "within_10m": true,
+      "mean_pixel": 125.66714191678204,
+      "mean_frame_std": 25.191203696639413
+    },
+    "exported": true,
+    "file": "train/flight-024.npz"
+  },
+  {
+    "id": "flight-168",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1168,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1518,
+      "poses": 2504,
+      "duration_s": 50.04,
+      "max_height_m": 0.44920737606998806,
+      "max_speed_mps": 0.5884029762191977,
+      "recorded_horizontal_path_m": 9.863002237141716,
+      "within_10m": true,
+      "mean_pixel": 16.367827283535078,
+      "mean_frame_std": 6.124233049094488
+    },
+    "exported": true,
+    "file": "validation/flight-168.npz"
+  },
+  {
+    "id": "flight-073",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1073,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1208,
+      "poses": 1994,
+      "duration_s": 39.812,
+      "max_height_m": 4.988111877951741,
+      "max_speed_mps": 3.3300014722816482,
+      "recorded_horizontal_path_m": 10.26416625885377,
+      "within_10m": false,
+      "mean_pixel": 121.79512822233289,
+      "mean_frame_std": 21.055346624891396
+    },
+    "exported": true,
+    "file": "train/flight-073.npz"
+  },
+  {
+    "id": "flight-000",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1000,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1061,
+      "poses": 1750,
+      "duration_s": 34.968,
+      "max_height_m": 2.9720042570459593,
+      "max_speed_mps": 3.3200057373999114,
+      "recorded_horizontal_path_m": 10.253510809092695,
+      "within_10m": false,
+      "mean_pixel": 18.23050487636958,
+      "mean_frame_std": 4.992692232777147
+    },
+    "exported": true,
+    "file": "train/flight-000.npz"
+  },
+  {
+    "id": "flight-001",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1001,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 331,
+      "poses": 547,
+      "duration_s": 10.876000000000001,
+      "max_height_m": 3.705634400635809,
+      "max_speed_mps": 0.16084431355906645,
+      "recorded_horizontal_path_m": 0.21754030986609538,
+      "within_10m": true,
+      "mean_pixel": 17.29917774027568,
+      "mean_frame_std": 5.949594038188253
+    },
+    "exported": false
+  },
+  {
+    "id": "flight-002",
+    "height": 3.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1002,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1110,
+      "poses": 1832,
+      "duration_s": 36.6,
+      "max_height_m": 2.9978566475821204,
+      "max_speed_mps": 3.059984815288381,
+      "recorded_horizontal_path_m": 10.289058835811874,
+      "within_10m": false,
+      "mean_pixel": 92.10082743876688,
+      "mean_frame_std": 29.299275919711615
+    },
+    "exported": true,
+    "file": "train/flight-002.npz"
+  },
+  {
+    "id": "flight-003",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1003,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1234,
+      "poses": 2037,
+      "duration_s": 40.684,
+      "max_height_m": 5.00823936167605,
+      "max_speed_mps": 3.2671368859538825,
+      "recorded_horizontal_path_m": 10.45882553733298,
+      "within_10m": false,
+      "mean_pixel": 90.23481164372721,
+      "mean_frame_std": 20.48713344565167
+    },
+    "exported": true,
+    "file": "train/flight-003.npz"
+  },
+  {
+    "id": "flight-004",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1004,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1165,
+      "poses": 1923,
+      "duration_s": 38.403999999999996,
+      "max_height_m": 3.97644522313874,
+      "max_speed_mps": 1.6230449253503576,
+      "recorded_horizontal_path_m": 10.08536207623993,
+      "within_10m": false,
+      "mean_pixel": 126.7418813287956,
+      "mean_frame_std": 26.401960709745573
+    },
+    "exported": false
+  },
+  {
+    "id": "flight-005",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1005,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1360,
+      "poses": 2244,
+      "duration_s": 44.83200000000001,
+      "max_height_m": 1.4256798045929109,
+      "max_speed_mps": 0.7422862561347138,
+      "recorded_horizontal_path_m": 9.834868405855062,
+      "within_10m": true,
+      "mean_pixel": 104.71007762235753,
+      "mean_frame_std": 25.249582414058885
+    },
+    "exported": true,
+    "file": "train/flight-005.npz"
+  },
+  {
+    "id": "flight-006",
+    "height": 3.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1006,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1131,
+      "poses": 1867,
+      "duration_s": 37.288,
+      "max_height_m": 2.950705462990823,
+      "max_speed_mps": 1.6291155898311958,
+      "recorded_horizontal_path_m": 10.147445841897962,
+      "within_10m": false,
+      "mean_pixel": 85.69153727861129,
+      "mean_frame_std": 19.610999851925502
+    },
+    "exported": true,
+    "file": "train/flight-006.npz"
+  },
+  {
+    "id": "flight-007",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1007,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1258,
+      "poses": 2076,
+      "duration_s": 41.476,
+      "max_height_m": 4.972723261229705,
+      "max_speed_mps": 3.0685497994324944,
+      "recorded_horizontal_path_m": 10.39987403474082,
+      "within_10m": false,
+      "mean_pixel": 17.328074347612777,
+      "mean_frame_std": 5.82021679489777
+    },
+    "exported": true,
+    "file": "train/flight-007.npz"
+  },
+  {
+    "id": "flight-008",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1008,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1205,
+      "poses": 1988,
+      "duration_s": 39.728,
+      "max_height_m": 4.968874036476903,
+      "max_speed_mps": 3.27570104178099,
+      "recorded_horizontal_path_m": 10.28298016698028,
+      "within_10m": false,
+      "mean_pixel": 148.74182220079098,
+      "mean_frame_std": 21.747705984230386
+    },
+    "exported": true,
+    "file": "train/flight-008.npz"
+  },
+  {
+    "id": "flight-009",
+    "height": 2.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1009,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1068,
+      "poses": 1763,
+      "duration_s": 35.208,
+      "max_height_m": 2.427636720042849,
+      "max_speed_mps": 1.6240766101172908,
+      "recorded_horizontal_path_m": 9.891381515206778,
+      "within_10m": true,
+      "mean_pixel": 110.76088551724895,
+      "mean_frame_std": 25.290436634399192
+    },
+    "exported": true,
+    "file": "train/flight-009.npz"
+  },
+  {
+    "id": "flight-010",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1010,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1025,
+      "poses": 1690,
+      "duration_s": 33.768,
+      "max_height_m": 0.45101536976070056,
+      "max_speed_mps": 3.2656517351475616,
+      "recorded_horizontal_path_m": 10.428224693492417,
+      "within_10m": false,
+      "mean_pixel": 113.31128882431402,
+      "mean_frame_std": 30.41238259725681
+    },
+    "exported": true,
+    "file": "train/flight-010.npz"
+  },
+  {
+    "id": "flight-011",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1011,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1223,
+      "poses": 2018,
+      "duration_s": 40.308,
+      "max_height_m": 4.971216316234703,
+      "max_speed_mps": 3.0558575255547344,
+      "recorded_horizontal_path_m": 10.355626957421846,
+      "within_10m": false,
+      "mean_pixel": 88.65254337438675,
+      "mean_frame_std": 22.055858332300062
+    },
+    "exported": true,
+    "file": "train/flight-011.npz"
+  },
+  {
+    "id": "flight-012",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1012,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1751,
+      "poses": 2889,
+      "duration_s": 57.751999999999995,
+      "max_height_m": 5.156335393425908,
+      "max_speed_mps": 0.5261646180895722,
+      "recorded_horizontal_path_m": 9.93058965667425,
+      "within_10m": true,
+      "mean_pixel": 90.46586534814926,
+      "mean_frame_std": 21.54071842128567
+    },
+    "exported": true,
+    "file": "train/flight-012.npz"
+  },
+  {
+    "id": "flight-013",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1013,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1222,
+      "poses": 2016,
+      "duration_s": 40.276,
+      "max_height_m": 4.98034011844781,
+      "max_speed_mps": 1.6187927609329402,
+      "recorded_horizontal_path_m": 9.920461718436059,
+      "within_10m": true,
+      "mean_pixel": 19.482580506469926,
+      "mean_frame_std": 5.511316942423693
+    },
+    "exported": true,
+    "file": "train/flight-013.npz"
+  },
+  {
+    "id": "flight-014",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1014,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1212,
+      "poses": 2001,
+      "duration_s": 39.956,
+      "max_height_m": 4.981645358172681,
+      "max_speed_mps": 3.0690679885136607,
+      "recorded_horizontal_path_m": 10.427267442426723,
+      "within_10m": false,
+      "mean_pixel": 124.54203892068894,
+      "mean_frame_std": 28.780158560945114
+    },
+    "exported": true,
+    "file": "train/flight-014.npz"
+  },
+  {
+    "id": "flight-015",
+    "height": 4.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1015,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1148,
+      "poses": 1894,
+      "duration_s": 37.836,
+      "max_height_m": 3.9101329630554464,
+      "max_speed_mps": 1.5955335560435806,
+      "recorded_horizontal_path_m": 9.975201154683873,
+      "within_10m": true,
+      "mean_pixel": 126.1614082150343,
+      "mean_frame_std": 27.369383168297727
+    },
+    "exported": true,
+    "file": "train/flight-015.npz"
+  },
+  {
+    "id": "flight-016",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1016,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1036,
+      "poses": 1708,
+      "duration_s": 34.128,
+      "max_height_m": 1.4276210342332878,
+      "max_speed_mps": 3.2652830875088608,
+      "recorded_horizontal_path_m": 10.291615967229792,
+      "within_10m": false,
+      "mean_pixel": 88.5082392747798,
+      "mean_frame_std": 19.909293793927684
+    },
+    "exported": true,
+    "file": "train/flight-016.npz"
+  },
+  {
+    "id": "flight-017",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1017,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1641,
+      "poses": 2708,
+      "duration_s": 54.11600000000001,
+      "max_height_m": 2.490440765480228,
+      "max_speed_mps": 0.5283532370228269,
+      "recorded_horizontal_path_m": 9.91467382142893,
+      "within_10m": true,
+      "mean_pixel": 127.78836027955515,
+      "mean_frame_std": 26.19275969401191
+    },
+    "exported": true,
+    "file": "train/flight-017.npz"
+  },
+  {
+    "id": "flight-018",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1018,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1410,
+      "poses": 2327,
+      "duration_s": 46.480000000000004,
+      "max_height_m": 2.975589856632352,
+      "max_speed_mps": 0.7411279699612259,
+      "recorded_horizontal_path_m": 10.091588024783803,
+      "within_10m": false,
+      "mean_pixel": 87.40173772717199,
+      "mean_frame_std": 21.309139216256643
+    },
+    "exported": true,
+    "file": "train/flight-018.npz"
+  },
+  {
+    "id": "flight-019",
+    "height": 1.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1019,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1040,
+      "poses": 1716,
+      "duration_s": 34.26,
+      "max_height_m": 1.4460241284583728,
+      "max_speed_mps": 3.0580638879193502,
+      "recorded_horizontal_path_m": 10.210640720712174,
+      "within_10m": false,
+      "mean_pixel": 18.282152146559497,
+      "mean_frame_std": 5.607224247127768
+    },
+    "exported": true,
+    "file": "train/flight-019.npz"
+  },
+  {
+    "id": "flight-020",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1020,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1149,
+      "poses": 1895,
+      "duration_s": 37.86,
+      "max_height_m": 2.9786345128739726,
+      "max_speed_mps": 1.590061362618066,
+      "recorded_horizontal_path_m": 10.01728441926859,
+      "within_10m": false,
+      "mean_pixel": 18.25980897111619,
+      "mean_frame_std": 5.1237943185015125
+    },
+    "exported": true,
+    "file": "train/flight-020.npz"
+  },
+  {
+    "id": "flight-021",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1021,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1003,
+      "poses": 1656,
+      "duration_s": 33.056000000000004,
+      "max_height_m": 0.9473948665134445,
+      "max_speed_mps": 3.259976286692568,
+      "recorded_horizontal_path_m": 10.286301828748863,
+      "within_10m": false,
+      "mean_pixel": 141.0988844988472,
+      "mean_frame_std": 26.883919888297292
+    },
+    "exported": true,
+    "file": "train/flight-021.npz"
+  },
+  {
+    "id": "flight-022",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1022,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1581,
+      "poses": 2606,
+      "duration_s": 52.116,
+      "max_height_m": 1.4418587134124057,
+      "max_speed_mps": 0.518850208087213,
+      "recorded_horizontal_path_m": 9.84402646179865,
+      "within_10m": true,
+      "mean_pixel": 18.91584097411646,
+      "mean_frame_std": 5.40573163864304
+    },
+    "exported": true,
+    "file": "train/flight-022.npz"
+  },
+  {
+    "id": "flight-023",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1023,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1460,
+      "poses": 2410,
+      "duration_s": 48.135999999999996,
+      "max_height_m": 3.9094192314127785,
+      "max_speed_mps": 0.7418362976510433,
+      "recorded_horizontal_path_m": 9.908180299242026,
+      "within_10m": true,
+      "mean_pixel": 18.208943740635704,
+      "mean_frame_std": 5.788224678635698
+    },
+    "exported": true,
+    "file": "train/flight-023.npz"
+  },
+  {
+    "id": "flight-025",
+    "height": 2.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1025,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1048,
+      "poses": 1731,
+      "duration_s": 34.552,
+      "max_height_m": 2.5314242007818257,
+      "max_speed_mps": 1.616372878554189,
+      "recorded_horizontal_path_m": 9.869379260731996,
+      "within_10m": true,
+      "mean_pixel": 88.15467799528865,
+      "mean_frame_std": 20.167611404368362
+    },
+    "exported": true,
+    "file": "train/flight-025.npz"
+  },
+  {
+    "id": "flight-026",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1026,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1171,
+      "poses": 1932,
+      "duration_s": 38.592,
+      "max_height_m": 3.975538449664487,
+      "max_speed_mps": 1.6014767223139823,
+      "recorded_horizontal_path_m": 9.936671050897093,
+      "within_10m": true,
+      "mean_pixel": 91.83769589626921,
+      "mean_frame_std": 19.092311550119696
+    },
+    "exported": true,
+    "file": "train/flight-026.npz"
+  },
+  {
+    "id": "flight-027",
+    "height": 0.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1027,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1018,
+      "poses": 1679,
+      "duration_s": 33.532000000000004,
+      "max_height_m": 0.4671388488298919,
+      "max_speed_mps": 3.0584860854682283,
+      "recorded_horizontal_path_m": 10.115216666523775,
+      "within_10m": false,
+      "mean_pixel": 16.05003012186886,
+      "mean_frame_std": 6.107475945160973
+    },
+    "exported": true,
+    "file": "train/flight-027.npz"
+  },
+  {
+    "id": "flight-028",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1028,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1309,
+      "poses": 2159,
+      "duration_s": 43.136,
+      "max_height_m": 0.44859416502840593,
+      "max_speed_mps": 0.7476737064041549,
+      "recorded_horizontal_path_m": 9.778670794638977,
+      "within_10m": true,
+      "mean_pixel": 111.58280414438502,
+      "mean_frame_std": 30.923265048901172
+    },
+    "exported": true,
+    "file": "train/flight-028.npz"
+  },
+  {
+    "id": "flight-029",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1029,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1034,
+      "poses": 1707,
+      "duration_s": 34.072,
+      "max_height_m": 1.4375690153136016,
+      "max_speed_mps": 3.2899385890143695,
+      "recorded_horizontal_path_m": 10.369658404039093,
+      "within_10m": false,
+      "mean_pixel": 143.18309012141864,
+      "mean_frame_std": 27.22135599897332
+    },
+    "exported": true,
+    "file": "train/flight-029.npz"
+  },
+  {
+    "id": "flight-030",
+    "height": 1.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1030,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1023,
+      "poses": 1688,
+      "duration_s": 33.708,
+      "max_height_m": 1.7218072754125235,
+      "max_speed_mps": 1.622503873103984,
+      "recorded_horizontal_path_m": 9.99561535596977,
+      "within_10m": true,
+      "mean_pixel": 127.41887825138991,
+      "mean_frame_std": 27.724449166329556
+    },
+    "exported": true,
+    "file": "train/flight-030.npz"
+  },
+  {
+    "id": "flight-031",
+    "height": 2.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1031,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1053,
+      "poses": 1737,
+      "duration_s": 34.696000000000005,
+      "max_height_m": 2.4967770474354465,
+      "max_speed_mps": 1.6352979772228486,
+      "recorded_horizontal_path_m": 10.073376741175597,
+      "within_10m": false,
+      "mean_pixel": 18.220973696803775,
+      "mean_frame_std": 5.351651566722473
+    },
+    "exported": true,
+    "file": "train/flight-031.npz"
+  },
+  {
+    "id": "flight-032",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1032,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 968,
+      "poses": 1598,
+      "duration_s": 31.896,
+      "max_height_m": 1.5078219583142145,
+      "max_speed_mps": 1.6254473625777777,
+      "recorded_horizontal_path_m": 9.959526037544387,
+      "within_10m": true,
+      "mean_pixel": 144.86084564461197,
+      "mean_frame_std": 24.079425027350872
+    },
+    "exported": true,
+    "file": "train/flight-032.npz"
+  },
+  {
+    "id": "flight-033",
+    "height": 3.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1033,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1041,
+      "poses": 1718,
+      "duration_s": 34.292,
+      "max_height_m": 3.051723951406736,
+      "max_speed_mps": 3.0609986654663133,
+      "recorded_horizontal_path_m": 10.186721100971328,
+      "within_10m": false,
+      "mean_pixel": 18.441203151266812,
+      "mean_frame_std": 4.926368361360456
+    },
+    "exported": true,
+    "file": "train/flight-033.npz"
+  },
+  {
+    "id": "flight-034",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1034,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1476,
+      "poses": 2436,
+      "duration_s": 48.644,
+      "max_height_m": 4.910423066313599,
+      "max_speed_mps": 0.7572170364808242,
+      "recorded_horizontal_path_m": 9.971188436245875,
+      "within_10m": true,
+      "mean_pixel": 104.37747117949695,
+      "mean_frame_std": 27.393235877557085
+    },
+    "exported": true,
+    "file": "train/flight-034.npz"
+  },
+  {
+    "id": "flight-035",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1035,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1049,
+      "poses": 1730,
+      "duration_s": 34.568000000000005,
+      "max_height_m": 2.541105911198479,
+      "max_speed_mps": 3.2535660720638466,
+      "recorded_horizontal_path_m": 10.254855944137093,
+      "within_10m": false,
+      "mean_pixel": 142.54457556303623,
+      "mean_frame_std": 23.71371927438239
+    },
+    "exported": true,
+    "file": "train/flight-035.npz"
+  },
+  {
+    "id": "flight-036",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1036,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 991,
+      "poses": 1636,
+      "duration_s": 32.656000000000006,
+      "max_height_m": 0.5083146264968027,
+      "max_speed_mps": 1.6360447539764553,
+      "recorded_horizontal_path_m": 9.949981658127632,
+      "within_10m": true,
+      "mean_pixel": 17.851927355969348,
+      "mean_frame_std": 6.694228100065814
+    },
+    "exported": true,
+    "file": "train/flight-036.npz"
+  },
+  {
+    "id": "flight-037",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1037,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1219,
+      "poses": 2011,
+      "duration_s": 40.176,
+      "max_height_m": 4.962641016392084,
+      "max_speed_mps": 1.6309797845306417,
+      "recorded_horizontal_path_m": 10.173580996479725,
+      "within_10m": false,
+      "mean_pixel": 144.97954826574036,
+      "mean_frame_std": 20.875038792507958
+    },
+    "exported": true,
+    "file": "train/flight-037.npz"
+  },
+  {
+    "id": "flight-038",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1038,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1232,
+      "poses": 2033,
+      "duration_s": 40.616,
+      "max_height_m": 5.012375148079975,
+      "max_speed_mps": 1.5950926215662036,
+      "recorded_horizontal_path_m": 10.027873778216945,
+      "within_10m": false,
+      "mean_pixel": 87.9436393836876,
+      "mean_frame_std": 20.297978769043937
+    },
+    "exported": true,
+    "file": "train/flight-038.npz"
+  },
+  {
+    "id": "flight-039",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1039,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1755,
+      "poses": 2897,
+      "duration_s": 57.876000000000005,
+      "max_height_m": 4.997021682348324,
+      "max_speed_mps": 0.5244093613548453,
+      "recorded_horizontal_path_m": 9.848027477466257,
+      "within_10m": true,
+      "mean_pixel": 113.45644461694266,
+      "mean_frame_std": 28.35284295940917
+    },
+    "exported": true,
+    "file": "train/flight-039.npz"
+  },
+  {
+    "id": "flight-040",
+    "height": 1.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1040,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1039,
+      "poses": 1714,
+      "duration_s": 34.232,
+      "max_height_m": 1.4453842229926404,
+      "max_speed_mps": 1.6190893237485313,
+      "recorded_horizontal_path_m": 9.99687164677638,
+      "within_10m": true,
+      "mean_pixel": 114.40031284776528,
+      "mean_frame_std": 25.465677645050093
+    },
+    "exported": true,
+    "file": "train/flight-040.npz"
+  },
+  {
+    "id": "flight-041",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1041,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1118,
+      "poses": 1845,
+      "duration_s": 36.84,
+      "max_height_m": 2.9942559201845103,
+      "max_speed_mps": 3.2640405178280925,
+      "recorded_horizontal_path_m": 10.341131895721599,
+      "within_10m": false,
+      "mean_pixel": 129.14775202824518,
+      "mean_frame_std": 23.99023589619125
+    },
+    "exported": true,
+    "file": "train/flight-041.npz"
+  },
+  {
+    "id": "flight-042",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1042,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1545,
+      "poses": 2549,
+      "duration_s": 50.936,
+      "max_height_m": 0.9745815807136917,
+      "max_speed_mps": 0.536300920123086,
+      "recorded_horizontal_path_m": 9.855067445473853,
+      "within_10m": true,
+      "mean_pixel": 115.8601396579187,
+      "mean_frame_std": 25.938764884867847
+    },
+    "exported": true,
+    "file": "train/flight-042.npz"
+  },
+  {
+    "id": "flight-043",
+    "height": 5.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1043,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1159,
+      "poses": 1914,
+      "duration_s": 38.211999999999996,
+      "max_height_m": 4.958219817609053,
+      "max_speed_mps": 1.6146946965342812,
+      "recorded_horizontal_path_m": 9.981937781306677,
+      "within_10m": true,
+      "mean_pixel": 18.220986235440034,
+      "mean_frame_std": 5.358299004831937
+    },
+    "exported": true,
+    "file": "train/flight-043.npz"
+  },
+  {
+    "id": "flight-044",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1044,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1476,
+      "poses": 2435,
+      "duration_s": 48.664,
+      "max_height_m": 1.0766901532261104,
+      "max_speed_mps": 0.5171836956394932,
+      "recorded_horizontal_path_m": 9.875002618051258,
+      "within_10m": true,
+      "mean_pixel": 139.98923895611026,
+      "mean_frame_std": 25.28183941177788
+    },
+    "exported": true,
+    "file": "train/flight-044.npz"
+  },
+  {
+    "id": "flight-045",
+    "height": 1.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1045,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1002,
+      "poses": 1652,
+      "duration_s": 33.004,
+      "max_height_m": 0.9919298934208991,
+      "max_speed_mps": 3.0556321447212382,
+      "recorded_horizontal_path_m": 10.417156756015663,
+      "within_10m": false,
+      "mean_pixel": 18.709350342284182,
+      "mean_frame_std": 5.27702141652464
+    },
+    "exported": true,
+    "file": "train/flight-045.npz"
+  },
+  {
+    "id": "flight-046",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1046,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1077,
+      "poses": 1777,
+      "duration_s": 35.507999999999996,
+      "max_height_m": 5.198623323405706,
+      "max_speed_mps": 3.0865756902092474,
+      "recorded_horizontal_path_m": 10.148722361852355,
+      "within_10m": false,
+      "mean_pixel": 101.2583232231459,
+      "mean_frame_std": 29.442750613601667
+    },
+    "exported": true,
+    "file": "train/flight-046.npz"
+  },
+  {
+    "id": "flight-047",
+    "height": 4.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1047,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1142,
+      "poses": 1885,
+      "duration_s": 37.628,
+      "max_height_m": 3.923800164963113,
+      "max_speed_mps": 3.063545817211723,
+      "recorded_horizontal_path_m": 10.479484064569233,
+      "within_10m": false,
+      "mean_pixel": 88.55716418050842,
+      "mean_frame_std": 19.10533302581394
+    },
+    "exported": true,
+    "file": "train/flight-047.npz"
+  },
+  {
+    "id": "flight-048",
+    "height": 3.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1048,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1070,
+      "poses": 1766,
+      "duration_s": 35.252,
+      "max_height_m": 3.143252552926938,
+      "max_speed_mps": 3.075082090965824,
+      "recorded_horizontal_path_m": 10.305150349515609,
+      "within_10m": false,
+      "mean_pixel": 125.4720947265625,
+      "mean_frame_std": 28.0642736130479
+    },
+    "exported": true,
+    "file": "train/flight-048.npz"
+  },
+  {
+    "id": "flight-049",
+    "height": 1.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1049,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 959,
+      "poses": 1583,
+      "duration_s": 31.588,
+      "max_height_m": 1.5064193525094083,
+      "max_speed_mps": 3.047149748615404,
+      "recorded_horizontal_path_m": 10.115127317517235,
+      "within_10m": false,
+      "mean_pixel": 122.47476364947211,
+      "mean_frame_std": 25.721060726390007
+    },
+    "exported": true,
+    "file": "train/flight-049.npz"
+  },
+  {
+    "id": "flight-050",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1050,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 975,
+      "poses": 1608,
+      "duration_s": 32.132000000000005,
+      "max_height_m": 0.4454959665973066,
+      "max_speed_mps": 1.6195612229542256,
+      "recorded_horizontal_path_m": 9.830528070266181,
+      "within_10m": true,
+      "mean_pixel": 74.00509865785257,
+      "mean_frame_std": 23.383371576503208
+    },
+    "exported": true,
+    "file": "train/flight-050.npz"
+  },
+  {
+    "id": "flight-051",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1051,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1638,
+      "poses": 2703,
+      "duration_s": 54.004000000000005,
+      "max_height_m": 2.945939293213084,
+      "max_speed_mps": 0.5290777622515815,
+      "recorded_horizontal_path_m": 9.822503145386005,
+      "within_10m": true,
+      "mean_pixel": 89.83652072482639,
+      "mean_frame_std": 19.728464113911286
+    },
+    "exported": true,
+    "file": "train/flight-051.npz"
+  },
+  {
+    "id": "flight-052",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1052,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1240,
+      "poses": 2045,
+      "duration_s": 40.855999999999995,
+      "max_height_m": 4.948545530311012,
+      "max_speed_mps": 3.2606425189302737,
+      "recorded_horizontal_path_m": 10.424824504393296,
+      "within_10m": false,
+      "mean_pixel": 127.9687982374622,
+      "mean_frame_std": 25.186884113116797
+    },
+    "exported": true,
+    "file": "train/flight-052.npz"
+  },
+  {
+    "id": "flight-053",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1053,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1375,
+      "poses": 2269,
+      "duration_s": 45.328,
+      "max_height_m": 2.3969945022643517,
+      "max_speed_mps": 0.751116751047818,
+      "recorded_horizontal_path_m": 9.960311792280455,
+      "within_10m": true,
+      "mean_pixel": 133.82609463778408,
+      "mean_frame_std": 26.422537252702877
+    },
+    "exported": true,
+    "file": "train/flight-053.npz"
+  },
+  {
+    "id": "flight-054",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1054,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1614,
+      "poses": 2663,
+      "duration_s": 53.21600000000001,
+      "max_height_m": 2.418366233754839,
+      "max_speed_mps": 0.5435761220267981,
+      "recorded_horizontal_path_m": 9.761074335916328,
+      "within_10m": true,
+      "mean_pixel": 18.970879650470494,
+      "mean_frame_std": 5.4692242718580895
+    },
+    "exported": true,
+    "file": "train/flight-054.npz"
+  },
+  {
+    "id": "flight-055",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1055,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1029,
+      "poses": 1698,
+      "duration_s": 33.916,
+      "max_height_m": 1.447412003951281,
+      "max_speed_mps": 1.6014033127199427,
+      "recorded_horizontal_path_m": 9.965085364979258,
+      "within_10m": true,
+      "mean_pixel": 87.19537774652272,
+      "mean_frame_std": 20.811568887717478
+    },
+    "exported": true,
+    "file": "train/flight-055.npz"
+  },
+  {
+    "id": "flight-056",
+    "height": 3.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1056,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1106,
+      "poses": 1823,
+      "duration_s": 36.436,
+      "max_height_m": 2.9684962332558507,
+      "max_speed_mps": 3.0662385459748283,
+      "recorded_horizontal_path_m": 10.204430493437238,
+      "within_10m": false,
+      "mean_pixel": 124.80758760807527,
+      "mean_frame_std": 27.404775764675026
+    },
+    "exported": true,
+    "file": "train/flight-056.npz"
+  },
+  {
+    "id": "flight-057",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1057,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1545,
+      "poses": 2549,
+      "duration_s": 50.928,
+      "max_height_m": 0.9592671333134203,
+      "max_speed_mps": 0.5265536156625694,
+      "recorded_horizontal_path_m": 9.760331487089456,
+      "within_10m": true,
+      "mean_pixel": 123.57968876415858,
+      "mean_frame_std": 26.88291606020341
+    },
+    "exported": true,
+    "file": "train/flight-057.npz"
+  },
+  {
+    "id": "flight-058",
+    "height": 2.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1058,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1076,
+      "poses": 1775,
+      "duration_s": 35.452000000000005,
+      "max_height_m": 2.452787260098339,
+      "max_speed_mps": 1.6424605987695833,
+      "recorded_horizontal_path_m": 10.039771410298906,
+      "within_10m": false,
+      "mean_pixel": 123.68136993748548,
+      "mean_frame_std": 26.547382070206346
+    },
+    "exported": true,
+    "file": "train/flight-058.npz"
+  },
+  {
+    "id": "flight-059",
+    "height": 1.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1059,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 963,
+      "poses": 1590,
+      "duration_s": 31.748000000000005,
+      "max_height_m": 1.0013939338406619,
+      "max_speed_mps": 3.0196964231467196,
+      "recorded_horizontal_path_m": 10.009251676826278,
+      "within_10m": false,
+      "mean_pixel": 112.25578382577233,
+      "mean_frame_std": 29.266243814236795
+    },
+    "exported": true,
+    "file": "train/flight-059.npz"
+  },
+  {
+    "id": "flight-060",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1060,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1035,
+      "poses": 1707,
+      "duration_s": 34.099999999999994,
+      "max_height_m": 0.9653148733323449,
+      "max_speed_mps": 3.2718867467096646,
+      "recorded_horizontal_path_m": 10.43035750050903,
+      "within_10m": false,
+      "mean_pixel": 85.98267356393418,
+      "mean_frame_std": 21.96372830978542
+    },
+    "exported": true,
+    "file": "train/flight-060.npz"
+  },
+  {
+    "id": "flight-061",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1061,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1033,
+      "poses": 1706,
+      "duration_s": 34.05199999999999,
+      "max_height_m": 0.9996299812425806,
+      "max_speed_mps": 3.2729632032239677,
+      "recorded_horizontal_path_m": 10.26161747455984,
+      "within_10m": false,
+      "mean_pixel": 118.16495776107212,
+      "mean_frame_std": 26.988898367875226
+    },
+    "exported": true,
+    "file": "train/flight-061.npz"
+  },
+  {
+    "id": "flight-062",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1062,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1115,
+      "poses": 1839,
+      "duration_s": 36.744,
+      "max_height_m": 2.939152794977435,
+      "max_speed_mps": 1.6295151284988463,
+      "recorded_horizontal_path_m": 9.871492750889402,
+      "within_10m": true,
+      "mean_pixel": 128.5933212759249,
+      "mean_frame_std": 23.879451120386424
+    },
+    "exported": true,
+    "file": "train/flight-062.npz"
+  },
+  {
+    "id": "flight-063",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1063,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1432,
+      "poses": 2362,
+      "duration_s": 47.2,
+      "max_height_m": 2.9102386000346474,
+      "max_speed_mps": 0.7396872315295845,
+      "recorded_horizontal_path_m": 9.840977466037867,
+      "within_10m": true,
+      "mean_pixel": 131.60999575140755,
+      "mean_frame_std": 26.591420447488527
+    },
+    "exported": true,
+    "file": "train/flight-063.npz"
+  },
+  {
+    "id": "flight-064",
+    "height": 1.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1064,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1058,
+      "poses": 1746,
+      "duration_s": 34.868,
+      "max_height_m": 1.4631293826225718,
+      "max_speed_mps": 1.6319906826674448,
+      "recorded_horizontal_path_m": 10.011154869419515,
+      "within_10m": false,
+      "mean_pixel": 18.05638125443053,
+      "mean_frame_std": 5.524639154880731
+    },
+    "exported": true,
+    "file": "train/flight-064.npz"
+  },
+  {
+    "id": "flight-065",
+    "height": 4.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1065,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1166,
+      "poses": 1923,
+      "duration_s": 38.432,
+      "max_height_m": 3.9239430831992315,
+      "max_speed_mps": 3.0856453296035733,
+      "recorded_horizontal_path_m": 10.269904630840447,
+      "within_10m": false,
+      "mean_pixel": 128.1745948856936,
+      "mean_frame_std": 28.87956830735927
+    },
+    "exported": true,
+    "file": "train/flight-065.npz"
+  },
+  {
+    "id": "flight-066",
+    "height": 5.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1066,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1228,
+      "poses": 2027,
+      "duration_s": 40.492,
+      "max_height_m": 5.047843921888867,
+      "max_speed_mps": 1.6379655639036352,
+      "recorded_horizontal_path_m": 10.008233275574378,
+      "within_10m": false,
+      "mean_pixel": 122.1536569005115,
+      "mean_frame_std": 27.024310939414658
+    },
+    "exported": true,
+    "file": "train/flight-066.npz"
+  },
+  {
+    "id": "flight-067",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1067,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1081,
+      "poses": 1782,
+      "duration_s": 35.616,
+      "max_height_m": 2.4552944615506163,
+      "max_speed_mps": 1.6016393489614573,
+      "recorded_horizontal_path_m": 9.959665930609928,
+      "within_10m": true,
+      "mean_pixel": 90.38481418210858,
+      "mean_frame_std": 17.86411946418122
+    },
+    "exported": true,
+    "file": "train/flight-067.npz"
+  },
+  {
+    "id": "flight-068",
+    "height": 3.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1068,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1099,
+      "poses": 1813,
+      "duration_s": 36.215999999999994,
+      "max_height_m": 2.956562813352408,
+      "max_speed_mps": 1.6244353591350162,
+      "recorded_horizontal_path_m": 10.046024762262634,
+      "within_10m": false,
+      "mean_pixel": 122.17138405297429,
+      "mean_frame_std": 25.058367419908887
+    },
+    "exported": true,
+    "file": "train/flight-068.npz"
+  },
+  {
+    "id": "flight-069",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1069,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1003,
+      "poses": 1655,
+      "duration_s": 33.044,
+      "max_height_m": 0.947076483033672,
+      "max_speed_mps": 1.6270729033757172,
+      "recorded_horizontal_path_m": 9.917756921860944,
+      "within_10m": true,
+      "mean_pixel": 85.82215000506294,
+      "mean_frame_std": 22.97815733098277
+    },
+    "exported": true,
+    "file": "train/flight-069.npz"
+  },
+  {
+    "id": "flight-070",
+    "height": 4.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1070,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1171,
+      "poses": 1933,
+      "duration_s": 38.592,
+      "max_height_m": 4.032656326062591,
+      "max_speed_mps": 1.6110690486414103,
+      "recorded_horizontal_path_m": 9.969261490372526,
+      "within_10m": true,
+      "mean_pixel": 87.29709745776847,
+      "mean_frame_std": 21.88657445610304
+    },
+    "exported": true,
+    "file": "train/flight-070.npz"
+  },
+  {
+    "id": "flight-071",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1071,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1654,
+      "poses": 2729,
+      "duration_s": 54.536,
+      "max_height_m": 2.8872534114771606,
+      "max_speed_mps": 0.5250410135669371,
+      "recorded_horizontal_path_m": 9.80072583450713,
+      "within_10m": true,
+      "mean_pixel": 115.5612301440164,
+      "mean_frame_std": 27.002884844274504
+    },
+    "exported": true,
+    "file": "train/flight-071.npz"
+  },
+  {
+    "id": "flight-072",
+    "height": 1.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1072,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1036,
+      "poses": 1710,
+      "duration_s": 34.147999999999996,
+      "max_height_m": 1.4396919094426601,
+      "max_speed_mps": 1.608446691401126,
+      "recorded_horizontal_path_m": 9.984564853471948,
+      "within_10m": true,
+      "mean_pixel": 86.76124979262187,
+      "mean_frame_std": 22.49302679811921
+    },
+    "exported": true,
+    "file": "train/flight-072.npz"
+  },
+  {
+    "id": "flight-074",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1074,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1532,
+      "poses": 2527,
+      "duration_s": 50.504000000000005,
+      "max_height_m": 4.9245684804804135,
+      "max_speed_mps": 0.7312628571744769,
+      "recorded_horizontal_path_m": 10.016418926892095,
+      "within_10m": false,
+      "mean_pixel": 124.67478269572047,
+      "mean_frame_std": 31.368883508180765
+    },
+    "exported": true,
+    "file": "train/flight-074.npz"
+  },
+  {
+    "id": "flight-075",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1075,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1314,
+      "poses": 2167,
+      "duration_s": 43.3,
+      "max_height_m": 1.1095245009094004,
+      "max_speed_mps": 0.734373207948767,
+      "recorded_horizontal_path_m": 9.814696705718939,
+      "within_10m": true,
+      "mean_pixel": 17.122711878388984,
+      "mean_frame_std": 5.869291136274631
+    },
+    "exported": true,
+    "file": "train/flight-075.npz"
+  },
+  {
+    "id": "flight-076",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1076,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1304,
+      "poses": 2150,
+      "duration_s": 42.971999999999994,
+      "max_height_m": 0.4290364473633013,
+      "max_speed_mps": 0.7475244016726309,
+      "recorded_horizontal_path_m": 9.913002218386767,
+      "within_10m": true,
+      "mean_pixel": 78.51030913744967,
+      "mean_frame_std": 24.48612531173579
+    },
+    "exported": true,
+    "file": "train/flight-076.npz"
+  },
+  {
+    "id": "flight-077",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1077,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1118,
+      "poses": 1844,
+      "duration_s": 36.86,
+      "max_height_m": 2.9839830460790138,
+      "max_speed_mps": 3.255985829813529,
+      "recorded_horizontal_path_m": 10.277409663770136,
+      "within_10m": false,
+      "mean_pixel": 89.21595351981776,
+      "mean_frame_std": 17.855650020281665
+    },
+    "exported": true,
+    "file": "train/flight-077.npz"
+  },
+  {
+    "id": "flight-078",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1078,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1013,
+      "poses": 1672,
+      "duration_s": 33.376,
+      "max_height_m": 0.4209587708794687,
+      "max_speed_mps": 1.6061858837978977,
+      "recorded_horizontal_path_m": 9.860021385548466,
+      "within_10m": true,
+      "mean_pixel": 141.58190737213104,
+      "mean_frame_std": 28.063164710810305
+    },
+    "exported": true,
+    "file": "train/flight-078.npz"
+  },
+  {
+    "id": "flight-079",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1079,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1069,
+      "poses": 1765,
+      "duration_s": 35.232,
+      "max_height_m": 2.4589737208781988,
+      "max_speed_mps": 3.318937947280015,
+      "recorded_horizontal_path_m": 10.379544373285468,
+      "within_10m": false,
+      "mean_pixel": 87.68943028677502,
+      "mean_frame_std": 17.79335928461717
+    },
+    "exported": true,
+    "file": "train/flight-079.npz"
+  },
+  {
+    "id": "flight-080",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1080,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1451,
+      "poses": 2395,
+      "duration_s": 47.844,
+      "max_height_m": 3.9759511188391663,
+      "max_speed_mps": 0.7262067279501871,
+      "recorded_horizontal_path_m": 9.892469389327703,
+      "within_10m": true,
+      "mean_pixel": 87.23264666609235,
+      "mean_frame_std": 23.87113037195524
+    },
+    "exported": true,
+    "file": "train/flight-080.npz"
+  },
+  {
+    "id": "flight-081",
+    "height": 1.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1081,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1008,
+      "poses": 1663,
+      "duration_s": 33.208,
+      "max_height_m": 1.0204073505102058,
+      "max_speed_mps": 1.633596105826501,
+      "recorded_horizontal_path_m": 9.934835758560556,
+      "within_10m": true,
+      "mean_pixel": 85.82629830496651,
+      "mean_frame_std": 23.54426698222233
+    },
+    "exported": true,
+    "file": "train/flight-081.npz"
+  },
+  {
+    "id": "flight-082",
+    "height": 4.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1082,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1146,
+      "poses": 1892,
+      "duration_s": 37.78,
+      "max_height_m": 3.9893234935826904,
+      "max_speed_mps": 3.077246702166851,
+      "recorded_horizontal_path_m": 10.261036199679737,
+      "within_10m": false,
+      "mean_pixel": 98.0667965341405,
+      "mean_frame_std": 30.03503027816791
+    },
+    "exported": true,
+    "file": "train/flight-082.npz"
+  },
+  {
+    "id": "flight-083",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1083,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1158,
+      "poses": 1911,
+      "duration_s": 38.16,
+      "max_height_m": 3.9583870302974997,
+      "max_speed_mps": 3.2794224443053177,
+      "recorded_horizontal_path_m": 10.262176060810377,
+      "within_10m": false,
+      "mean_pixel": 19.44200226515274,
+      "mean_frame_std": 5.0347041370111025
+    },
+    "exported": true,
+    "file": "train/flight-083.npz"
+  },
+  {
+    "id": "flight-084",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1084,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1567,
+      "poses": 2586,
+      "duration_s": 51.656,
+      "max_height_m": 0.959146798156029,
+      "max_speed_mps": 0.5348183251845487,
+      "recorded_horizontal_path_m": 9.794623014693647,
+      "within_10m": true,
+      "mean_pixel": 87.24509817974234,
+      "mean_frame_std": 21.89936875419359
+    },
+    "exported": true,
+    "file": "train/flight-084.npz"
+  },
+  {
+    "id": "flight-085",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1085,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1022,
+      "poses": 1686,
+      "duration_s": 33.668,
+      "max_height_m": 1.504776167476639,
+      "max_speed_mps": 1.5937419780092899,
+      "recorded_horizontal_path_m": 9.900685618984083,
+      "within_10m": true,
+      "mean_pixel": 119.68143398934382,
+      "mean_frame_std": 24.34991219634719
+    },
+    "exported": true,
+    "file": "train/flight-085.npz"
+  },
+  {
+    "id": "flight-086",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1086,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1311,
+      "poses": 2163,
+      "duration_s": 43.224000000000004,
+      "max_height_m": 1.4606859332113695,
+      "max_speed_mps": 0.7433368987684604,
+      "recorded_horizontal_path_m": 9.804107008745657,
+      "within_10m": true,
+      "mean_pixel": 85.06859811510775,
+      "mean_frame_std": 19.809088809289857
+    },
+    "exported": true,
+    "file": "train/flight-086.npz"
+  },
+  {
+    "id": "flight-087",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1087,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1272,
+      "poses": 2100,
+      "duration_s": 41.936,
+      "max_height_m": 0.45697973766796746,
+      "max_speed_mps": 0.7475945174045826,
+      "recorded_horizontal_path_m": 9.8957218131426,
+      "within_10m": true,
+      "mean_pixel": 132.493089591932,
+      "mean_frame_std": 26.201161039405306
+    },
+    "exported": true,
+    "file": "train/flight-087.npz"
+  },
+  {
+    "id": "flight-088",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1088,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1477,
+      "poses": 2438,
+      "duration_s": 48.69200000000001,
+      "max_height_m": 4.964565899007276,
+      "max_speed_mps": 0.738164374652862,
+      "recorded_horizontal_path_m": 9.98149236318298,
+      "within_10m": true,
+      "mean_pixel": 18.562076183776234,
+      "mean_frame_std": 6.198898644129689
+    },
+    "exported": true,
+    "file": "train/flight-088.npz"
+  },
+  {
+    "id": "flight-089",
+    "height": 2.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1089,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1068,
+      "poses": 1762,
+      "duration_s": 35.188,
+      "max_height_m": 2.4280434298234255,
+      "max_speed_mps": 1.62604358976442,
+      "recorded_horizontal_path_m": 10.142128795912404,
+      "within_10m": false,
+      "mean_pixel": 141.71431797899112,
+      "mean_frame_std": 27.121973957377524
+    },
+    "exported": true,
+    "file": "train/flight-089.npz"
+  },
+  {
+    "id": "flight-090",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1090,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1109,
+      "poses": 1830,
+      "duration_s": 36.56399999999999,
+      "max_height_m": 2.460365614144834,
+      "max_speed_mps": 1.602551838312122,
+      "recorded_horizontal_path_m": 10.05357595824794,
+      "within_10m": false,
+      "mean_pixel": 140.73780265512286,
+      "mean_frame_std": 23.69495767067393
+    },
+    "exported": true,
+    "file": "train/flight-090.npz"
+  },
+  {
+    "id": "flight-091",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1091,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1528,
+      "poses": 2520,
+      "duration_s": 50.368,
+      "max_height_m": 4.984725897485256,
+      "max_speed_mps": 0.7392461611980271,
+      "recorded_horizontal_path_m": 10.027834351781669,
+      "within_10m": false,
+      "mean_pixel": 131.15671479389928,
+      "mean_frame_std": 25.63927083427831
+    },
+    "exported": true,
+    "file": "train/flight-091.npz"
+  },
+  {
+    "id": "flight-092",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1092,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1005,
+      "poses": 1658,
+      "duration_s": 33.120000000000005,
+      "max_height_m": 0.4346885979704507,
+      "max_speed_mps": 1.6206100089302469,
+      "recorded_horizontal_path_m": 9.894164770508235,
+      "within_10m": true,
+      "mean_pixel": 140.0703710451648,
+      "mean_frame_std": 30.128577290851712
+    },
+    "exported": true,
+    "file": "train/flight-092.npz"
+  },
+  {
+    "id": "flight-093",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1093,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1035,
+      "poses": 1708,
+      "duration_s": 34.12,
+      "max_height_m": 0.44451466515972937,
+      "max_speed_mps": 3.2645484810991507,
+      "recorded_horizontal_path_m": 10.168941627094561,
+      "within_10m": false,
+      "mean_pixel": 16.002254349713166,
+      "mean_frame_std": 6.111431223163824
+    },
+    "exported": true,
+    "file": "train/flight-093.npz"
+  },
+  {
+    "id": "flight-094",
+    "height": 2.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1094,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1100,
+      "poses": 1817,
+      "duration_s": 36.268,
+      "max_height_m": 2.3671019988136797,
+      "max_speed_mps": 3.0877857695555258,
+      "recorded_horizontal_path_m": 10.211716086191434,
+      "within_10m": false,
+      "mean_pixel": 93.73040283203125,
+      "mean_frame_std": 29.25290712437025
+    },
+    "exported": true,
+    "file": "train/flight-094.npz"
+  },
+  {
+    "id": "flight-095",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1095,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1489,
+      "poses": 2457,
+      "duration_s": 49.076,
+      "max_height_m": 3.8845646880785365,
+      "max_speed_mps": 0.7512249294111073,
+      "recorded_horizontal_path_m": 9.857978755885876,
+      "within_10m": true,
+      "mean_pixel": 131.35538004611945,
+      "mean_frame_std": 26.425985795642564
+    },
+    "exported": true,
+    "file": "train/flight-095.npz"
+  },
+  {
+    "id": "flight-096",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1096,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1055,
+      "poses": 1741,
+      "duration_s": 34.76,
+      "max_height_m": 1.4391215245794193,
+      "max_speed_mps": 3.2837768394148403,
+      "recorded_horizontal_path_m": 10.328153077688663,
+      "within_10m": false,
+      "mean_pixel": 124.41263306242595,
+      "mean_frame_std": 25.6554001471858
+    },
+    "exported": true,
+    "file": "train/flight-096.npz"
+  },
+  {
+    "id": "flight-097",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1097,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1381,
+      "poses": 2279,
+      "duration_s": 45.52,
+      "max_height_m": 2.43800148390482,
+      "max_speed_mps": 0.741372431218067,
+      "recorded_horizontal_path_m": 9.83807657486463,
+      "within_10m": true,
+      "mean_pixel": 121.33529647617216,
+      "mean_frame_std": 28.40698269483306
+    },
+    "exported": true,
+    "file": "train/flight-097.npz"
+  },
+  {
+    "id": "flight-098",
+    "height": 1.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1098,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1027,
+      "poses": 1695,
+      "duration_s": 33.855999999999995,
+      "max_height_m": 0.9339452379557802,
+      "max_speed_mps": 1.6196281632244636,
+      "recorded_horizontal_path_m": 9.935923199797841,
+      "within_10m": true,
+      "mean_pixel": 16.925378073271666,
+      "mean_frame_std": 6.1813183866974155
+    },
+    "exported": true,
+    "file": "train/flight-098.npz"
+  },
+  {
+    "id": "flight-099",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1099,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1067,
+      "poses": 1761,
+      "duration_s": 35.164,
+      "max_height_m": 1.008233580267645,
+      "max_speed_mps": 1.615295079444519,
+      "recorded_horizontal_path_m": 9.84865792447055,
+      "within_10m": true,
+      "mean_pixel": 118.08954446608482,
+      "mean_frame_std": 27.684672777287787
+    },
+    "exported": true,
+    "file": "train/flight-099.npz"
+  },
+  {
+    "id": "flight-100",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1100,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1337,
+      "poses": 2206,
+      "duration_s": 44.08,
+      "max_height_m": 0.43563168607298064,
+      "max_speed_mps": 0.7385277004383927,
+      "recorded_horizontal_path_m": 9.83787057342128,
+      "within_10m": true,
+      "mean_pixel": 99.24015895983311,
+      "mean_frame_std": 24.470917866109655
+    },
+    "exported": true,
+    "file": "train/flight-100.npz"
+  },
+  {
+    "id": "flight-101",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1101,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1195,
+      "poses": 1972,
+      "duration_s": 39.400000000000006,
+      "max_height_m": 3.957477423604329,
+      "max_speed_mps": 1.6010060890967042,
+      "recorded_horizontal_path_m": 10.015136996202504,
+      "within_10m": false,
+      "mean_pixel": 18.47338519874477,
+      "mean_frame_std": 5.122190072369434
+    },
+    "exported": true,
+    "file": "train/flight-101.npz"
+  },
+  {
+    "id": "flight-102",
+    "height": 1.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1102,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1050,
+      "poses": 1731,
+      "duration_s": 34.592,
+      "max_height_m": 1.4418356721720447,
+      "max_speed_mps": 1.610312418307124,
+      "recorded_horizontal_path_m": 9.934576423795372,
+      "within_10m": true,
+      "mean_pixel": 144.92322195870537,
+      "mean_frame_std": 27.629117315893886
+    },
+    "exported": true,
+    "file": "train/flight-102.npz"
+  },
+  {
+    "id": "flight-103",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1103,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1128,
+      "poses": 1861,
+      "duration_s": 37.172000000000004,
+      "max_height_m": 2.9913521884750938,
+      "max_speed_mps": 1.5964891572326443,
+      "recorded_horizontal_path_m": 10.053869201613796,
+      "within_10m": false,
+      "mean_pixel": 117.87567831269392,
+      "mean_frame_std": 22.374492658738976
+    },
+    "exported": true,
+    "file": "train/flight-103.npz"
+  },
+  {
+    "id": "flight-104",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1104,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1014,
+      "poses": 1674,
+      "duration_s": 33.424,
+      "max_height_m": 1.5637030519806272,
+      "max_speed_mps": 1.612262956639119,
+      "recorded_horizontal_path_m": 9.93790100790439,
+      "within_10m": true,
+      "mean_pixel": 17.704026442307693,
+      "mean_frame_std": 4.920870150051638
+    },
+    "exported": true,
+    "file": "train/flight-104.npz"
+  },
+  {
+    "id": "flight-105",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1105,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1551,
+      "poses": 2560,
+      "duration_s": 51.132,
+      "max_height_m": 0.49305580672549587,
+      "max_speed_mps": 0.5256758108679012,
+      "recorded_horizontal_path_m": 9.776732261687238,
+      "within_10m": true,
+      "mean_pixel": 82.691500380299,
+      "mean_frame_std": 23.02278122946273
+    },
+    "exported": true,
+    "file": "train/flight-105.npz"
+  },
+  {
+    "id": "flight-106",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1106,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1032,
+      "poses": 1704,
+      "duration_s": 34.024,
+      "max_height_m": 1.415416051672474,
+      "max_speed_mps": 3.2718089102111403,
+      "recorded_horizontal_path_m": 10.337850332015707,
+      "within_10m": false,
+      "mean_pixel": 116.8778445221657,
+      "mean_frame_std": 26.137864124371294
+    },
+    "exported": true,
+    "file": "train/flight-106.npz"
+  },
+  {
+    "id": "flight-107",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1107,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1224,
+      "poses": 2020,
+      "duration_s": 40.348,
+      "max_height_m": 4.953504047830981,
+      "max_speed_mps": 3.2783783077873476,
+      "recorded_horizontal_path_m": 10.500508751274761,
+      "within_10m": false,
+      "mean_pixel": 19.131997700610192,
+      "mean_frame_std": 5.22757430378784
+    },
+    "exported": true,
+    "file": "train/flight-107.npz"
+  },
+  {
+    "id": "flight-108",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1108,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1008,
+      "poses": 1663,
+      "duration_s": 33.224000000000004,
+      "max_height_m": 0.42760847549904185,
+      "max_speed_mps": 1.613059350853014,
+      "recorded_horizontal_path_m": 10.054913388114866,
+      "within_10m": false,
+      "mean_pixel": 16.425795055571058,
+      "mean_frame_std": 6.334545648015319
+    },
+    "exported": true,
+    "file": "train/flight-108.npz"
+  },
+  {
+    "id": "flight-109",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1109,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1341,
+      "poses": 2211,
+      "duration_s": 44.192,
+      "max_height_m": 1.4887945514268484,
+      "max_speed_mps": 0.7504987294338314,
+      "recorded_horizontal_path_m": 9.876901758558336,
+      "within_10m": true,
+      "mean_pixel": 130.8435899704628,
+      "mean_frame_std": 24.590945778819012
+    },
+    "exported": true,
+    "file": "train/flight-109.npz"
+  },
+  {
+    "id": "flight-110",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1110,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1465,
+      "poses": 2416,
+      "duration_s": 48.284,
+      "max_height_m": 3.9402121567743404,
+      "max_speed_mps": 0.7492041007907344,
+      "recorded_horizontal_path_m": 9.829399954449865,
+      "within_10m": true,
+      "mean_pixel": 102.96097666248933,
+      "mean_frame_std": 26.6946678426193
+    },
+    "exported": true,
+    "file": "train/flight-110.npz"
+  },
+  {
+    "id": "flight-111",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1111,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1179,
+      "poses": 1944,
+      "duration_s": 38.852000000000004,
+      "max_height_m": 3.9646955604186216,
+      "max_speed_mps": 3.269145332477678,
+      "recorded_horizontal_path_m": 10.349648482628782,
+      "within_10m": false,
+      "mean_pixel": 145.05723534245124,
+      "mean_frame_std": 22.477471875147064
+    },
+    "exported": true,
+    "file": "train/flight-111.npz"
+  },
+  {
+    "id": "flight-112",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1112,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1623,
+      "poses": 2679,
+      "duration_s": 53.52799999999999,
+      "max_height_m": 2.4316460524521744,
+      "max_speed_mps": 0.5334628737051899,
+      "recorded_horizontal_path_m": 9.782337176282356,
+      "within_10m": true,
+      "mean_pixel": 139.1587649643311,
+      "mean_frame_std": 24.937766229000214
+    },
+    "exported": true,
+    "file": "train/flight-112.npz"
+  },
+  {
+    "id": "flight-113",
+    "height": 4.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1113,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1159,
+      "poses": 1912,
+      "duration_s": 38.188,
+      "max_height_m": 3.9401938941813706,
+      "max_speed_mps": 1.6195013971876775,
+      "recorded_horizontal_path_m": 10.044476985097921,
+      "within_10m": false,
+      "mean_pixel": 18.556738576156707,
+      "mean_frame_std": 5.718487716648367
+    },
+    "exported": true,
+    "file": "train/flight-113.npz"
+  },
+  {
+    "id": "flight-114",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1114,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1663,
+      "poses": 2743,
+      "duration_s": 54.84400000000001,
+      "max_height_m": 2.9591439501646613,
+      "max_speed_mps": 0.5308347993965374,
+      "recorded_horizontal_path_m": 9.96289941792029,
+      "within_10m": true,
+      "mean_pixel": 140.64876811015483,
+      "mean_frame_std": 26.607282456958266
+    },
+    "exported": true,
+    "file": "train/flight-114.npz"
+  },
+  {
+    "id": "flight-115",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1115,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1705,
+      "poses": 2814,
+      "duration_s": 56.228,
+      "max_height_m": 3.9760805554038985,
+      "max_speed_mps": 0.5295600257637756,
+      "recorded_horizontal_path_m": 9.907912686439257,
+      "within_10m": true,
+      "mean_pixel": 126.81600560163123,
+      "mean_frame_std": 26.379590963970227
+    },
+    "exported": true,
+    "file": "train/flight-115.npz"
+  },
+  {
+    "id": "flight-116",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1116,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1314,
+      "poses": 2167,
+      "duration_s": 43.304,
+      "max_height_m": 0.9482282341621731,
+      "max_speed_mps": 0.7379574701085896,
+      "recorded_horizontal_path_m": 9.845967931747888,
+      "within_10m": true,
+      "mean_pixel": 129.01682768056745,
+      "mean_frame_std": 25.64481858098288
+    },
+    "exported": true,
+    "file": "train/flight-116.npz"
+  },
+  {
+    "id": "flight-117",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1117,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1309,
+      "poses": 2159,
+      "duration_s": 43.147999999999996,
+      "max_height_m": 0.9469608682581037,
+      "max_speed_mps": 0.7430506440995162,
+      "recorded_horizontal_path_m": 9.855695693437834,
+      "within_10m": true,
+      "mean_pixel": 83.24392968302378,
+      "mean_frame_std": 21.045204490898907
+    },
+    "exported": true,
+    "file": "train/flight-117.npz"
+  },
+  {
+    "id": "flight-118",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1118,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1391,
+      "poses": 2294,
+      "duration_s": 45.86,
+      "max_height_m": 2.497705409239209,
+      "max_speed_mps": 0.7330329965933651,
+      "recorded_horizontal_path_m": 9.870302754612533,
+      "within_10m": true,
+      "mean_pixel": 100.86719662675233,
+      "mean_frame_std": 25.427120434580708
+    },
+    "exported": true,
+    "file": "train/flight-118.npz"
+  },
+  {
+    "id": "flight-119",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1119,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1004,
+      "poses": 1657,
+      "duration_s": 33.08,
+      "max_height_m": 0.9133309704240428,
+      "max_speed_mps": 3.2466299496016098,
+      "recorded_horizontal_path_m": 10.171385489502901,
+      "within_10m": false,
+      "mean_pixel": 18.340593193631722,
+      "mean_frame_std": 6.106693045125691
+    },
+    "exported": true,
+    "file": "train/flight-119.npz"
+  },
+  {
+    "id": "flight-120",
+    "height": 5.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1120,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1212,
+      "poses": 2000,
+      "duration_s": 39.956,
+      "max_height_m": 4.931387626011604,
+      "max_speed_mps": 1.6124971300656028,
+      "recorded_horizontal_path_m": 10.098567196966844,
+      "within_10m": false,
+      "mean_pixel": 114.65190280624742,
+      "mean_frame_std": 26.91005137880432
+    },
+    "exported": true,
+    "file": "train/flight-120.npz"
+  },
+  {
+    "id": "flight-121",
+    "height": 4.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1121,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1174,
+      "poses": 1936,
+      "duration_s": 38.7,
+      "max_height_m": 3.9668270858419308,
+      "max_speed_mps": 3.0818215966646805,
+      "recorded_horizontal_path_m": 10.311193126270057,
+      "within_10m": false,
+      "mean_pixel": 125.34544567517568,
+      "mean_frame_std": 27.646288868136565
+    },
+    "exported": true,
+    "file": "train/flight-121.npz"
+  },
+  {
+    "id": "flight-122",
+    "height": 1.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1122,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1012,
+      "poses": 1670,
+      "duration_s": 33.355999999999995,
+      "max_height_m": 0.9503946793872189,
+      "max_speed_mps": 3.0719906365636755,
+      "recorded_horizontal_path_m": 10.353741669295266,
+      "within_10m": false,
+      "mean_pixel": 94.58436071825592,
+      "mean_frame_std": 28.528801383358296
+    },
+    "exported": true,
+    "file": "train/flight-122.npz"
+  },
+  {
+    "id": "flight-123",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1123,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1191,
+      "poses": 1963,
+      "duration_s": 39.248000000000005,
+      "max_height_m": 3.999147429696724,
+      "max_speed_mps": 3.2560304589470843,
+      "recorded_horizontal_path_m": 10.590471285953383,
+      "within_10m": false,
+      "mean_pixel": 90.02267166509236,
+      "mean_frame_std": 18.234540809408966
+    },
+    "exported": true,
+    "file": "train/flight-123.npz"
+  },
+  {
+    "id": "flight-124",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1124,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1395,
+      "poses": 2300,
+      "duration_s": 45.976,
+      "max_height_m": 2.4156274147424948,
+      "max_speed_mps": 0.7393305261376619,
+      "recorded_horizontal_path_m": 9.75791449132571,
+      "within_10m": true,
+      "mean_pixel": 88.77777410254257,
+      "mean_frame_std": 21.839875751648094
+    },
+    "exported": true,
+    "file": "train/flight-124.npz"
+  },
+  {
+    "id": "flight-125",
+    "height": 2.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1125,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1095,
+      "poses": 1805,
+      "duration_s": 36.083999999999996,
+      "max_height_m": 2.4811140732629946,
+      "max_speed_mps": 3.0602778494964906,
+      "recorded_horizontal_path_m": 10.262774055179477,
+      "within_10m": false,
+      "mean_pixel": 124.28268563605879,
+      "mean_frame_std": 25.74910438623769
+    },
+    "exported": true,
+    "file": "train/flight-125.npz"
+  },
+  {
+    "id": "flight-126",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1126,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1091,
+      "poses": 1799,
+      "duration_s": 35.956,
+      "max_height_m": 2.469924711391866,
+      "max_speed_mps": 1.6059721012413946,
+      "recorded_horizontal_path_m": 9.961104230399526,
+      "within_10m": true,
+      "mean_pixel": 119.87414472459326,
+      "mean_frame_std": 23.274933283243094
+    },
+    "exported": true,
+    "file": "train/flight-126.npz"
+  },
+  {
+    "id": "flight-127",
+    "height": 1.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1127,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1046,
+      "poses": 1726,
+      "duration_s": 34.488,
+      "max_height_m": 1.464819582748369,
+      "max_speed_mps": 3.0755807637502706,
+      "recorded_horizontal_path_m": 10.340631273464616,
+      "within_10m": false,
+      "mean_pixel": 92.31877903546247,
+      "mean_frame_std": 27.051464563392525
+    },
+    "exported": true,
+    "file": "train/flight-127.npz"
+  },
+  {
+    "id": "flight-128",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1128,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1653,
+      "poses": 2727,
+      "duration_s": 54.504,
+      "max_height_m": 2.9681867755013123,
+      "max_speed_mps": 0.526376445032618,
+      "recorded_horizontal_path_m": 9.868632038320477,
+      "within_10m": true,
+      "mean_pixel": 19.040179816290458,
+      "mean_frame_std": 5.2206131094420885
+    },
+    "exported": true,
+    "file": "train/flight-128.npz"
+  },
+  {
+    "id": "flight-129",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1129,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1625,
+      "poses": 2681,
+      "duration_s": 53.58,
+      "max_height_m": 2.4769346331751008,
+      "max_speed_mps": 0.5314395255766454,
+      "recorded_horizontal_path_m": 9.95530003860235,
+      "within_10m": true,
+      "mean_pixel": 115.89791556490384,
+      "mean_frame_std": 26.547914768628363
+    },
+    "exported": true,
+    "file": "train/flight-129.npz"
+  },
+  {
+    "id": "flight-130",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1130,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1021,
+      "poses": 1684,
+      "duration_s": 33.652,
+      "max_height_m": 0.44897652622449613,
+      "max_speed_mps": 1.6283407671016428,
+      "recorded_horizontal_path_m": 9.996140165012553,
+      "within_10m": true,
+      "mean_pixel": 112.53787264324193,
+      "mean_frame_std": 31.21142192697433
+    },
+    "exported": true,
+    "file": "train/flight-130.npz"
+  },
+  {
+    "id": "flight-131",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1131,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1397,
+      "poses": 2304,
+      "duration_s": 46.044,
+      "max_height_m": 2.4794784213404637,
+      "max_speed_mps": 0.7401252024295815,
+      "recorded_horizontal_path_m": 9.823565582667687,
+      "within_10m": true,
+      "mean_pixel": 18.09098825748255,
+      "mean_frame_std": 5.3509955965863485
+    },
+    "exported": true,
+    "file": "train/flight-131.npz"
+  },
+  {
+    "id": "flight-132",
+    "height": 1.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1132,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1034,
+      "poses": 1707,
+      "duration_s": 34.092,
+      "max_height_m": 1.4025080984424925,
+      "max_speed_mps": 3.0635797814634915,
+      "recorded_horizontal_path_m": 10.24535195062412,
+      "within_10m": false,
+      "mean_pixel": 126.06476314109345,
+      "mean_frame_std": 27.1532652075704
+    },
+    "exported": true,
+    "file": "train/flight-132.npz"
+  },
+  {
+    "id": "flight-133",
+    "height": 5.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1133,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1222,
+      "poses": 2014,
+      "duration_s": 40.263999999999996,
+      "max_height_m": 4.954943654798537,
+      "max_speed_mps": 1.632056177790487,
+      "recorded_horizontal_path_m": 10.169893547134036,
+      "within_10m": false,
+      "mean_pixel": 146.06456001144383,
+      "mean_frame_std": 26.92439321826786
+    },
+    "exported": true,
+    "file": "train/flight-133.npz"
+  },
+  {
+    "id": "flight-134",
+    "height": 2.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1134,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1089,
+      "poses": 1796,
+      "duration_s": 35.884,
+      "max_height_m": 2.4957892845888345,
+      "max_speed_mps": 3.082574230510658,
+      "recorded_horizontal_path_m": 10.309196186563513,
+      "within_10m": false,
+      "mean_pixel": 125.47317367567723,
+      "mean_frame_std": 28.09383054426288
+    },
+    "exported": true,
+    "file": "train/flight-134.npz"
+  },
+  {
+    "id": "flight-135",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1135,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1005,
+      "poses": 1658,
+      "duration_s": 33.104,
+      "max_height_m": 0.4498015186149864,
+      "max_speed_mps": 3.380489172992785,
+      "recorded_horizontal_path_m": 10.200186491810443,
+      "within_10m": false,
+      "mean_pixel": 143.85605007190608,
+      "mean_frame_std": 28.412514884240323
+    },
+    "exported": true,
+    "file": "train/flight-135.npz"
+  },
+  {
+    "id": "flight-136",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1136,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1077,
+      "poses": 1777,
+      "duration_s": 35.495999999999995,
+      "max_height_m": 2.4209029637938864,
+      "max_speed_mps": 3.266319393653542,
+      "recorded_horizontal_path_m": 10.298095197877643,
+      "within_10m": false,
+      "mean_pixel": 129.47441510525476,
+      "mean_frame_std": 24.331688882497392
+    },
+    "exported": true,
+    "file": "train/flight-136.npz"
+  },
+  {
+    "id": "flight-137",
+    "height": 3.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1137,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1101,
+      "poses": 1817,
+      "duration_s": 36.292,
+      "max_height_m": 2.925987730875984,
+      "max_speed_mps": 3.073551510479142,
+      "recorded_horizontal_path_m": 10.303873247035913,
+      "within_10m": false,
+      "mean_pixel": 88.55718345538148,
+      "mean_frame_std": 18.477921129407417
+    },
+    "exported": true,
+    "file": "train/flight-137.npz"
+  },
+  {
+    "id": "flight-138",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1138,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1705,
+      "poses": 2812,
+      "duration_s": 56.22,
+      "max_height_m": 3.9684342423314485,
+      "max_speed_mps": 0.529599165744333,
+      "recorded_horizontal_path_m": 9.753720108861229,
+      "within_10m": true,
+      "mean_pixel": 138.07982038123168,
+      "mean_frame_std": 27.843062446475532
+    },
+    "exported": true,
+    "file": "train/flight-138.npz"
+  },
+  {
+    "id": "flight-139",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1139,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1047,
+      "poses": 1726,
+      "duration_s": 34.492,
+      "max_height_m": 0.955695440964605,
+      "max_speed_mps": 3.2739175678924535,
+      "recorded_horizontal_path_m": 10.397955023100419,
+      "within_10m": false,
+      "mean_pixel": 122.2716734848824,
+      "mean_frame_std": 29.517818331777953
+    },
+    "exported": true,
+    "file": "train/flight-139.npz"
+  },
+  {
+    "id": "flight-140",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1140,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1100,
+      "poses": 1817,
+      "duration_s": 36.268,
+      "max_height_m": 2.447040966184855,
+      "max_speed_mps": 3.293632087129504,
+      "recorded_horizontal_path_m": 10.353851919021176,
+      "within_10m": false,
+      "mean_pixel": 118.98024791370739,
+      "mean_frame_std": 22.536280063888956
+    },
+    "exported": true,
+    "file": "train/flight-140.npz"
+  },
+  {
+    "id": "flight-141",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1141,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1402,
+      "poses": 2314,
+      "duration_s": 46.22,
+      "max_height_m": 3.007531203537766,
+      "max_speed_mps": 0.7348653732672727,
+      "recorded_horizontal_path_m": 9.799012921477313,
+      "within_10m": true,
+      "mean_pixel": 124.43726021280983,
+      "mean_frame_std": 27.93352617253465
+    },
+    "exported": true,
+    "file": "train/flight-141.npz"
+  },
+  {
+    "id": "flight-142",
+    "height": 3.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1142,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1104,
+      "poses": 1822,
+      "duration_s": 36.372,
+      "max_height_m": 2.937683680171937,
+      "max_speed_mps": 1.615396947488328,
+      "recorded_horizontal_path_m": 9.973861670159168,
+      "within_10m": true,
+      "mean_pixel": 18.778180550837863,
+      "mean_frame_std": 5.642400034008636
+    },
+    "exported": true,
+    "file": "train/flight-142.npz"
+  },
+  {
+    "id": "flight-143",
+    "height": 1.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1143,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1016,
+      "poses": 1675,
+      "duration_s": 33.471999999999994,
+      "max_height_m": 0.9381298227523688,
+      "max_speed_mps": 3.097884427083269,
+      "recorded_horizontal_path_m": 10.378270352203725,
+      "within_10m": false,
+      "mean_pixel": 84.64530067744218,
+      "mean_frame_std": 21.495057216321705
+    },
+    "exported": true,
+    "file": "train/flight-143.npz"
+  },
+  {
+    "id": "flight-144",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1144,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1032,
+      "poses": 1702,
+      "duration_s": 34.016000000000005,
+      "max_height_m": 0.9615136251783732,
+      "max_speed_mps": 1.5985769273526986,
+      "recorded_horizontal_path_m": 10.01589878659837,
+      "within_10m": false,
+      "mean_pixel": 143.13690918915032,
+      "mean_frame_std": 26.593717140543934
+    },
+    "exported": true,
+    "file": "train/flight-144.npz"
+  },
+  {
+    "id": "flight-145",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1145,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1631,
+      "poses": 2689,
+      "duration_s": 53.760000000000005,
+      "max_height_m": 2.4544726133303985,
+      "max_speed_mps": 0.5254478762773888,
+      "recorded_horizontal_path_m": 9.789924320368986,
+      "within_10m": true,
+      "mean_pixel": 89.80223307092083,
+      "mean_frame_std": 20.14147803148672
+    },
+    "exported": true,
+    "file": "train/flight-145.npz"
+  },
+  {
+    "id": "flight-146",
+    "height": 5.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1146,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1226,
+      "poses": 2023,
+      "duration_s": 40.42,
+      "max_height_m": 4.954007687874571,
+      "max_speed_mps": 1.6151920117430247,
+      "recorded_horizontal_path_m": 10.03054065034421,
+      "within_10m": false,
+      "mean_pixel": 88.68963334299806,
+      "mean_frame_std": 21.288522076312045
+    },
+    "exported": true,
+    "file": "train/flight-146.npz"
+  },
+  {
+    "id": "flight-147",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1147,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1106,
+      "poses": 1824,
+      "duration_s": 36.452,
+      "max_height_m": 2.507373297581418,
+      "max_speed_mps": 3.2571616407906037,
+      "recorded_horizontal_path_m": 10.312354501782886,
+      "within_10m": false,
+      "mean_pixel": 19.408992498304702,
+      "mean_frame_std": 5.12461397763654
+    },
+    "exported": true,
+    "file": "train/flight-147.npz"
+  },
+  {
+    "id": "flight-148",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1148,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 1111,
+      "poses": 1833,
+      "duration_s": 36.624,
+      "max_height_m": 2.9634419463349073,
+      "max_speed_mps": 3.2855312585103276,
+      "recorded_horizontal_path_m": 10.34652121685681,
+      "within_10m": false,
+      "mean_pixel": 121.2808904913929,
+      "mean_frame_std": 23.484791953106015
+    },
+    "exported": true,
+    "file": "train/flight-148.npz"
+  },
+  {
+    "id": "flight-149",
+    "height": 1.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1149,
+    "repeat_of": null,
+    "split": "train",
+    "data": {
+      "frames": 996,
+      "poses": 1643,
+      "duration_s": 32.815999999999995,
+      "max_height_m": 0.8872411762353587,
+      "max_speed_mps": 1.6258788246302875,
+      "recorded_horizontal_path_m": 10.073715378171995,
+      "within_10m": false,
+      "mean_pixel": 111.87624153841931,
+      "mean_frame_std": 26.80334017521475
+    },
+    "exported": true,
+    "file": "train/flight-149.npz"
+  },
+  {
+    "id": "flight-150",
+    "height": 2.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1150,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1111,
+      "poses": 1832,
+      "duration_s": 36.612,
+      "max_height_m": 2.4475731799201834,
+      "max_speed_mps": 3.0546805077859585,
+      "recorded_horizontal_path_m": 10.286296106261302,
+      "within_10m": false,
+      "mean_pixel": 18.510257422226598,
+      "mean_frame_std": 5.303406676152263
+    },
+    "exported": true,
+    "file": "validation/flight-150.npz"
+  },
+  {
+    "id": "flight-151",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1151,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1162,
+      "poses": 1916,
+      "duration_s": 38.288000000000004,
+      "max_height_m": 3.9477429462621156,
+      "max_speed_mps": 1.5819324841185562,
+      "recorded_horizontal_path_m": 10.02763524752039,
+      "within_10m": false,
+      "mean_pixel": 120.98376296760703,
+      "mean_frame_std": 22.441441108636806
+    },
+    "exported": true,
+    "file": "validation/flight-151.npz"
+  },
+  {
+    "id": "flight-152",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1152,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1558,
+      "poses": 2571,
+      "duration_s": 51.376000000000005,
+      "max_height_m": 0.47287332545545646,
+      "max_speed_mps": 0.5322032203020837,
+      "recorded_horizontal_path_m": 9.861964252921206,
+      "within_10m": true,
+      "mean_pixel": 138.01616248545812,
+      "mean_frame_std": 27.531669523238328
+    },
+    "exported": true,
+    "file": "validation/flight-152.npz"
+  },
+  {
+    "id": "flight-153",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1153,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1331,
+      "poses": 2196,
+      "duration_s": 43.868,
+      "max_height_m": 1.4549381710785771,
+      "max_speed_mps": 0.7346932953069208,
+      "recorded_horizontal_path_m": 9.809566319696495,
+      "within_10m": true,
+      "mean_pixel": 17.49433762502348,
+      "mean_frame_std": 5.8771745519006435
+    },
+    "exported": true,
+    "file": "validation/flight-153.npz"
+  },
+  {
+    "id": "flight-154",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1154,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1709,
+      "poses": 2818,
+      "duration_s": 56.34400000000001,
+      "max_height_m": 3.948359259226662,
+      "max_speed_mps": 0.5225304971902616,
+      "recorded_horizontal_path_m": 9.842811440914712,
+      "within_10m": true,
+      "mean_pixel": 116.53534881966793,
+      "mean_frame_std": 28.730271800944216
+    },
+    "exported": true,
+    "file": "validation/flight-154.npz"
+  },
+  {
+    "id": "flight-155",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1155,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1589,
+      "poses": 2622,
+      "duration_s": 52.403999999999996,
+      "max_height_m": 1.471424055655663,
+      "max_speed_mps": 0.5233632814884193,
+      "recorded_horizontal_path_m": 9.866158782976315,
+      "within_10m": true,
+      "mean_pixel": 142.30672036633692,
+      "mean_frame_std": 25.775865633945564
+    },
+    "exported": true,
+    "file": "validation/flight-155.npz"
+  },
+  {
+    "id": "flight-156",
+    "height": 0.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1156,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1002,
+      "poses": 1652,
+      "duration_s": 33.016,
+      "max_height_m": 0.4069099781075439,
+      "max_speed_mps": 3.066278277587793,
+      "recorded_horizontal_path_m": 10.12584134571153,
+      "within_10m": false,
+      "mean_pixel": 91.27339120586952,
+      "mean_frame_std": 25.489904070109507
+    },
+    "exported": true,
+    "file": "validation/flight-156.npz"
+  },
+  {
+    "id": "flight-157",
+    "height": 2.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1157,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1067,
+      "poses": 1761,
+      "duration_s": 35.176,
+      "max_height_m": 2.435735313119433,
+      "max_speed_mps": 3.05684803138836,
+      "recorded_horizontal_path_m": 10.434270948278675,
+      "within_10m": false,
+      "mean_pixel": 87.5518934970273,
+      "mean_frame_std": 19.106368576809242
+    },
+    "exported": true,
+    "file": "validation/flight-157.npz"
+  },
+  {
+    "id": "flight-158",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1158,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1033,
+      "poses": 1703,
+      "duration_s": 34.032,
+      "max_height_m": 0.5246073343196855,
+      "max_speed_mps": 3.2656323771047693,
+      "recorded_horizontal_path_m": 10.449702451142615,
+      "within_10m": false,
+      "mean_pixel": 81.67919921875,
+      "mean_frame_std": 25.235000991874045
+    },
+    "exported": true,
+    "file": "validation/flight-158.npz"
+  },
+  {
+    "id": "flight-159",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1159,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1632,
+      "poses": 2692,
+      "duration_s": 53.804,
+      "max_height_m": 3.060813909199206,
+      "max_speed_mps": 0.5374470955229396,
+      "recorded_horizontal_path_m": 9.910259371977531,
+      "within_10m": true,
+      "mean_pixel": 127.58492533365886,
+      "mean_frame_std": 26.48060108191434
+    },
+    "exported": true,
+    "file": "validation/flight-159.npz"
+  },
+  {
+    "id": "flight-160",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1160,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1031,
+      "poses": 1701,
+      "duration_s": 33.988,
+      "max_height_m": 0.496023124021047,
+      "max_speed_mps": 3.263001054435047,
+      "recorded_horizontal_path_m": 10.291925825442906,
+      "within_10m": false,
+      "mean_pixel": 111.16485056983511,
+      "mean_frame_std": 29.17635006756162
+    },
+    "exported": true,
+    "file": "validation/flight-160.npz"
+  },
+  {
+    "id": "flight-161",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1161,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1026,
+      "poses": 1694,
+      "duration_s": 33.812,
+      "max_height_m": 0.40966052006664677,
+      "max_speed_mps": 1.5937755887691556,
+      "recorded_horizontal_path_m": 9.906089731248317,
+      "within_10m": true,
+      "mean_pixel": 117.01813826830531,
+      "mean_frame_std": 31.551025786055035
+    },
+    "exported": true,
+    "file": "validation/flight-161.npz"
+  },
+  {
+    "id": "flight-162",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1162,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1505,
+      "poses": 2484,
+      "duration_s": 49.611999999999995,
+      "max_height_m": 0.4204238123346491,
+      "max_speed_mps": 0.5316064235644308,
+      "recorded_horizontal_path_m": 9.709173564061931,
+      "within_10m": true,
+      "mean_pixel": 115.56940536752492,
+      "mean_frame_std": 30.195802494903866
+    },
+    "exported": true,
+    "file": "validation/flight-162.npz"
+  },
+  {
+    "id": "flight-163",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1163,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1271,
+      "poses": 2098,
+      "duration_s": 41.896,
+      "max_height_m": 0.4413976354196687,
+      "max_speed_mps": 0.7438187868824776,
+      "recorded_horizontal_path_m": 9.697004480294035,
+      "within_10m": true,
+      "mean_pixel": 16.63038165845053,
+      "mean_frame_std": 6.010322120942795
+    },
+    "exported": true,
+    "file": "validation/flight-163.npz"
+  },
+  {
+    "id": "flight-164",
+    "height": 4.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1164,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1114,
+      "poses": 1839,
+      "duration_s": 36.716,
+      "max_height_m": 3.9387640470650047,
+      "max_speed_mps": 1.616350448937624,
+      "recorded_horizontal_path_m": 10.026318237880913,
+      "within_10m": false,
+      "mean_pixel": 117.56136958945804,
+      "mean_frame_std": 26.28548893079097
+    },
+    "exported": true,
+    "file": "validation/flight-164.npz"
+  },
+  {
+    "id": "flight-165",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1165,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1492,
+      "poses": 2464,
+      "duration_s": 49.2,
+      "max_height_m": 0.5389954046642329,
+      "max_speed_mps": 0.5267146829854864,
+      "recorded_horizontal_path_m": 9.789402890391354,
+      "within_10m": true,
+      "mean_pixel": 114.30577042403235,
+      "mean_frame_std": 28.092722324292307
+    },
+    "exported": true,
+    "file": "validation/flight-165.npz"
+  },
+  {
+    "id": "flight-166",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1166,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1416,
+      "poses": 2337,
+      "duration_s": 46.684,
+      "max_height_m": 3.9898886233653164,
+      "max_speed_mps": 0.736453264458517,
+      "recorded_horizontal_path_m": 9.94385832886882,
+      "within_10m": true,
+      "mean_pixel": 123.52115644034693,
+      "mean_frame_std": 28.872107829209764
+    },
+    "exported": true,
+    "file": "validation/flight-166.npz"
+  },
+  {
+    "id": "flight-167",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1167,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1246,
+      "poses": 2057,
+      "duration_s": 41.072,
+      "max_height_m": 1.1273473895739226,
+      "max_speed_mps": 0.7300474424991641,
+      "recorded_horizontal_path_m": 9.77224137814977,
+      "within_10m": true,
+      "mean_pixel": 104.96264785595154,
+      "mean_frame_std": 24.96875764695575
+    },
+    "exported": true,
+    "file": "validation/flight-167.npz"
+  },
+  {
+    "id": "flight-169",
+    "height": 4.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1169,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1186,
+      "poses": 1956,
+      "duration_s": 39.1,
+      "max_height_m": 4.018265091242024,
+      "max_speed_mps": 1.5915653510250514,
+      "recorded_horizontal_path_m": 10.021607170816754,
+      "within_10m": false,
+      "mean_pixel": 145.09010394709105,
+      "mean_frame_std": 25.6665612444458
+    },
+    "exported": true,
+    "file": "validation/flight-169.npz"
+  },
+  {
+    "id": "flight-170",
+    "height": 3.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1170,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1107,
+      "poses": 1826,
+      "duration_s": 36.472,
+      "max_height_m": 2.963226416545501,
+      "max_speed_mps": 1.5953517120579976,
+      "recorded_horizontal_path_m": 10.049898975491404,
+      "within_10m": false,
+      "mean_pixel": 117.2578978499746,
+      "mean_frame_std": 26.4772422952761
+    },
+    "exported": true,
+    "file": "validation/flight-170.npz"
+  },
+  {
+    "id": "flight-171",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1171,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1067,
+      "poses": 1760,
+      "duration_s": 35.147999999999996,
+      "max_height_m": 1.4550395837666972,
+      "max_speed_mps": 3.2678175797731828,
+      "recorded_horizontal_path_m": 10.372722683019106,
+      "within_10m": false,
+      "mean_pixel": 18.17834346810567,
+      "mean_frame_std": 5.8386798404837865
+    },
+    "exported": true,
+    "file": "validation/flight-171.npz"
+  },
+  {
+    "id": "flight-172",
+    "height": 1.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1172,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1066,
+      "poses": 1760,
+      "duration_s": 35.135999999999996,
+      "max_height_m": 1.3913492285624403,
+      "max_speed_mps": 3.0743995454114086,
+      "recorded_horizontal_path_m": 10.34452673962088,
+      "within_10m": false,
+      "mean_pixel": 85.65818594812676,
+      "mean_frame_std": 21.23358648917896
+    },
+    "exported": true,
+    "file": "validation/flight-172.npz"
+  },
+  {
+    "id": "flight-173",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1173,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1516,
+      "poses": 2500,
+      "duration_s": 49.967999999999996,
+      "max_height_m": 4.916724991904837,
+      "max_speed_mps": 0.7357175830799191,
+      "recorded_horizontal_path_m": 10.002785596141448,
+      "within_10m": false,
+      "mean_pixel": 87.72044352428266,
+      "mean_frame_std": 25.235985566832245
+    },
+    "exported": true,
+    "file": "validation/flight-173.npz"
+  },
+  {
+    "id": "flight-174",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1174,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1036,
+      "poses": 1711,
+      "duration_s": 34.156,
+      "max_height_m": 0.4802858225768729,
+      "max_speed_mps": 1.6149658549878272,
+      "recorded_horizontal_path_m": 9.949298895956973,
+      "within_10m": true,
+      "mean_pixel": 116.38789444264297,
+      "mean_frame_std": 31.511760748612364
+    },
+    "exported": true,
+    "file": "validation/flight-174.npz"
+  },
+  {
+    "id": "flight-175",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1175,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1032,
+      "poses": 1703,
+      "duration_s": 34.012,
+      "max_height_m": 1.4864001085564043,
+      "max_speed_mps": 1.6143287095823753,
+      "recorded_horizontal_path_m": 9.973559610546184,
+      "within_10m": true,
+      "mean_pixel": 124.87902193291242,
+      "mean_frame_std": 25.11648346874886
+    },
+    "exported": true,
+    "file": "validation/flight-175.npz"
+  },
+  {
+    "id": "flight-176",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1176,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1142,
+      "poses": 1883,
+      "duration_s": 37.624,
+      "max_height_m": 2.983704339051419,
+      "max_speed_mps": 1.618576808293838,
+      "recorded_horizontal_path_m": 10.086813974832832,
+      "within_10m": false,
+      "mean_pixel": 143.8536554393334,
+      "mean_frame_std": 23.497304101740095
+    },
+    "exported": true,
+    "file": "validation/flight-176.npz"
+  },
+  {
+    "id": "flight-177",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1177,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1187,
+      "poses": 1959,
+      "duration_s": 39.12,
+      "max_height_m": 3.973213376353383,
+      "max_speed_mps": 1.6284233252532228,
+      "recorded_horizontal_path_m": 10.032700540302834,
+      "within_10m": false,
+      "mean_pixel": 144.29426884510585,
+      "mean_frame_std": 23.29474269551055
+    },
+    "exported": true,
+    "file": "validation/flight-177.npz"
+  },
+  {
+    "id": "flight-178",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1178,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1093,
+      "poses": 1804,
+      "duration_s": 36.036,
+      "max_height_m": 2.449033159814436,
+      "max_speed_mps": 1.5882222427240489,
+      "recorded_horizontal_path_m": 9.90159578030635,
+      "within_10m": true,
+      "mean_pixel": 18.975144786782366,
+      "mean_frame_std": 5.199001628176316
+    },
+    "exported": true,
+    "file": "validation/flight-178.npz"
+  },
+  {
+    "id": "flight-179",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1179,
+    "repeat_of": null,
+    "split": "validation",
+    "data": {
+      "frames": 1321,
+      "poses": 2179,
+      "duration_s": 43.536,
+      "max_height_m": 0.915181763699137,
+      "max_speed_mps": 0.7494809746958051,
+      "recorded_horizontal_path_m": 9.769994589397934,
+      "within_10m": true,
+      "mean_pixel": 119.56807697766844,
+      "mean_frame_std": 29.380854966020504
+    },
+    "exported": true,
+    "file": "validation/flight-179.npz"
+  },
+  {
+    "id": "flight-180",
+    "height": 4.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1180,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1179,
+      "poses": 1945,
+      "duration_s": 38.852,
+      "max_height_m": 4.000745776289738,
+      "max_speed_mps": 3.0966434448008453,
+      "recorded_horizontal_path_m": 10.358279963255374,
+      "within_10m": false,
+      "mean_pixel": 18.123619642573153,
+      "mean_frame_std": 5.200597300498208
+    },
+    "exported": true,
+    "file": "test/flight-180.npz"
+  },
+  {
+    "id": "flight-181",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1181,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1337,
+      "poses": 2207,
+      "duration_s": 44.072,
+      "max_height_m": 1.4300081404779097,
+      "max_speed_mps": 0.7383128984292693,
+      "recorded_horizontal_path_m": 9.94315054759873,
+      "within_10m": true,
+      "mean_pixel": 121.99563176362659,
+      "mean_frame_std": 28.071208746850278
+    },
+    "exported": true,
+    "file": "test/flight-181.npz"
+  },
+  {
+    "id": "flight-182",
+    "height": 0.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1182,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1046,
+      "poses": 1727,
+      "duration_s": 34.483999999999995,
+      "max_height_m": 0.41366613091400317,
+      "max_speed_mps": 3.06305033727309,
+      "recorded_horizontal_path_m": 10.1761267391228,
+      "within_10m": false,
+      "mean_pixel": 118.78207601689472,
+      "mean_frame_std": 24.876971608641515
+    },
+    "exported": true,
+    "file": "test/flight-182.npz"
+  },
+  {
+    "id": "flight-183",
+    "height": 1.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1183,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1057,
+      "poses": 1744,
+      "duration_s": 34.824,
+      "max_height_m": 0.9287461759120234,
+      "max_speed_mps": 1.6234893207811054,
+      "recorded_horizontal_path_m": 9.92319168191401,
+      "within_10m": true,
+      "mean_pixel": 115.56101390654565,
+      "mean_frame_std": 28.386926054060613
+    },
+    "exported": true,
+    "file": "test/flight-183.npz"
+  },
+  {
+    "id": "flight-184",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1184,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1534,
+      "poses": 2531,
+      "duration_s": 50.56400000000001,
+      "max_height_m": 0.9540298674968,
+      "max_speed_mps": 0.5347507431881219,
+      "recorded_horizontal_path_m": 9.820875274729032,
+      "within_10m": true,
+      "mean_pixel": 18.360732097202984,
+      "mean_frame_std": 5.398960689808044
+    },
+    "exported": true,
+    "file": "test/flight-184.npz"
+  },
+  {
+    "id": "flight-185",
+    "height": 3.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1185,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1105,
+      "poses": 1823,
+      "duration_s": 36.412,
+      "max_height_m": 3.021426820619425,
+      "max_speed_mps": 1.6027040107080188,
+      "recorded_horizontal_path_m": 10.01197497323546,
+      "within_10m": false,
+      "mean_pixel": 144.78389754489535,
+      "mean_frame_std": 25.62638540908335
+    },
+    "exported": true,
+    "file": "test/flight-185.npz"
+  },
+  {
+    "id": "flight-186",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1186,
+    "repeat_of": null,
+    "split": "test",
+    "data": null,
+    "exported": false
+  },
+  {
+    "id": "flight-187",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1187,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1252,
+      "poses": 2066,
+      "duration_s": 41.268,
+      "max_height_m": 5.007990908434845,
+      "max_speed_mps": 1.6170073717021614,
+      "recorded_horizontal_path_m": 10.122589595717773,
+      "within_10m": false,
+      "mean_pixel": 120.92525318864816,
+      "mean_frame_std": 20.96998419837978
+    },
+    "exported": true,
+    "file": "test/flight-187.npz"
+  },
+  {
+    "id": "flight-188",
+    "height": 1.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1188,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 987,
+      "poses": 1628,
+      "duration_s": 32.519999999999996,
+      "max_height_m": 0.9490559380271375,
+      "max_speed_mps": 1.6396927250104916,
+      "recorded_horizontal_path_m": 10.009016643285019,
+      "within_10m": false,
+      "mean_pixel": 137.5200234889501,
+      "mean_frame_std": 27.832423624595208
+    },
+    "exported": true,
+    "file": "test/flight-188.npz"
+  },
+  {
+    "id": "flight-189",
+    "height": 4.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1189,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1644,
+      "poses": 2714,
+      "duration_s": 54.21999999999999,
+      "max_height_m": 3.9154136804723976,
+      "max_speed_mps": 0.5277271626518962,
+      "recorded_horizontal_path_m": 9.96803079926703,
+      "within_10m": true,
+      "mean_pixel": 91.43818653412978,
+      "mean_frame_std": 20.179677597923284
+    },
+    "exported": true,
+    "file": "test/flight-189.npz"
+  },
+  {
+    "id": "flight-190",
+    "height": 0.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1190,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 968,
+      "poses": 1596,
+      "duration_s": 31.892000000000003,
+      "max_height_m": 0.44070728252329594,
+      "max_speed_mps": 1.608114922503379,
+      "recorded_horizontal_path_m": 9.92665755491821,
+      "within_10m": true,
+      "mean_pixel": 83.4893629846494,
+      "mean_frame_std": 24.634653424013887
+    },
+    "exported": true,
+    "file": "test/flight-190.npz"
+  },
+  {
+    "id": "flight-191",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1191,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1108,
+      "poses": 1827,
+      "duration_s": 36.504,
+      "max_height_m": 2.967665801398419,
+      "max_speed_mps": 1.6015959507811353,
+      "recorded_horizontal_path_m": 9.966007866598867,
+      "within_10m": true,
+      "mean_pixel": 90.56238806548961,
+      "mean_frame_std": 16.285990570278766
+    },
+    "exported": true,
+    "file": "test/flight-191.npz"
+  },
+  {
+    "id": "flight-192",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1192,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1761,
+      "poses": 2905,
+      "duration_s": 58.064,
+      "max_height_m": 4.9266051204701276,
+      "max_speed_mps": 0.5262761706316195,
+      "recorded_horizontal_path_m": 9.9531798200664,
+      "within_10m": true,
+      "mean_pixel": 141.5444453779369,
+      "mean_frame_std": 28.462084804983878
+    },
+    "exported": true,
+    "file": "test/flight-192.npz"
+  },
+  {
+    "id": "flight-193",
+    "height": 0.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 1,
+    "seed": 1193,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1032,
+      "poses": 1703,
+      "duration_s": 34.012,
+      "max_height_m": 0.4122343941563878,
+      "max_speed_mps": 3.0790531999073143,
+      "recorded_horizontal_path_m": 10.299880298779655,
+      "within_10m": false,
+      "mean_pixel": 78.85394996820494,
+      "mean_frame_std": 24.21142923774238
+    },
+    "exported": true,
+    "file": "test/flight-193.npz"
+  },
+  {
+    "id": "flight-194",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1194,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1767,
+      "poses": 2914,
+      "duration_s": 58.26,
+      "max_height_m": 4.966781194354417,
+      "max_speed_mps": 0.52623644192654,
+      "recorded_horizontal_path_m": 10.066919999645911,
+      "within_10m": false,
+      "mean_pixel": 18.833073718033745,
+      "mean_frame_std": 5.349955927242678
+    },
+    "exported": true,
+    "file": "test/flight-194.npz"
+  },
+  {
+    "id": "flight-195",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1195,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1401,
+      "poses": 2314,
+      "duration_s": 46.199999999999996,
+      "max_height_m": 2.968097064821598,
+      "max_speed_mps": 0.7427029790955313,
+      "recorded_horizontal_path_m": 9.797017993692588,
+      "within_10m": true,
+      "mean_pixel": 18.34445697966854,
+      "mean_frame_std": 5.731334209795942
+    },
+    "exported": true,
+    "file": "test/flight-195.npz"
+  },
+  {
+    "id": "flight-196",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1196,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1079,
+      "poses": 1780,
+      "duration_s": 35.556,
+      "max_height_m": 2.948569036621022,
+      "max_speed_mps": 3.2682055665344363,
+      "recorded_horizontal_path_m": 10.273638706891864,
+      "within_10m": false,
+      "mean_pixel": 145.29050743237372,
+      "mean_frame_std": 24.335655557387692
+    },
+    "exported": true,
+    "file": "test/flight-196.npz"
+  },
+  {
+    "id": "flight-197",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1197,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1004,
+      "poses": 1657,
+      "duration_s": 33.08,
+      "max_height_m": 0.9537791472424699,
+      "max_speed_mps": 1.6142080856581063,
+      "recorded_horizontal_path_m": 9.942138776546548,
+      "within_10m": true,
+      "mean_pixel": 18.073657518364044,
+      "mean_frame_std": 6.005176041220777
+    },
+    "exported": true,
+    "file": "test/flight-197.npz"
+  },
+  {
+    "id": "flight-198",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1198,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1518,
+      "poses": 2504,
+      "duration_s": 50.032,
+      "max_height_m": 1.4407662245260529,
+      "max_speed_mps": 0.5313073792435725,
+      "recorded_horizontal_path_m": 9.794763939669206,
+      "within_10m": true,
+      "mean_pixel": 91.65447475347908,
+      "mean_frame_std": 20.065961290650048
+    },
+    "exported": true,
+    "file": "test/flight-198.npz"
+  },
+  {
+    "id": "flight-199",
+    "height": 0.5,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 0,
+    "seed": 1199,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 971,
+      "poses": 1602,
+      "duration_s": 32.012,
+      "max_height_m": 0.4399237176992267,
+      "max_speed_mps": 3.061094089715336,
+      "recorded_horizontal_path_m": 10.134550524755804,
+      "within_10m": false,
+      "mean_pixel": 115.91415427273752,
+      "mean_frame_std": 30.903088709350477
+    },
+    "exported": true,
+    "file": "test/flight-199.npz"
+  },
+  {
+    "id": "flight-200",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1200,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1769,
+      "poses": 2917,
+      "duration_s": 58.316,
+      "max_height_m": 4.936762303537141,
+      "max_speed_mps": 0.5364868754758467,
+      "recorded_horizontal_path_m": 9.934458514486218,
+      "within_10m": true,
+      "mean_pixel": 129.17375718758834,
+      "mean_frame_std": 28.370949161181592
+    },
+    "exported": true,
+    "file": "test/flight-200.npz"
+  },
+  {
+    "id": "flight-201",
+    "height": 3.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1201,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1416,
+      "poses": 2336,
+      "duration_s": 46.668,
+      "max_height_m": 2.987822988296596,
+      "max_speed_mps": 0.7353349897881746,
+      "recorded_horizontal_path_m": 9.891425324751825,
+      "within_10m": true,
+      "mean_pixel": 102.58893546411547,
+      "mean_frame_std": 26.2492039947359
+    },
+    "exported": true,
+    "file": "test/flight-201.npz"
+  },
+  {
+    "id": "flight-202",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1202,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1219,
+      "poses": 2011,
+      "duration_s": 40.18,
+      "max_height_m": 4.956599424969533,
+      "max_speed_mps": 1.6062604367031743,
+      "recorded_horizontal_path_m": 9.97696353549107,
+      "within_10m": true,
+      "mean_pixel": 125.27230111451497,
+      "mean_frame_std": 24.97159522997668
+    },
+    "exported": true,
+    "file": "test/flight-202.npz"
+  },
+  {
+    "id": "flight-203",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1203,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1065,
+      "poses": 1758,
+      "duration_s": 35.083999999999996,
+      "max_height_m": 3.983862152185701,
+      "max_speed_mps": 3.2863340577166547,
+      "recorded_horizontal_path_m": 10.363377123985613,
+      "within_10m": false,
+      "mean_pixel": 120.19160821046069,
+      "mean_frame_std": 20.23135926573773
+    },
+    "exported": true,
+    "file": "test/flight-203.npz"
+  },
+  {
+    "id": "flight-204",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1204,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1090,
+      "poses": 1799,
+      "duration_s": 35.93600000000001,
+      "max_height_m": 3.926454910198019,
+      "max_speed_mps": 3.2940193241009936,
+      "recorded_horizontal_path_m": 10.347787912818031,
+      "within_10m": false,
+      "mean_pixel": 129.5827439614392,
+      "mean_frame_std": 24.484419209784473
+    },
+    "exported": true,
+    "file": "test/flight-204.npz"
+  },
+  {
+    "id": "flight-205",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1205,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1487,
+      "poses": 2454,
+      "duration_s": 49.012,
+      "max_height_m": 1.5092476931739702,
+      "max_speed_mps": 0.5294201960868168,
+      "recorded_horizontal_path_m": 9.819386113746473,
+      "within_10m": true,
+      "mean_pixel": 114.59052494667326,
+      "mean_frame_std": 24.127660301687754
+    },
+    "exported": true,
+    "file": "test/flight-205.npz"
+  },
+  {
+    "id": "flight-206",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1206,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 934,
+      "poses": 1542,
+      "duration_s": 30.772,
+      "max_height_m": 0.44990018816499533,
+      "max_speed_mps": 1.6079236667699124,
+      "recorded_horizontal_path_m": 9.941462124032418,
+      "within_10m": true,
+      "mean_pixel": 110.64564504357936,
+      "mean_frame_std": 29.304507949087167
+    },
+    "exported": false
+  },
+  {
+    "id": "flight-207",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1207,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1104,
+      "poses": 1820,
+      "duration_s": 36.38,
+      "max_height_m": 2.439626490519254,
+      "max_speed_mps": 1.6062574775338807,
+      "recorded_horizontal_path_m": 10.012367928669528,
+      "within_10m": false,
+      "mean_pixel": 125.93100616897362,
+      "mean_frame_std": 25.44695494137131
+    },
+    "exported": true,
+    "file": "test/flight-207.npz"
+  },
+  {
+    "id": "flight-208",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1208,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1221,
+      "poses": 2014,
+      "duration_s": 40.232,
+      "max_height_m": 4.979038949968854,
+      "max_speed_mps": 3.0609799168837966,
+      "recorded_horizontal_path_m": 10.405301681791105,
+      "within_10m": false,
+      "mean_pixel": 127.27094470624743,
+      "mean_frame_std": 26.449281694207276
+    },
+    "exported": true,
+    "file": "test/flight-208.npz"
+  },
+  {
+    "id": "flight-209",
+    "height": 1.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1209,
+    "repeat_of": null,
+    "split": "test",
+    "data": {
+      "frames": 1000,
+      "poses": 1650,
+      "duration_s": 32.940000000000005,
+      "max_height_m": 0.9379076364893859,
+      "max_speed_mps": 3.0446340562989422,
+      "recorded_horizontal_path_m": 10.234397640181868,
+      "within_10m": false,
+      "mean_pixel": 124.86772778320312,
+      "mean_frame_std": 25.696433750104152
+    },
+    "exported": true,
+    "file": "test/flight-209.npz"
+  },
+  {
+    "id": "flight-210",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1077,
+    "repeat_of": "flight-077",
+    "split": "train",
+    "data": {
+      "frames": 1114,
+      "poses": 1838,
+      "duration_s": 36.711999999999996,
+      "max_height_m": 2.9634953598413363,
+      "max_speed_mps": 3.2539738893875256,
+      "recorded_horizontal_path_m": 10.387541454925042,
+      "within_10m": false,
+      "mean_pixel": 89.70306144454106,
+      "mean_frame_std": 17.921810663397963
+    },
+    "exported": true,
+    "file": "train/flight-210.npz"
+  },
+  {
+    "id": "flight-211",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1074,
+    "repeat_of": "flight-074",
+    "split": "train",
+    "data": {
+      "frames": 1530,
+      "poses": 2525,
+      "duration_s": 50.456,
+      "max_height_m": 4.947990808086741,
+      "max_speed_mps": 0.7331786423566943,
+      "recorded_horizontal_path_m": 9.883341641741922,
+      "within_10m": true,
+      "mean_pixel": 124.80116070516749,
+      "mean_frame_std": 31.688089138179393
+    },
+    "exported": true,
+    "file": "train/flight-211.npz"
+  },
+  {
+    "id": "flight-212",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 3,
+    "seed": 1044,
+    "repeat_of": "flight-044",
+    "split": "train",
+    "data": {
+      "frames": 1541,
+      "poses": 2542,
+      "duration_s": 50.792,
+      "max_height_m": 0.9365615520043339,
+      "max_speed_mps": 0.5218448646770643,
+      "recorded_horizontal_path_m": 9.858569878022454,
+      "within_10m": true,
+      "mean_pixel": 139.64989695713012,
+      "mean_frame_std": 25.401807331861836
+    },
+    "exported": true,
+    "file": "train/flight-212.npz"
+  },
+  {
+    "id": "flight-213",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1130,
+    "repeat_of": "flight-130",
+    "split": "train",
+    "data": {
+      "frames": 976,
+      "poses": 1612,
+      "duration_s": 32.164,
+      "max_height_m": 0.4639671819157284,
+      "max_speed_mps": 1.5892053140515205,
+      "recorded_horizontal_path_m": 9.965384729059366,
+      "within_10m": true,
+      "mean_pixel": 112.32944350946146,
+      "mean_frame_std": 31.14163019705068
+    },
+    "exported": true,
+    "file": "train/flight-213.npz"
+  },
+  {
+    "id": "flight-214",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1060,
+    "repeat_of": "flight-060",
+    "split": "train",
+    "data": {
+      "frames": 1017,
+      "poses": 1678,
+      "duration_s": 33.519999999999996,
+      "max_height_m": 0.9483149981762052,
+      "max_speed_mps": 3.2787149774808633,
+      "recorded_horizontal_path_m": 10.364505418045344,
+      "within_10m": false,
+      "mean_pixel": 86.26742832780236,
+      "mean_frame_std": 21.76794071758128
+    },
+    "exported": true,
+    "file": "train/flight-214.npz"
+  },
+  {
+    "id": "flight-215",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1123,
+    "repeat_of": "flight-123",
+    "split": "train",
+    "data": {
+      "frames": 1177,
+      "poses": 1942,
+      "duration_s": 38.788,
+      "max_height_m": 4.019199464712927,
+      "max_speed_mps": 3.25360218308334,
+      "recorded_horizontal_path_m": 10.39886328498442,
+      "within_10m": false,
+      "mean_pixel": 90.58037121820571,
+      "mean_frame_std": 17.51643023449676
+    },
+    "exported": true,
+    "file": "train/flight-215.npz"
+  },
+  {
+    "id": "flight-216",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1042,
+    "repeat_of": "flight-042",
+    "split": "train",
+    "data": {
+      "frames": 1572,
+      "poses": 2594,
+      "duration_s": 51.836,
+      "max_height_m": 0.9610068565788488,
+      "max_speed_mps": 0.5137917268988962,
+      "recorded_horizontal_path_m": 9.769700838067125,
+      "within_10m": true,
+      "mean_pixel": 116.14834819919886,
+      "mean_frame_std": 26.29229500013254
+    },
+    "exported": true,
+    "file": "train/flight-216.npz"
+  },
+  {
+    "id": "flight-217",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 2,
+    "seed": 1007,
+    "repeat_of": "flight-007",
+    "split": "train",
+    "data": {
+      "frames": 1210,
+      "poses": 1996,
+      "duration_s": 39.876,
+      "max_height_m": 4.95689179993633,
+      "max_speed_mps": 3.0883526384388786,
+      "recorded_horizontal_path_m": 10.374790552076698,
+      "within_10m": false,
+      "mean_pixel": 17.569999757877067,
+      "mean_frame_std": 5.730046963136198
+    },
+    "exported": true,
+    "file": "train/flight-217.npz"
+  },
+  {
+    "id": "flight-218",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 2,
+    "seed": 1075,
+    "repeat_of": "flight-075",
+    "split": "train",
+    "data": {
+      "frames": 1291,
+      "poses": 2130,
+      "duration_s": 42.568,
+      "max_height_m": 0.9368405621499176,
+      "max_speed_mps": 0.7337021293065704,
+      "recorded_horizontal_path_m": 9.814095035273665,
+      "within_10m": true,
+      "mean_pixel": 17.42948363974148,
+      "mean_frame_std": 5.934454399015151
+    },
+    "exported": true,
+    "file": "train/flight-218.npz"
+  },
+  {
+    "id": "flight-219",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 3,
+    "seed": 1196,
+    "repeat_of": "flight-196",
+    "split": "test",
+    "data": {
+      "frames": 1027,
+      "poses": 1696,
+      "duration_s": 33.843999999999994,
+      "max_height_m": 2.9732163066776804,
+      "max_speed_mps": 3.251351101233893,
+      "recorded_horizontal_path_m": 10.309315161577095,
+      "within_10m": false,
+      "mean_pixel": 146.54390870329235,
+      "mean_frame_std": 23.315240282737633
+    },
+    "exported": true,
+    "file": "test/flight-219.npz"
+  },
+  {
+    "id": "flight-220",
+    "height": 1.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 2,
+    "seed": 1171,
+    "repeat_of": "flight-171",
+    "split": "validation",
+    "data": {
+      "frames": 974,
+      "poses": 1607,
+      "duration_s": 32.092,
+      "max_height_m": 1.4325048740927946,
+      "max_speed_mps": 3.2693824460876475,
+      "recorded_horizontal_path_m": 10.271324398044072,
+      "within_10m": false,
+      "mean_pixel": 19.213596477156056,
+      "mean_frame_std": 5.441859222152718
+    },
+    "exported": true,
+    "file": "validation/flight-220.npz"
+  },
+  {
+    "id": "flight-221",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 1,
+    "seed": 1003,
+    "repeat_of": "flight-003",
+    "split": "train",
+    "data": {
+      "frames": 1181,
+      "poses": 1948,
+      "duration_s": 38.932,
+      "max_height_m": 4.995361551931355,
+      "max_speed_mps": 3.274393888757747,
+      "recorded_horizontal_path_m": 10.427238666312958,
+      "within_10m": false,
+      "mean_pixel": 91.5170336149185,
+      "mean_frame_std": 19.666757262571398
+    },
+    "exported": true,
+    "file": "train/flight-221.npz"
+  },
+  {
+    "id": "flight-222",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1173,
+    "repeat_of": "flight-173",
+    "split": "validation",
+    "data": {
+      "frames": 1516,
+      "poses": 2499,
+      "duration_s": 49.971999999999994,
+      "max_height_m": 4.954010589868202,
+      "max_speed_mps": 0.731124667548967,
+      "recorded_horizontal_path_m": 9.914166349844763,
+      "within_10m": true,
+      "mean_pixel": 86.78697796421504,
+      "mean_frame_std": 24.862833349731368
+    },
+    "exported": true,
+    "file": "validation/flight-222.npz"
+  },
+  {
+    "id": "flight-223",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1076,
+    "repeat_of": "flight-076",
+    "split": "train",
+    "data": {
+      "frames": 1295,
+      "poses": 2137,
+      "duration_s": 42.684,
+      "max_height_m": 0.423887708872525,
+      "max_speed_mps": 0.7259963454598215,
+      "recorded_horizontal_path_m": 9.907755912655478,
+      "within_10m": true,
+      "mean_pixel": 77.45179137005309,
+      "mean_frame_std": 24.503709153067486
+    },
+    "exported": true,
+    "file": "train/flight-223.npz"
+  },
+  {
+    "id": "flight-224",
+    "height": 3.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 3,
+    "seed": 1048,
+    "repeat_of": "flight-048",
+    "split": "train",
+    "data": {
+      "frames": 1156,
+      "poses": 1908,
+      "duration_s": 38.108,
+      "max_height_m": 3.004079228868013,
+      "max_speed_mps": 3.07312356297135,
+      "recorded_horizontal_path_m": 10.418212130451032,
+      "within_10m": false,
+      "mean_pixel": 125.4031139756569,
+      "mean_frame_std": 28.139758260375395
+    },
+    "exported": true,
+    "file": "train/flight-224.npz"
+  },
+  {
+    "id": "flight-225",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 4,
+    "seed": 1005,
+    "repeat_of": "flight-005",
+    "split": "train",
+    "data": {
+      "frames": 1336,
+      "poses": 2204,
+      "duration_s": 44.024,
+      "max_height_m": 1.4487366264667405,
+      "max_speed_mps": 0.7398909575790379,
+      "recorded_horizontal_path_m": 9.880805610344408,
+      "within_10m": true,
+      "mean_pixel": 104.47224563324522,
+      "mean_frame_std": 25.007552927599882
+    },
+    "exported": true,
+    "file": "train/flight-225.npz"
+  },
+  {
+    "id": "flight-226",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1097,
+    "repeat_of": "flight-097",
+    "split": "train",
+    "data": {
+      "frames": 1401,
+      "poses": 2312,
+      "duration_s": 46.188,
+      "max_height_m": 2.4919421992921555,
+      "max_speed_mps": 0.7411992738128758,
+      "recorded_horizontal_path_m": 9.853482964131919,
+      "within_10m": true,
+      "mean_pixel": 120.31891265585965,
+      "mean_frame_std": 27.992737169547734
+    },
+    "exported": true,
+    "file": "train/flight-226.npz"
+  },
+  {
+    "id": "flight-227",
+    "height": 3.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1068,
+    "repeat_of": "flight-068",
+    "split": "train",
+    "data": {
+      "frames": 1129,
+      "poses": 1863,
+      "duration_s": 37.216,
+      "max_height_m": 2.9248887780237274,
+      "max_speed_mps": 1.6273468020541644,
+      "recorded_horizontal_path_m": 9.999100401158707,
+      "within_10m": true,
+      "mean_pixel": 122.51895365955768,
+      "mean_frame_std": 25.33305276637912
+    },
+    "exported": true,
+    "file": "train/flight-227.npz"
+  },
+  {
+    "id": "flight-228",
+    "height": 0.5,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1165,
+    "repeat_of": "flight-165",
+    "split": "validation",
+    "data": {
+      "frames": 1535,
+      "poses": 2533,
+      "duration_s": 50.616,
+      "max_height_m": 0.5113103593950324,
+      "max_speed_mps": 0.5351102661109535,
+      "recorded_horizontal_path_m": 9.801860884169773,
+      "within_10m": true,
+      "mean_pixel": 113.47396140828583,
+      "mean_frame_std": 27.712881419311778
+    },
+    "exported": true,
+    "file": "validation/flight-228.npz"
+  },
+  {
+    "id": "flight-229",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1179,
+    "repeat_of": "flight-179",
+    "split": "validation",
+    "data": {
+      "frames": 1298,
+      "poses": 2141,
+      "duration_s": 42.775999999999996,
+      "max_height_m": 0.9690850477158257,
+      "max_speed_mps": 0.7286882700429987,
+      "recorded_horizontal_path_m": 9.834300526538582,
+      "within_10m": true,
+      "mean_pixel": 120.37550069518008,
+      "mean_frame_std": 28.599366646539032
+    },
+    "exported": true,
+    "file": "validation/flight-229.npz"
+  },
+  {
+    "id": "flight-230",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 3,
+    "seed": 1053,
+    "repeat_of": "flight-053",
+    "split": "train",
+    "data": {
+      "frames": 1365,
+      "poses": 2252,
+      "duration_s": 45.0,
+      "max_height_m": 2.410821723641233,
+      "max_speed_mps": 0.7329991694593244,
+      "recorded_horizontal_path_m": 9.762078054317078,
+      "within_10m": true,
+      "mean_pixel": 133.33273809523808,
+      "mean_frame_std": 26.149133755335278
+    },
+    "exported": true,
+    "file": "train/flight-230.npz"
+  },
+  {
+    "id": "flight-231",
+    "height": 1.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1081,
+    "repeat_of": "flight-081",
+    "split": "train",
+    "data": {
+      "frames": 997,
+      "poses": 1645,
+      "duration_s": 32.872,
+      "max_height_m": 1.0102238453077297,
+      "max_speed_mps": 1.6189913567889365,
+      "recorded_horizontal_path_m": 10.080389109541436,
+      "within_10m": false,
+      "mean_pixel": 86.2027476472386,
+      "mean_frame_std": 21.925588817254987
+    },
+    "exported": true,
+    "file": "train/flight-231.npz"
+  },
+  {
+    "id": "flight-232",
+    "height": 1.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 4,
+    "seed": 1040,
+    "repeat_of": "flight-040",
+    "split": "train",
+    "data": {
+      "frames": 1036,
+      "poses": 1710,
+      "duration_s": 34.156,
+      "max_height_m": 1.4268846261436117,
+      "max_speed_mps": 1.6152947532959123,
+      "recorded_horizontal_path_m": 10.006173653709931,
+      "within_10m": false,
+      "mean_pixel": 114.79606999577703,
+      "mean_frame_std": 26.254274377858035
+    },
+    "exported": true,
+    "file": "train/flight-232.npz"
+  },
+  {
+    "id": "flight-233",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 2,
+    "seed": 1197,
+    "repeat_of": "flight-197",
+    "split": "test",
+    "data": {
+      "frames": 955,
+      "poses": 1576,
+      "duration_s": 31.468,
+      "max_height_m": 1.0188271755314626,
+      "max_speed_mps": 1.6086450304713062,
+      "recorded_horizontal_path_m": 10.010071191603476,
+      "within_10m": false,
+      "mean_pixel": 18.615389806937173,
+      "mean_frame_std": 6.037578806212482
+    },
+    "exported": true,
+    "file": "test/flight-233.npz"
+  },
+  {
+    "id": "flight-234",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1117,
+    "repeat_of": "flight-117",
+    "split": "train",
+    "data": {
+      "frames": 1234,
+      "poses": 2037,
+      "duration_s": 40.664,
+      "max_height_m": 0.9281624978628172,
+      "max_speed_mps": 0.7362781230818718,
+      "recorded_horizontal_path_m": 9.9381801994377,
+      "within_10m": true,
+      "mean_pixel": 84.34051088305308,
+      "mean_frame_std": 20.8882277396143
+    },
+    "exported": true,
+    "file": "train/flight-234.npz"
+  },
+  {
+    "id": "flight-235",
+    "height": 0.5,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 2,
+    "seed": 1108,
+    "repeat_of": "flight-108",
+    "split": "train",
+    "data": {
+      "frames": 965,
+      "poses": 1593,
+      "duration_s": 31.804000000000002,
+      "max_height_m": 0.596731845690443,
+      "max_speed_mps": 1.6137490894524615,
+      "recorded_horizontal_path_m": 10.024281105647669,
+      "within_10m": false,
+      "mean_pixel": 16.774870972312176,
+      "mean_frame_std": 6.060483624301489
+    },
+    "exported": true,
+    "file": "train/flight-235.npz"
+  },
+  {
+    "id": "flight-236",
+    "height": 5.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1200,
+    "repeat_of": "flight-200",
+    "split": "test",
+    "data": {
+      "frames": 1731,
+      "poses": 2856,
+      "duration_s": 57.072,
+      "max_height_m": 4.994437785688279,
+      "max_speed_mps": 0.5201980695242985,
+      "recorded_horizontal_path_m": 9.862599682666486,
+      "within_10m": true,
+      "mean_pixel": 129.9706596846115,
+      "mean_frame_std": 28.271126657269026
+    },
+    "exported": true,
+    "file": "test/flight-236.npz"
+  },
+  {
+    "id": "flight-237",
+    "height": 2.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 1,
+    "seed": 1124,
+    "repeat_of": "flight-124",
+    "split": "train",
+    "data": {
+      "frames": 1355,
+      "poses": 2237,
+      "duration_s": 44.676,
+      "max_height_m": 2.4516841046899045,
+      "max_speed_mps": 0.7425561630580212,
+      "recorded_horizontal_path_m": 9.81875643749116,
+      "within_10m": true,
+      "mean_pixel": 89.56678228061577,
+      "mean_frame_std": 21.791857507861167
+    },
+    "exported": true,
+    "file": "train/flight-237.npz"
+  },
+  {
+    "id": "flight-238",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 4,
+    "seed": 1140,
+    "repeat_of": "flight-140",
+    "split": "train",
+    "data": {
+      "frames": 1029,
+      "poses": 1699,
+      "duration_s": 33.908,
+      "max_height_m": 2.494093118467135,
+      "max_speed_mps": 3.267759240738229,
+      "recorded_horizontal_path_m": 10.273569059211653,
+      "within_10m": false,
+      "mean_pixel": 119.95685306767797,
+      "mean_frame_std": 22.182743782380175
+    },
+    "exported": true,
+    "file": "train/flight-238.npz"
+  },
+  {
+    "id": "flight-239",
+    "height": 5.0,
+    "velocity": [
+      0.0,
+      3.0
+    ],
+    "lighting": 0,
+    "seed": 1052,
+    "repeat_of": "flight-052",
+    "split": "train",
+    "data": {
+      "frames": 1179,
+      "poses": 1947,
+      "duration_s": 38.872,
+      "max_height_m": 4.976858303627132,
+      "max_speed_mps": 3.290150772303343,
+      "recorded_horizontal_path_m": 10.481760370311942,
+      "within_10m": false,
+      "mean_pixel": 129.14790718266275,
+      "mean_frame_std": 25.328033714891873
+    },
+    "exported": true,
+    "file": "train/flight-239.npz"
+  },
+  {
+    "id": "flight-240",
+    "height": 4.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1026,
+    "repeat_of": "flight-026",
+    "split": "train",
+    "data": {
+      "frames": 1109,
+      "poses": 1829,
+      "duration_s": 36.540000000000006,
+      "max_height_m": 3.941576412643068,
+      "max_speed_mps": 1.6388199880646686,
+      "recorded_horizontal_path_m": 10.053835775685435,
+      "within_10m": false,
+      "mean_pixel": 92.93515765892695,
+      "mean_frame_std": 18.776643024394
+    },
+    "exported": true,
+    "file": "train/flight-240.npz"
+  },
+  {
+    "id": "flight-241",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1207,
+    "repeat_of": "flight-207",
+    "split": "test",
+    "data": {
+      "frames": 1075,
+      "poses": 1772,
+      "duration_s": 35.412,
+      "max_height_m": 2.43624098881509,
+      "max_speed_mps": 1.634649919323382,
+      "recorded_horizontal_path_m": 9.965517490938922,
+      "within_10m": true,
+      "mean_pixel": 126.470322265625,
+      "mean_frame_std": 25.82607379953572
+    },
+    "exported": true,
+    "file": "test/flight-241.npz"
+  },
+  {
+    "id": "flight-242",
+    "height": 4.0,
+    "velocity": [
+      1.5,
+      0.0
+    ],
+    "lighting": 0,
+    "seed": 1015,
+    "repeat_of": "flight-015",
+    "split": "train",
+    "data": {
+      "frames": 1176,
+      "poses": 1940,
+      "duration_s": 38.752,
+      "max_height_m": 3.9784370157142384,
+      "max_speed_mps": 1.627749439390626,
+      "recorded_horizontal_path_m": 10.046383859554298,
+      "within_10m": false,
+      "mean_pixel": 126.58735999282526,
+      "mean_frame_std": 27.32059737071997
+    },
+    "exported": true,
+    "file": "train/flight-242.npz"
+  },
+  {
+    "id": "flight-243",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 0,
+    "seed": 1062,
+    "repeat_of": "flight-062",
+    "split": "train",
+    "data": {
+      "frames": 1105,
+      "poses": 1822,
+      "duration_s": 36.404,
+      "max_height_m": 2.9217150184512457,
+      "max_speed_mps": 1.6283431768215266,
+      "recorded_horizontal_path_m": 9.982830170822586,
+      "within_10m": true,
+      "mean_pixel": 127.92816499045531,
+      "mean_frame_std": 24.57316349026789
+    },
+    "exported": true,
+    "file": "train/flight-243.npz"
+  },
+  {
+    "id": "flight-244",
+    "height": 2.5,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 4,
+    "seed": 1126,
+    "repeat_of": "flight-126",
+    "split": "train",
+    "data": {
+      "frames": 1063,
+      "poses": 1755,
+      "duration_s": 35.047999999999995,
+      "max_height_m": 2.448193758982537,
+      "max_speed_mps": 1.6124456430836056,
+      "recorded_horizontal_path_m": 9.87243151100765,
+      "within_10m": true,
+      "mean_pixel": 120.14713916796508,
+      "mean_frame_std": 23.437473157817905
+    },
+    "exported": true,
+    "file": "train/flight-244.npz"
+  },
+  {
+    "id": "flight-245",
+    "height": 5.0,
+    "velocity": [
+      2.0,
+      2.0
+    ],
+    "lighting": 4,
+    "seed": 1046,
+    "repeat_of": "flight-046",
+    "split": "train",
+    "data": {
+      "frames": 1232,
+      "poses": 2034,
+      "duration_s": 40.611999999999995,
+      "max_height_m": 4.95267721510398,
+      "max_speed_mps": 3.068628098360772,
+      "recorded_horizontal_path_m": 10.272265842864051,
+      "within_10m": false,
+      "mean_pixel": 100.16374464158888,
+      "mean_frame_std": 30.143360000392228
+    },
+    "exported": true,
+    "file": "train/flight-245.npz"
+  },
+  {
+    "id": "flight-246",
+    "height": 1.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 3,
+    "seed": 1144,
+    "repeat_of": "flight-144",
+    "split": "train",
+    "data": {
+      "frames": 1016,
+      "poses": 1677,
+      "duration_s": 33.48,
+      "max_height_m": 0.9350517326740431,
+      "max_speed_mps": 1.6206992795910444,
+      "recorded_horizontal_path_m": 9.900193729271495,
+      "within_10m": true,
+      "mean_pixel": 143.25666821096826,
+      "mean_frame_std": 27.21176131187476
+    },
+    "exported": true,
+    "file": "train/flight-246.npz"
+  },
+  {
+    "id": "flight-247",
+    "height": 1.0,
+    "velocity": [
+      0.5,
+      0.0
+    ],
+    "lighting": 1,
+    "seed": 1084,
+    "repeat_of": "flight-084",
+    "split": "train",
+    "data": {
+      "frames": 1554,
+      "poses": 2563,
+      "duration_s": 51.236000000000004,
+      "max_height_m": 0.99049328314443,
+      "max_speed_mps": 0.531223180138824,
+      "recorded_horizontal_path_m": 9.951307461909366,
+      "within_10m": true,
+      "mean_pixel": 88.18205978020431,
+      "mean_frame_std": 21.04907334398125
+    },
+    "exported": true,
+    "file": "train/flight-247.npz"
+  },
+  {
+    "id": "flight-248",
+    "height": 3.0,
+    "velocity": [
+      0.0,
+      1.5
+    ],
+    "lighting": 1,
+    "seed": 1191,
+    "repeat_of": "flight-191",
+    "split": "test",
+    "data": {
+      "frames": 1104,
+      "poses": 1821,
+      "duration_s": 36.384,
+      "max_height_m": 2.9965057250921627,
+      "max_speed_mps": 1.6231121479655357,
+      "recorded_horizontal_path_m": 9.917752138106462,
+      "within_10m": true,
+      "mean_pixel": 90.71016527258831,
+      "mean_frame_std": 16.33267297538307
+    },
+    "exported": true,
+    "file": "test/flight-248.npz"
+  },
+  {
+    "id": "flight-249",
+    "height": 1.5,
+    "velocity": [
+      0.5,
+      0.5
+    ],
+    "lighting": 0,
+    "seed": 1181,
+    "repeat_of": "flight-181",
+    "split": "test",
+    "data": {
+      "frames": 1329,
+      "poses": 2194,
+      "duration_s": 43.808,
+      "max_height_m": 1.4898327889602474,
+      "max_speed_mps": 0.7389042036506054,
+      "recorded_horizontal_path_m": 9.8264360658416,
+      "within_10m": true,
+      "mean_pixel": 122.5185151914621,
+      "mean_frame_std": 28.298159611154265
+    },
+    "exported": true,
+    "file": "test/flight-249.npz"
+  }
+]

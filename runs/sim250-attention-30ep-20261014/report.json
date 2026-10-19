@@ -1,0 +1,15 @@
+{
+  "train_pairs": 94145,
+  "validation_pairs": 20413,
+  "best_validation_rmse_mps": 0.2585773169994354,
+  "training_seconds": 8924.301629725,
+  "parameters": 66650,
+  "architecture": "attention",
+  "completed_epochs": 30,
+  "training_seed": 7,
+  "height_range_m": [
+    0.3,
+    5.2
+  ],
+  "sampling": "shuffle flights, then pairs within each flight; one flight in memory"
+}

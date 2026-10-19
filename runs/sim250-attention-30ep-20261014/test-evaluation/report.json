@@ -1,0 +1,793 @@
+{
+  "checkpoint_sha256": "50da815d7bfb772e6da7d8291d639410246d6cc27b4dfe6cc7f215f562137f8e",
+  "selected_epoch": 24,
+  "flights": 34,
+  "eligible_pairs": 19524,
+  "raw_pairs": 42211,
+  "eligible_fraction": 0.4625334628414394,
+  "height_range_m": [
+    0.3,
+    5.2
+  ],
+  "cnn": {
+    "mae_xy_mps": [
+      0.08766321837902069,
+      0.11294062435626984
+    ],
+    "rmse_vector_mps": 0.31743794679641724,
+    "p95_vector_error_mps": 0.6078978180885315
+  },
+  "zero_baseline": {
+    "mae_xy_mps": [
+      0.2388385832309723,
+      0.260046124458313
+    ],
+    "rmse_vector_mps": 0.7326050996780396,
+    "p95_vector_error_mps": 1.5299057960510254
+  },
+  "training_mean_baseline": {
+    "mae_xy_mps": [
+      0.27344245184362104,
+      0.34855066209792657
+    ],
+    "rmse_vector_mps": 0.6512878922437993,
+    "p95_vector_error_mps": 1.3096671492239327
+  },
+  "per_flight": [
+    {
+      "id": "flight-180",
+      "seed": 1180,
+      "height": 4.0,
+      "velocity": [
+        2.0,
+        2.0
+      ],
+      "lighting": 2,
+      "pairs": 211,
+      "raw_pairs": 1175,
+      "mae_xy_mps": [
+        0.14189475774765015,
+        0.1547212451696396
+      ],
+      "rmse_vector_mps": 0.3423331677913666,
+      "p95_vector_error_mps": 0.7774989604949951
+    },
+    {
+      "id": "flight-181",
+      "seed": 1181,
+      "height": 1.5,
+      "velocity": [
+        0.5,
+        0.5
+      ],
+      "lighting": 0,
+      "pairs": 792,
+      "raw_pairs": 1333,
+      "mae_xy_mps": [
+        0.03159048408269882,
+        0.03757473826408386
+      ],
+      "rmse_vector_mps": 0.07069551199674606,
+      "p95_vector_error_mps": 0.1419447809457779
+    },
+    {
+      "id": "flight-182",
+      "seed": 1182,
+      "height": 0.5,
+      "velocity": [
+        2.0,
+        2.0
+      ],
+      "lighting": 3,
+      "pairs": 399,
+      "raw_pairs": 1043,
+      "mae_xy_mps": [
+        0.29029160737991333,
+        0.14419111609458923
+      ],
+      "rmse_vector_mps": 0.6689321398735046,
+      "p95_vector_error_mps": 1.589676856994629
+    },
+    {
+      "id": "flight-183",
+      "seed": 1183,
+      "height": 1.0,
+      "velocity": [
+        1.5,
+        0.0
+      ],
+      "lighting": 0,
+      "pairs": 511,
+      "raw_pairs": 1053,
+      "mae_xy_mps": [
+        0.21730096638202667,
+        0.3250802755355835
+      ],
+      "rmse_vector_mps": 0.7259848713874817,
+      "p95_vector_error_mps": 1.805671215057373
+    },
+    {
+      "id": "flight-184",
+      "seed": 1184,
+      "height": 1.0,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 2,
+      "pairs": 851,
+      "raw_pairs": 1530,
+      "mae_xy_mps": [
+        0.04384518787264824,
+        0.046232517808675766
+      ],
+      "rmse_vector_mps": 0.08331934362649918,
+      "p95_vector_error_mps": 0.1637115329504013
+    },
+    {
+      "id": "flight-185",
+      "seed": 1185,
+      "height": 3.0,
+      "velocity": [
+        1.5,
+        0.0
+      ],
+      "lighting": 3,
+      "pairs": 458,
+      "raw_pairs": 1101,
+      "mae_xy_mps": [
+        0.10155602544546127,
+        0.10439547151327133
+      ],
+      "rmse_vector_mps": 0.27733275294303894,
+      "p95_vector_error_mps": 0.48500674962997437
+    },
+    {
+      "id": "flight-187",
+      "seed": 1187,
+      "height": 5.0,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 4,
+      "pairs": 449,
+      "raw_pairs": 1248,
+      "mae_xy_mps": [
+        0.04203953593969345,
+        0.1875876784324646
+      ],
+      "rmse_vector_mps": 0.29168501496315,
+      "p95_vector_error_mps": 0.5413067936897278
+    },
+    {
+      "id": "flight-188",
+      "seed": 1188,
+      "height": 1.0,
+      "velocity": [
+        1.5,
+        0.0
+      ],
+      "lighting": 3,
+      "pairs": 495,
+      "raw_pairs": 983,
+      "mae_xy_mps": [
+        0.18497739732265472,
+        0.30601102113723755
+      ],
+      "rmse_vector_mps": 0.672436535358429,
+      "p95_vector_error_mps": 1.6681172847747803
+    },
+    {
+      "id": "flight-189",
+      "seed": 1189,
+      "height": 4.0,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 1,
+      "pairs": 1005,
+      "raw_pairs": 1641,
+      "mae_xy_mps": [
+        0.05991264060139656,
+        0.07994865626096725
+      ],
+      "rmse_vector_mps": 0.14012201130390167,
+      "p95_vector_error_mps": 0.3039070963859558
+    },
+    {
+      "id": "flight-190",
+      "seed": 1190,
+      "height": 0.5,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 1,
+      "pairs": 485,
+      "raw_pairs": 964,
+      "mae_xy_mps": [
+        0.21636316180229187,
+        0.21189343929290771
+      ],
+      "rmse_vector_mps": 0.4251773953437805,
+      "p95_vector_error_mps": 0.8811213970184326
+    },
+    {
+      "id": "flight-191",
+      "seed": 1191,
+      "height": 3.0,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 1,
+      "pairs": 460,
+      "raw_pairs": 1104,
+      "mae_xy_mps": [
+        0.041473329067230225,
+        0.13100099563598633
+      ],
+      "rmse_vector_mps": 0.21406292915344238,
+      "p95_vector_error_mps": 0.4460280239582062
+    },
+    {
+      "id": "flight-192",
+      "seed": 1192,
+      "height": 5.0,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 3,
+      "pairs": 999,
+      "raw_pairs": 1757,
+      "mae_xy_mps": [
+        0.0906582847237587,
+        0.06847795099020004
+      ],
+      "rmse_vector_mps": 0.14719627797603607,
+      "p95_vector_error_mps": 0.2597119212150574
+    },
+    {
+      "id": "flight-193",
+      "seed": 1193,
+      "height": 0.5,
+      "velocity": [
+        2.0,
+        2.0
+      ],
+      "lighting": 1,
+      "pairs": 406,
+      "raw_pairs": 1028,
+      "mae_xy_mps": [
+        0.249276265501976,
+        0.14675480127334595
+      ],
+      "rmse_vector_mps": 0.5279039740562439,
+      "p95_vector_error_mps": 1.3545310497283936
+    },
+    {
+      "id": "flight-194",
+      "seed": 1194,
+      "height": 5.0,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 2,
+      "pairs": 639,
+      "raw_pairs": 1763,
+      "mae_xy_mps": [
+        0.06686084717512131,
+        0.1000044122338295
+      ],
+      "rmse_vector_mps": 0.16329334676265717,
+      "p95_vector_error_mps": 0.3160894215106964
+    },
+    {
+      "id": "flight-195",
+      "seed": 1195,
+      "height": 3.0,
+      "velocity": [
+        0.5,
+        0.5
+      ],
+      "lighting": 2,
+      "pairs": 354,
+      "raw_pairs": 1398,
+      "mae_xy_mps": [
+        0.06071224808692932,
+        0.05887962132692337
+      ],
+      "rmse_vector_mps": 0.10949205607175827,
+      "p95_vector_error_mps": 0.21655051410198212
+    },
+    {
+      "id": "flight-196",
+      "seed": 1196,
+      "height": 3.0,
+      "velocity": [
+        0.0,
+        3.0
+      ],
+      "lighting": 3,
+      "pairs": 378,
+      "raw_pairs": 1075,
+      "mae_xy_mps": [
+        0.052229028195142746,
+        0.16705322265625
+      ],
+      "rmse_vector_mps": 0.41815048456192017,
+      "p95_vector_error_mps": 0.7762551307678223
+    },
+    {
+      "id": "flight-197",
+      "seed": 1197,
+      "height": 1.0,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 2,
+      "pairs": 412,
+      "raw_pairs": 1000,
+      "mae_xy_mps": [
+        0.0638498067855835,
+        0.16398443281650543
+      ],
+      "rmse_vector_mps": 0.2749632000923157,
+      "p95_vector_error_mps": 0.6077063083648682
+    },
+    {
+      "id": "flight-198",
+      "seed": 1198,
+      "height": 1.5,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 1,
+      "pairs": 1038,
+      "raw_pairs": 1514,
+      "mae_xy_mps": [
+        0.045575741678476334,
+        0.039870571345090866
+      ],
+      "rmse_vector_mps": 0.07727831602096558,
+      "p95_vector_error_mps": 0.14205239713191986
+    },
+    {
+      "id": "flight-199",
+      "seed": 1199,
+      "height": 0.5,
+      "velocity": [
+        2.0,
+        2.0
+      ],
+      "lighting": 0,
+      "pairs": 419,
+      "raw_pairs": 968,
+      "mae_xy_mps": [
+        0.2262445092201233,
+        0.17567236721515656
+      ],
+      "rmse_vector_mps": 0.5630319714546204,
+      "p95_vector_error_mps": 1.5526299476623535
+    },
+    {
+      "id": "flight-200",
+      "seed": 1200,
+      "height": 5.0,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 0,
+      "pairs": 999,
+      "raw_pairs": 1765,
+      "mae_xy_mps": [
+        0.06906098872423172,
+        0.07801387459039688
+      ],
+      "rmse_vector_mps": 0.15087048709392548,
+      "p95_vector_error_mps": 0.3136667013168335
+    },
+    {
+      "id": "flight-201",
+      "seed": 1201,
+      "height": 3.0,
+      "velocity": [
+        0.5,
+        0.5
+      ],
+      "lighting": 4,
+      "pairs": 769,
+      "raw_pairs": 1412,
+      "mae_xy_mps": [
+        0.06510429084300995,
+        0.05535408854484558
+      ],
+      "rmse_vector_mps": 0.11083101481199265,
+      "p95_vector_error_mps": 0.18786638975143433
+    },
+    {
+      "id": "flight-202",
+      "seed": 1202,
+      "height": 5.0,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 0,
+      "pairs": 449,
+      "raw_pairs": 1215,
+      "mae_xy_mps": [
+        0.04866351559758186,
+        0.21135249733924866
+      ],
+      "rmse_vector_mps": 0.33430150151252747,
+      "p95_vector_error_mps": 0.738966703414917
+    },
+    {
+      "id": "flight-203",
+      "seed": 1203,
+      "height": 4.0,
+      "velocity": [
+        0.0,
+        3.0
+      ],
+      "lighting": 4,
+      "pairs": 373,
+      "raw_pairs": 1061,
+      "mae_xy_mps": [
+        0.04841509833931923,
+        0.19079281389713287
+      ],
+      "rmse_vector_mps": 0.5026114583015442,
+      "p95_vector_error_mps": 1.2334285974502563
+    },
+    {
+      "id": "flight-204",
+      "seed": 1204,
+      "height": 4.0,
+      "velocity": [
+        0.0,
+        3.0
+      ],
+      "lighting": 0,
+      "pairs": 384,
+      "raw_pairs": 1087,
+      "mae_xy_mps": [
+        0.05937604233622551,
+        0.18742871284484863
+      ],
+      "rmse_vector_mps": 0.40825673937797546,
+      "p95_vector_error_mps": 0.9552307724952698
+    },
+    {
+      "id": "flight-205",
+      "seed": 1205,
+      "height": 1.5,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 4,
+      "pairs": 1025,
+      "raw_pairs": 1483,
+      "mae_xy_mps": [
+        0.053463757038116455,
+        0.04042775556445122
+      ],
+      "rmse_vector_mps": 0.09023459255695343,
+      "p95_vector_error_mps": 0.1773068904876709
+    },
+    {
+      "id": "flight-207",
+      "seed": 1207,
+      "height": 2.5,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 0,
+      "pairs": 480,
+      "raw_pairs": 1100,
+      "mae_xy_mps": [
+        0.05642155557870865,
+        0.1157773807644844
+      ],
+      "rmse_vector_mps": 0.20285256206989288,
+      "p95_vector_error_mps": 0.42229053378105164
+    },
+    {
+      "id": "flight-208",
+      "seed": 1208,
+      "height": 5.0,
+      "velocity": [
+        2.0,
+        2.0
+      ],
+      "lighting": 3,
+      "pairs": 395,
+      "raw_pairs": 1217,
+      "mae_xy_mps": [
+        0.13513201475143433,
+        0.16932247579097748
+      ],
+      "rmse_vector_mps": 0.4443359076976776,
+      "p95_vector_error_mps": 0.8483929634094238
+    },
+    {
+      "id": "flight-209",
+      "seed": 1209,
+      "height": 1.0,
+      "velocity": [
+        2.0,
+        2.0
+      ],
+      "lighting": 3,
+      "pairs": 425,
+      "raw_pairs": 996,
+      "mae_xy_mps": [
+        0.24569301307201385,
+        0.12928208708763123
+      ],
+      "rmse_vector_mps": 0.6484097838401794,
+      "p95_vector_error_mps": 1.5902068614959717
+    },
+    {
+      "id": "flight-219",
+      "seed": 1196,
+      "height": 3.0,
+      "velocity": [
+        0.0,
+        3.0
+      ],
+      "lighting": 3,
+      "pairs": 381,
+      "raw_pairs": 1023,
+      "mae_xy_mps": [
+        0.0532429963350296,
+        0.16100744903087616
+      ],
+      "rmse_vector_mps": 0.4075382649898529,
+      "p95_vector_error_mps": 0.8034198880195618
+    },
+    {
+      "id": "flight-233",
+      "seed": 1197,
+      "height": 1.0,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 2,
+      "pairs": 361,
+      "raw_pairs": 951,
+      "mae_xy_mps": [
+        0.060218557715415955,
+        0.08251101523637772
+      ],
+      "rmse_vector_mps": 0.1517883837223053,
+      "p95_vector_error_mps": 0.3321417272090912
+    },
+    {
+      "id": "flight-236",
+      "seed": 1200,
+      "height": 5.0,
+      "velocity": [
+        0.5,
+        0.0
+      ],
+      "lighting": 0,
+      "pairs": 998,
+      "raw_pairs": 1727,
+      "mae_xy_mps": [
+        0.07329060137271881,
+        0.08225706964731216
+      ],
+      "rmse_vector_mps": 0.15487906336784363,
+      "p95_vector_error_mps": 0.31978899240493774
+    },
+    {
+      "id": "flight-241",
+      "seed": 1207,
+      "height": 2.5,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 0,
+      "pairs": 471,
+      "raw_pairs": 1071,
+      "mae_xy_mps": [
+        0.05196775496006012,
+        0.12161405384540558
+      ],
+      "rmse_vector_mps": 0.21837906539440155,
+      "p95_vector_error_mps": 0.4512237310409546
+    },
+    {
+      "id": "flight-248",
+      "seed": 1191,
+      "height": 3.0,
+      "velocity": [
+        0.0,
+        1.5
+      ],
+      "lighting": 1,
+      "pairs": 454,
+      "raw_pairs": 1100,
+      "mae_xy_mps": [
+        0.044743262231349945,
+        0.12169867008924484
+      ],
+      "rmse_vector_mps": 0.20715941488742828,
+      "p95_vector_error_mps": 0.43072310090065
+    },
+    {
+      "id": "flight-249",
+      "seed": 1181,
+      "height": 1.5,
+      "velocity": [
+        0.5,
+        0.5
+      ],
+      "lighting": 0,
+      "pairs": 799,
+      "raw_pairs": 1325,
+      "mae_xy_mps": [
+        0.03213360905647278,
+        0.03903310000896454
+      ],
+      "rmse_vector_mps": 0.07067224383354187,
+      "p95_vector_error_mps": 0.13866683840751648
+    }
+  ],
+  "equal_flight_weight_rmse_mps": 0.36049219906499946,
+  "bias_forward_right_mps": [
+    -0.024467062205076218,
+    0.02230595052242279
+  ],
+  "moving_pairs_speed_at_least_0_2mps": {
+    "pairs": 10231,
+    "mae_xy_mps": [
+      0.12409234046936035,
+      0.17228542268276215
+    ],
+    "rmse_vector_mps": 0.40692993998527527,
+    "p95_vector_error_mps": 0.8992902040481567
+  },
+  "by_height": {
+    "0.5": {
+      "flights": 4,
+      "pairs": 1709,
+      "mae_xy_mps": [
+        0.2438645213842392,
+        0.1717318743467331
+      ],
+      "rmse_vector_mps": 0.5474485158920288,
+      "p95_vector_error_mps": 1.42606782913208
+    },
+    "1.0": {
+      "flights": 6,
+      "pairs": 3055,
+      "mae_xy_mps": [
+        0.12843915820121765,
+        0.1666867882013321
+      ],
+      "rmse_vector_mps": 0.48452597856521606,
+      "p95_vector_error_mps": 1.2979767322540283
+    },
+    "1.5": {
+      "flights": 4,
+      "pairs": 3654,
+      "mae_xy_mps": [
+        0.041817791759967804,
+        0.039346177130937576
+      ],
+      "rmse_vector_mps": 0.07845956832170486,
+      "p95_vector_error_mps": 0.1473003327846527
+    },
+    "2.5": {
+      "flights": 2,
+      "pairs": 951,
+      "mae_xy_mps": [
+        0.05421576276421547,
+        0.11866813898086548
+      ],
+      "rmse_vector_mps": 0.21068541705608368,
+      "p95_vector_error_mps": 0.4364808201789856
+    },
+    "3.0": {
+      "flights": 7,
+      "pairs": 3254,
+      "mae_xy_mps": [
+        0.06069130823016167,
+        0.10793637484312057
+      ],
+      "rmse_vector_mps": 0.25933751463890076,
+      "p95_vector_error_mps": 0.4709111154079437
+    },
+    "4.0": {
+      "flights": 4,
+      "pairs": 1973,
+      "mae_xy_mps": [
+        0.06640203297138214,
+        0.1298191249370575
+      ],
+      "rmse_vector_mps": 0.3205174505710602,
+      "p95_vector_error_mps": 0.6887512803077698
+    },
+    "5.0": {
+      "flights": 7,
+      "pairs": 4928,
+      "mae_xy_mps": [
+        0.07498597353696823,
+        0.10924232751131058
+      ],
+      "rmse_vector_mps": 0.2260119765996933,
+      "p95_vector_error_mps": 0.373958021402359
+    }
+  },
+  "by_lighting": {
+    "0": {
+      "flights": 10,
+      "pairs": 6302,
+      "mae_xy_mps": [
+        0.07852701842784882,
+        0.1174897700548172
+      ],
+      "rmse_vector_mps": 0.31192639470100403,
+      "p95_vector_error_mps": 0.6139338612556458
+    },
+    "1": {
+      "flights": 6,
+      "pairs": 3848,
+      "mae_xy_mps": [
+        0.0917496457695961,
+        0.1038450375199318
+      ],
+      "rmse_vector_mps": 0.2635686695575714,
+      "p95_vector_error_mps": 0.5354806184768677
+    },
+    "2": {
+      "flights": 6,
+      "pairs": 2828,
+      "mae_xy_mps": [
+        0.06347711384296417,
+        0.08984605967998505
+      ],
+      "rmse_vector_mps": 0.1797613948583603,
+      "p95_vector_error_mps": 0.38017788529396057
+    },
+    "3": {
+      "flights": 8,
+      "pairs": 3930,
+      "mae_xy_mps": [
+        0.1379886120557785,
+        0.14543181657791138
+      ],
+      "rmse_vector_mps": 0.46377167105674744,
+      "p95_vector_error_mps": 1.26033616065979
+    },
+    "4": {
+      "flights": 4,
+      "pairs": 2616,
+      "mae_xy_mps": [
+        0.054205022752285004,
+        0.09151309728622437
+      ],
+      "rmse_vector_mps": 0.23963168263435364,
+      "p95_vector_error_mps": 0.35970649123191833
+    }
+  },
+  "scene_group_bootstrap_95_interval_rmse_mps": [
+    0.2421433428251621,
+    0.3978946209863476
+  ],
+  "independent_scene_groups": 28
+}

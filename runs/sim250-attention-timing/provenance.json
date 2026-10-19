@@ -1,0 +1,25 @@
+{
+  "python": "3.12.3",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.3",
+  "device": "cpu",
+  "threads": 4,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "architecture": "attention",
+  "epochs": 1,
+  "seed": 7,
+  "height_range_m": [
+    0.3,
+    5.2
+  ],
+  "test_split_used": false,
+  "source_sha256": {
+    "src/flow_cnn/train.py": "71e0ed8f16197742c085837038247f7c2263f2ac8ec10bf108b6eb322b0897d1",
+    "src/flow_cnn/data.py": "2872d1c673fe5b279471f4ac99672fe24dd130805a376c11078c0549d4e69e4f",
+    "src/flow_cnn/model.py": "883dcbbf57d698749d804e8a802672231d5f60c6aae000d4b0db471250bb6c28",
+    "data/sim-250/manifest.json": "af5ad1be2e91803cc12c1fc6cb33959a7579472719a463e673e01e8eabe9556c",
+    "data/sim-250-audit/sha256.json": "bb33a42925f5901b775f7f8f6bcdb549daf3a70d94af48f8818f3849cf24aab5"
+  }
+}
