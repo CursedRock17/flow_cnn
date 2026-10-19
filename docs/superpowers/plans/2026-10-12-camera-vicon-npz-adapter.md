@@ -46,12 +46,12 @@
 - Consumes: nothing.
 - Produces: `flow_cnn.preprocess.IMAGE_SIZE = 64` and `square_crop_resize(gray) -> np.ndarray`. It takes a 2-D uint8 array of any shape and returns a (64, 64) uint8 array. It raises `ValueError` for anything that isn't 2-D uint8.
 
-- [ ] **Step 1: Install the test dependencies**
+- [x] **Step 1: Install the test dependencies**
 
 Run: `.venv/bin/python -m pip install -e '.[test]'`
 Expected: ends with `Successfully installed ...` (or "Requirement already satisfied"); then `.venv/bin/python -m pytest -q` shows the existing tests passing.
 
-- [ ] **Step 2: Write the failing tests**
+- [x] **Step 2: Write the failing tests**
 
 Create `tests/test_preprocess.py`:
 
@@ -97,12 +97,12 @@ def test_colour_or_float_frames_are_rejected():
         square_crop_resize(np.zeros((600, 800), dtype=np.float32))
 ```
 
-- [ ] **Step 3: Run the tests to verify they fail**
+- [x] **Step 3: Run the tests to verify they fail**
 
 Run: `.venv/bin/python -m pytest tests/test_preprocess.py -v`
 Expected: collection error `ModuleNotFoundError: No module named 'flow_cnn.preprocess'`
 
-- [ ] **Step 4: Write the implementation**
+- [x] **Step 4: Write the implementation**
 
 Create `src/flow_cnn/preprocess.py`:
 
@@ -128,12 +128,12 @@ def square_crop_resize(gray):
     return np.asarray(Image.fromarray(square).resize((IMAGE_SIZE, IMAGE_SIZE), Image.BOX))
 ```
 
-- [ ] **Step 5: Run the tests to verify they pass**
+- [x] **Step 5: Run the tests to verify they pass**
 
 Run: `.venv/bin/python -m pytest tests/test_preprocess.py -v`
 Expected: 4 passed
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add src/flow_cnn/preprocess.py tests/test_preprocess.py
@@ -155,7 +155,7 @@ git commit -m "feat: add shared square-crop 64x64 preprocessing"
   - `flow_cnn.recording.rotate_yaw(poses, degrees) -> np.ndarray`.
   - CLI: `python -m flow_cnn.recording SESSION OUTPUT.npz --camera-latency SECONDS [--yaw-offset-deg DEG]`.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 Create `tests/test_recording.py`:
 
@@ -296,12 +296,12 @@ def test_frames_of_the_wrong_size_are_refused(tmp_path):
         convert(session, tmp_path / "flight.npz", camera_latency=0.0)
 ```
 
-- [ ] **Step 2: Run the tests to verify they fail**
+- [x] **Step 2: Run the tests to verify they fail**
 
 Run: `.venv/bin/python -m pytest tests/test_recording.py -v`
 Expected: collection error `ModuleNotFoundError: No module named 'flow_cnn.recording'`
 
-- [ ] **Step 3: Write the implementation**
+- [x] **Step 3: Write the implementation**
 
 Create `src/flow_cnn/recording.py`:
 
@@ -435,17 +435,17 @@ if __name__ == "__main__":
     main()
 ```
 
-- [ ] **Step 4: Run the tests to verify they pass**
+- [x] **Step 4: Run the tests to verify they pass**
 
 Run: `.venv/bin/python -m pytest tests/test_recording.py -v`
 Expected: 10 passed
 
-- [ ] **Step 5: Check the CLI and the full suite**
+- [x] **Step 5: Check the CLI and the full suite**
 
 Run: `.venv/bin/python -m flow_cnn.recording --help && .venv/bin/python -m pytest -q`
 Expected: usage text listing `--camera-latency` and `--yaw-offset-deg`; then all tests pass.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add src/flow_cnn/recording.py tests/test_recording.py
@@ -466,7 +466,7 @@ git commit -m "feat: convert recorded camera and Vicon sessions to training NPZ"
 
 This task has no unit tests. It needs a camera and ROS 2, and the logic that can be tested lives in Tasks 1–2. Verification is a syntax check plus `--help` on the dev machine, followed by the hardware checklist in Step 5, which the person runs on the Jetson.
 
-- [ ] **Step 1: Write the recorder**
+- [x] **Step 1: Write the recorder**
 
 Create `vicon_recorder.py`:
 
@@ -610,12 +610,12 @@ if __name__ == "__main__":
     main()
 ```
 
-- [ ] **Step 2: Check it compiles and `--help` runs without ROS or OpenCV**
+- [x] **Step 2: Check it compiles and `--help` runs without ROS or OpenCV**
 
 Run: `.venv/bin/python -m py_compile vicon_recorder.py && .venv/bin/python vicon_recorder.py --help`
 Expected: usage text listing `--body`, `--scene-group`, `--seconds`, `--device`, `--output`; no `ImportError`.
 
-- [ ] **Step 3: Update the README**
+- [x] **Step 3: Update the README**
 
 In `README.md`, make these exact edits.
 
@@ -707,7 +707,7 @@ capture scripts do not produce the training format. The eligibility filters are
 unchanged and were set for the original experiment.
 ```
 
-- [ ] **Step 4: Run the full suite**
+- [x] **Step 4: Run the full suite**
 
 Run: `.venv/bin/python -m pytest -q`
 Expected: all tests pass (README edits change no code).
@@ -720,7 +720,7 @@ Expected: all tests pass (README edits change no code).
 4. Convert it: the converter writes the NPZ without errors. A still drone near the floor reports 0 usable pairs, which is expected.
 5. Record a short hover flight between 1.2 and 2.0 m and convert it: usable pairs > 0.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add vicon_recorder.py README.md
