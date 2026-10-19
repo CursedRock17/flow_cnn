@@ -5,9 +5,9 @@ inspection, and plotting code for estimating drone velocity from image pairs. Th
 
 ## Workflow
 
-1. Record camera images and synchronized reference poses, then save each flight
-   in the NPZ format described below. The current capture scripts do not create
-   this training format; a camera and pose-data adapter must prepare it.
+1. Record a flight on the Jetson with `vicon_recorder.py`, then convert it with
+   `python -m flow_cnn.recording` into the NPZ format described below (see
+   "Recording a flight with Vicon").
 2. Train a baseline or attention model with separate training and validation
    flights. The trainer saves the best checkpoint as `model.pt`.
 3. Review `history.json` and `report.json`, or evaluate the checkpoint on a
@@ -18,8 +18,9 @@ inspection, and plotting code for estimating drone velocity from image pairs. Th
 
 For a camera-only sample, `arducam_capture.py` saves resized grayscale PNGs and
 a CSV with host receive times. It does not record Vicon poses or create a training
-NPZ, so its output is useful for checking the camera rather than training the CNN.
-It requires OpenCV in the Python environment; for the Arducam on this machine, run:
+NPZ; use `vicon_recorder.py` for training flights.
+It requires OpenCV in the Python environment; install it with the `camera` extra
+(`python -m pip install -e '.[camera]'`), then run:
 
 ```bash
 python3 arducam_capture.py --device 4 --frames 30 \
@@ -82,7 +83,8 @@ python -m flow_cnn.visualize /path/to/test-flight.npz \
 
 The `.pt` file is a PyTorch checkpoint, not a standalone program. A separate
 inference app can load it with `flow_cnn.model.load_model`, then pass in the same
-two-frame, 64×64 grayscale input used during training:
+two-frame, 64×64 grayscale input used during training, built with
+`flow_cnn.preprocess.square_crop_resize`:
 
 ```python
 import torch
@@ -95,6 +97,57 @@ def predict_velocity(image_pair):
     with torch.inference_mode():
         return model(image_pair)
 ```
+
+## Recording a flight with Vicon
+
+Recording runs on the Jetson Orin Nano (JetPack 6, ROS 2 Humble). Vicon poses
+arrive over VRPN through `vrpn_mocap`; camera frames and poses are both stamped
+with the Jetson clock, so no clock sync between machines is needed.
+
+Set up once on the Jetson. The virtual environment must see the system `rclpy`
+and OpenCV:
+
+```bash
+sudo apt install ros-humble-vrpn-mocap
+python3 -m venv --system-site-packages .venv
+source .venv/bin/activate
+python -m pip install --no-deps -e .
+```
+
+For each flight, start the VRPN client in one terminal (leave
+`use_vrpn_timestamps` at its default `false`):
+
+```bash
+source /opt/ros/humble/setup.bash
+ros2 launch vrpn_mocap client.launch.yaml server:=<vicon-pc-ip> port:=3883
+```
+
+and record in another:
+
+```bash
+source /opt/ros/humble/setup.bash && source .venv/bin/activate
+python3 vicon_recorder.py --body <vicon-body-name> --scene-group 1 \
+  --seconds 120 --output recordings/flight_001
+```
+
+Use the same `--scene-group` number for flights that share a floor and lighting
+setup; `check_splits` then keeps them out of each other's splits. The recorder
+crops each frame to a centred square and stores it at 64×64, prints the frame
+rate it achieved, and warns if no Vicon poses arrived.
+
+Convert the session on any machine with this package installed:
+
+```bash
+python -m flow_cnn.recording recordings/flight_001 recordings/flight_001.npz \
+  --camera-latency 0
+```
+
+`--camera-latency` is the delay in seconds from exposure to the frame's host
+timestamp; 0 means it has not been measured yet. `--yaw-offset-deg` gives the
+camera's forward direction relative to the Vicon body's X axis (counter-clockwise),
+for example from the hand-eye calibration. The converter refuses Vicon data in
+millimetres or stamped on another clock, and prints how many image pairs pass the
+training filters.
 
 ## Recording contract and current limitations
 
@@ -117,13 +170,11 @@ vertical speed below 0.12 m/s, roll and pitch below 0.12 radians, and enough
 image contrast. These thresholds come from the original experiment setup and
 may not suit real flights.
 
-For real camera and Vicon data, an adapter must provide synchronized timestamps,
-the same camera preprocessing, a calibrated body reference point, and compatible
-coordinate frames. Real recordings also need flight or session IDs for splitting;
-arbitrary numbers should not stand in for floor seeds. The older camera capture
-scripts do not necessarily produce this format. This package does not implement
-or validate the hardware adapter, and it leaves the eligibility filters as they
-are.
+`vicon_recorder.py` and `flow_cnn.recording` provide synchronized timestamps and
+the shared camera preprocessing, but the camera latency and the camera-to-body
+yaw offset still have to be measured and passed to the converter. The older
+capture scripts do not produce the training format. The eligibility filters are
+unchanged and were set for the original experiment.
 
 ## Architecture diagram
 
