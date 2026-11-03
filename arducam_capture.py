@@ -9,27 +9,44 @@ import time
 import cv2
 
 
-def capture(device, output, frame_count):
+def capture(device, output, frame_count=None, seconds=None, raw=False, width=640, height=480):
     # Create a fresh folder so this capture cannot overwrite earlier frames.
     output.mkdir(parents=True, exist_ok=False)
-    camera = cv2.VideoCapture(device)
+    # Force V4L2 by device path; OpenCV's default GStreamer backend fails to
+    # open this camera by bare index on this machine.
+    camera = cv2.VideoCapture(f"/dev/video{device}", cv2.CAP_V4L2)
     if not camera.isOpened():
         raise RuntimeError(f"Could not open camera device {device}")
+    # Uncompressed YUYV avoids an intermittent empty-buffer crash this OpenCV
+    # build hits decoding MJPG over a long-running V4L2 stream.
+    camera.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*"YUYV"))
+    # The driver otherwise defaults to the camera's largest mode (e.g. 1280x800).
+    camera.set(cv2.CAP_PROP_FRAME_WIDTH, width)
+    camera.set(cv2.CAP_PROP_FRAME_HEIGHT, height)
 
     rows = []
+    start = time.monotonic()
     try:
-        # Save each returned frame as a 64x64 grayscale image with its receive time.
-        for index in range(frame_count):
+        # Loop for a duration when --seconds is given, otherwise for a fixed frame count.
+        index = 0
+        while seconds is not None or index < frame_count:
+            if seconds is not None and time.monotonic() - start >= seconds:
+                break
             ok, frame = camera.read()
             if not ok:
                 raise RuntimeError(f"Camera stopped before frame {index}")
             received_ns = time.time_ns()
-            gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
-            small = cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
+            # --raw keeps the full-size colour frame; otherwise shrink to the training crop.
+            if raw:
+                to_save = frame
+            else:
+                gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+                to_save = cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
             filename = f"frame_{index:05d}.png"
-            if not cv2.imwrite(str(output / filename), small):
+            if not cv2.imwrite(str(output / filename), to_save):
                 raise RuntimeError(f"Could not save {filename}")
             rows.append((index, received_ns, frame.shape[1], frame.shape[0], filename))
+            index += 1
     finally:
         camera.release()
 
@@ -46,17 +63,33 @@ def capture(device, output, frame_count):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--device", type=int, default=4, help="OpenCV camera index")
-    parser.add_argument("--frames", type=int, default=30)
+    parser.add_argument("--frames", type=int, default=30, help="ignored when --seconds is given")
+    parser.add_argument("--seconds", type=float, help="record for a duration instead of a fixed frame count")
+    parser.add_argument(
+        "--raw", action="store_true", help="save full-size colour frames instead of the 64x64 grayscale crop"
+    )
+    parser.add_argument("--width", type=int, default=640, help="requested camera capture width")
+    parser.add_argument("--height", type=int, default=480, help="requested camera capture height")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if args.frames < 1:
         parser.error("--frames must be positive")
+    if args.seconds is not None and args.seconds <= 0:
+        parser.error("--seconds must be positive")
 
     # Use a timestamped default path to keep repeated captures separate.
     output = args.output or Path("captures") / datetime.now().strftime(
         "arducam_%Y%m%d_%H%M%S"
     )
-    capture(args.device, output, args.frames)
+    capture(
+        args.device,
+        output,
+        frame_count=args.frames,
+        seconds=args.seconds,
+        raw=args.raw,
+        width=args.width,
+        height=args.height,
+    )
 
 
 if __name__ == "__main__":
