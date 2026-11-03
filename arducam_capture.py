@@ -23,6 +23,10 @@ def capture(device, output, frame_count=None, seconds=None, raw=False, width=640
     # The driver otherwise defaults to the camera's largest mode (e.g. 1280x800).
     camera.set(cv2.CAP_PROP_FRAME_WIDTH, width)
     camera.set(cv2.CAP_PROP_FRAME_HEIGHT, height)
+    # OpenCV's default multi-buffer mmap queue deadlocks this camera after
+    # exactly 4 frames (uvcvideo logs "Non-zero status (-71)" and every read
+    # times out from then on); a single-buffer queue streams indefinitely.
+    camera.set(cv2.CAP_PROP_BUFFERSIZE, 1)
 
     start = time.monotonic()
     index = 0
