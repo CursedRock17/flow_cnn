@@ -24,47 +24,46 @@ def capture(device, output, frame_count=None, seconds=None, raw=False, width=640
     camera.set(cv2.CAP_PROP_FRAME_WIDTH, width)
     camera.set(cv2.CAP_PROP_FRAME_HEIGHT, height)
 
-    rows = []
     start = time.monotonic()
-    try:
-        # Loop for a duration when --seconds is given, otherwise for a fixed frame count.
-        index = 0
-        while seconds is not None or index < frame_count:
-            if seconds is not None and time.monotonic() - start >= seconds:
-                break
-            # A handheld camera cable can flex and drop a frame or two; retry briefly
-            # before giving up, instead of losing the whole recording to one glitch.
-            ok, frame = camera.read()
-            retries = 0
-            while not ok and retries < 10:
-                time.sleep(0.05)
-                ok, frame = camera.read()
-                retries += 1
-            if not ok:
-                raise RuntimeError(f"Camera stopped before frame {index}")
-            received_ns = time.time_ns()
-            # --raw keeps the full-size colour frame; otherwise shrink to the training crop.
-            if raw:
-                to_save = frame
-            else:
-                gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
-                to_save = cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
-            filename = f"frame_{index:05d}.png"
-            if not cv2.imwrite(str(output / filename), to_save):
-                raise RuntimeError(f"Could not save {filename}")
-            rows.append((index, received_ns, frame.shape[1], frame.shape[0], filename))
-            index += 1
-    finally:
-        camera.release()
-
-    # Keep the camera receive times and source dimensions beside the images.
+    index = 0
+    # Write each row immediately so Ctrl+C or a camera dropout still leaves a
+    # valid, timestamped manifest for whatever frames were actually saved.
     with (output / "frames.csv").open("w", newline="") as manifest:
         writer = csv.writer(manifest)
         writer.writerow(
             ["frame", "host_receive_time_unix_ns", "source_width", "source_height", "file"]
         )
-        writer.writerows(rows)
-    print(f"Saved {len(rows)} frames and frames.csv to {output}")
+        try:
+            # Loop for a duration when --seconds is given, otherwise for a fixed frame count.
+            while seconds is not None or index < frame_count:
+                if seconds is not None and time.monotonic() - start >= seconds:
+                    break
+                # A handheld camera cable can flex and drop a frame or two; retry briefly
+                # before giving up, instead of losing the whole recording to one glitch.
+                ok, frame = camera.read()
+                retries = 0
+                while not ok and retries < 10:
+                    time.sleep(0.05)
+                    ok, frame = camera.read()
+                    retries += 1
+                if not ok:
+                    raise RuntimeError(f"Camera stopped before frame {index}")
+                received_ns = time.time_ns()
+                # --raw keeps the full-size colour frame; otherwise shrink to the training crop.
+                if raw:
+                    to_save = frame
+                else:
+                    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+                    to_save = cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
+                filename = f"frame_{index:05d}.png"
+                if not cv2.imwrite(str(output / filename), to_save):
+                    raise RuntimeError(f"Could not save {filename}")
+                writer.writerow((index, received_ns, frame.shape[1], frame.shape[0], filename))
+                manifest.flush()
+                index += 1
+        finally:
+            camera.release()
+    print(f"Saved {index} frames and frames.csv to {output}")
 
 
 def main():
