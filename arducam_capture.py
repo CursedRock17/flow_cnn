@@ -32,7 +32,14 @@ def capture(device, output, frame_count=None, seconds=None, raw=False, width=640
         while seconds is not None or index < frame_count:
             if seconds is not None and time.monotonic() - start >= seconds:
                 break
+            # A handheld camera cable can flex and drop a frame or two; retry briefly
+            # before giving up, instead of losing the whole recording to one glitch.
             ok, frame = camera.read()
+            retries = 0
+            while not ok and retries < 10:
+                time.sleep(0.05)
+                ok, frame = camera.read()
+                retries += 1
             if not ok:
                 raise RuntimeError(f"Camera stopped before frame {index}")
             received_ns = time.time_ns()
