@@ -17,6 +17,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+camera = ["opencv-python-headless>=4.8"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
