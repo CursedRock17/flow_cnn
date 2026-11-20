@@ -104,7 +104,9 @@ def run(checkpoint, camera_device, output, seconds, save_frames, device):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoint", type=Path, default=DEFAULT_CHECKPOINT)
-    parser.add_argument("--camera", type=int, default=4, help="camera index, /dev/videoN")
+    parser.add_argument(
+        "--camera", type=int, help="/dev/videoN number; default finds the Arducam by its stable name"
+    )
     parser.add_argument("--seconds", type=float, help="stop after this long; default runs until Ctrl+C")
     parser.add_argument("--output", type=Path)
     parser.add_argument(

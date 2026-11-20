@@ -3,21 +3,44 @@
 import argparse
 import csv
 from datetime import datetime
+import glob
 from pathlib import Path
 import time
 
 import cv2
 
 
-def open_camera(device, width=640, height=480):
+# udev's stable name for the Arducam's capture node. /dev/videoN numbers move
+# between reboots (the Arducam has been both video0 and video6 on the drone,
+# with the RealSense taking the others), but this name does not.
+ARDUCAM_GLOB = "/dev/v4l/by-id/*Arducam*-video-index0"
+
+
+def camera_path(device=None):
+    # No device given: find the Arducam by name. An integer N still selects /dev/videoN.
+    if device is not None:
+        return f"/dev/video{device}"
+    matches = sorted(glob.glob(ARDUCAM_GLOB))
+    if not matches:
+        raise RuntimeError(
+            f"No Arducam found at {ARDUCAM_GLOB}; check its USB cable "
+            "(sudo dmesg | grep -i arducam) or pass a /dev/videoN number"
+        )
+    return matches[0]
+
+
+def open_camera(device=None, width=640, height=480, fourcc="MJPG"):
     # Force V4L2 by device path; OpenCV's default GStreamer backend fails to
     # open this camera by bare index on this machine.
-    camera = cv2.VideoCapture(f"/dev/video{device}", cv2.CAP_V4L2)
+    path = camera_path(device)
+    camera = cv2.VideoCapture(path, cv2.CAP_V4L2)
     if not camera.isOpened():
-        raise RuntimeError(f"Could not open camera device {device}")
-    # Uncompressed YUYV avoids an intermittent empty-buffer crash this OpenCV
-    # build hits decoding MJPG over a long-running V4L2 stream.
-    camera.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*"YUYV"))
+        raise RuntimeError(f"Could not open camera {path}")
+    # MJPG by default: on the drone this camera shares a USB 2.0 hub with a
+    # streaming RealSense, and uncompressed YUYV then never delivers a frame
+    # (read() blocks with a select() timeout). MJPG ran 3000 frames cleanly
+    # there. YUYV remains an option for a camera alone on its bus.
+    camera.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*fourcc))
     # The driver otherwise defaults to the camera's largest mode (e.g. 1280x800).
     camera.set(cv2.CAP_PROP_FRAME_WIDTH, width)
     camera.set(cv2.CAP_PROP_FRAME_HEIGHT, height)
@@ -28,14 +51,24 @@ def open_camera(device, width=640, height=480):
     return camera
 
 
+def _read_once(camera):
+    # A USB transfer error (kernel: uvcvideo "-71") can hand OpenCV an empty MJPG
+    # buffer, and this OpenCV build raises instead of returning ok=False. Treat
+    # that as a dropped frame so the retry loop handles it.
+    try:
+        return camera.read()
+    except cv2.error:
+        return False, None
+
+
 def read_frame(camera):
     # A handheld camera cable can flex and drop a frame or two; retry briefly
     # before giving up, instead of losing the whole recording to one glitch.
-    ok, frame = camera.read()
+    ok, frame = _read_once(camera)
     retries = 0
     while not ok and retries < 10:
         time.sleep(0.05)
-        ok, frame = camera.read()
+        ok, frame = _read_once(camera)
         retries += 1
     return frame if ok else None
 
@@ -46,10 +79,12 @@ def training_frame(frame):
     return cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
 
 
-def capture(device, output, frame_count=None, seconds=None, raw=False, width=640, height=480):
+def capture(
+    device, output, frame_count=None, seconds=None, raw=False, width=640, height=480, fourcc="MJPG"
+):
     # Create a fresh folder so this capture cannot overwrite earlier frames.
     output.mkdir(parents=True, exist_ok=False)
-    camera = open_camera(device, width, height)
+    camera = open_camera(device, width, height, fourcc)
 
     start = time.monotonic()
     index = 0
@@ -84,7 +119,9 @@ def capture(device, output, frame_count=None, seconds=None, raw=False, width=640
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--device", type=int, default=4, help="OpenCV camera index")
+    parser.add_argument(
+        "--device", type=int, help="/dev/videoN number; default finds the Arducam by its stable name"
+    )
     parser.add_argument("--frames", type=int, default=30, help="ignored when --seconds is given")
     parser.add_argument("--seconds", type=float, help="record for a duration instead of a fixed frame count")
     parser.add_argument(
@@ -92,6 +129,12 @@ def main():
     )
     parser.add_argument("--width", type=int, default=640, help="requested camera capture width")
     parser.add_argument("--height", type=int, default=480, help="requested camera capture height")
+    parser.add_argument(
+        "--fourcc",
+        default="MJPG",
+        choices=["YUYV", "MJPG"],
+        help="camera pixel format; MJPG fits beside the drone's streaming RealSense, YUYV does not",
+    )
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if args.frames < 1:
@@ -111,6 +154,7 @@ def main():
         raw=args.raw,
         width=args.width,
         height=args.height,
+        fourcc=args.fourcc,
     )
 
 
