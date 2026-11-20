@@ -1,241 +1,208 @@
 # CNN drone velocity
 
-This repository contains the Convolutional Neural Network (CNN) Architecture through PyTorch, data processing, training, evaluation, feature
-inspection, and plotting code for estimating drone velocity from image pairs. This repository will allow you to capture and analyze your datasets, then save those `.pt` models.
+PyTorch code for estimating a drone's forward/right velocity from pairs of
+downward-facing camera images, plus the capture, conversion, training,
+evaluation and inspection tools around it. Ground truth comes from the Vicon
+system in the UMD MATRIX Lab Oasis (see `resources/experiment_info.md`).
 
-## Workflow
+## Status (November 2026)
 
-1. Record a flight on the Jetson with `vicon_recorder.py`, then convert it with
-   `python -m flow_cnn.recording` into the NPZ format described below (see
-   "Recording a flight with Vicon").
-2. Train a baseline or attention model with separate training and validation
-   flights. The trainer saves the best checkpoint as `model.pt`.
-3. Review `history.json` and `report.json`, or evaluate the checkpoint on a
-   separate test flight and make plots.
-4. Load `model.pt` in the drone's runtime or another application. The checkpoint
-   stores PyTorch weights and metadata; the application also needs this package's
-   model definition and the same image preprocessing.
+| Piece | State |
+|---|---|
+| Model, training, evaluation, plots | Working; trained on the `data/sim-250` simulation campaign |
+| Jetson camera capture (`arducam_capture.py`) | Working; 3000-frame / ~100 s captures with no dropped frames |
+| Camera intrinsics (`camera_calibration.py`) | Done; result in `calibrated_ov9281.npz` |
+| Vicon logging | Done on the laptop with `vicon_pose_logger`, clocks synced with chrony |
+| Laptop Vicon CSV + Jetson frames → training NPZ | **Not implemented yet.** `flow_cnn.recording` only reads `vicon_recorder.py` sessions |
+| Camera latency, camera-to-body yaw offset | Not measured yet |
 
-For a camera-only sample, `arducam_capture.py` saves resized grayscale PNGs and
-a CSV with host receive times. It does not record Vicon poses or create a training
-NPZ; use `vicon_recorder.py` for training flights.
-It requires OpenCV in the Python environment; install it with the `camera` extra
-(`python -m pip install -e '.[camera]'`), then run:
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `arducam_capture.py` | Jetson camera capture: PNG frames + `frames.csv` with wall-clock receive times |
+| `camera_calibration.py` | Checkerboard (10×6 inner corners) intrinsic calibration |
+| `calibrated_ov9281.npz` | Calibration output: `camera_matrix`, `dist_coeffs`, `rms_reprojection_error`, `image_size` |
+| `vicon_recorder.py` | Older all-on-Jetson recorder (camera + ROS 2 `vrpn_mocap`); see "Legacy" below |
+| `image_capture.py` | Early capture script; not part of the current workflow |
+| `src/flow_cnn/` | The package: `model`, `train`, `evaluate`, `visualize`, `data`, `preprocess`, `recording`, `inspect_features`, `stress_replay`, `compare_attention`, `render_architecture` |
+| `src/flow_cnn/temp/` | Scratch scripts (e.g. a live camera viewer) |
+| `captures/` | Camera captures (not training data) |
+| `data/sim-250/` | Simulation flights, split into train/validation/test (read-only inputs) |
+| `runs/` | Training outputs |
+| `docs/superpowers/` | Design spec and plan for the camera + Vicon NPZ adapter |
+
+## Install
 
 ```bash
-python3 arducam_capture.py --device 4 --frames 30 \
-  --output captures/arducam_sample
-```
-
-## Install and use
-
-Create and activate a virtual environment, then install this package and its
-test dependencies:
-
-```bash
-python3 -m venv .venv
+python3 -m venv --system-site-packages .venv   # system OpenCV/PyTorch on the Jetson
 source .venv/bin/activate
 python -m pip install -e '.[test]'
 python3 -m pytest
-python3 -m flow_cnn.train --help
-python3 -m flow_cnn.evaluate --help
 ```
 
-Use the PyTorch build that matches your machine. Activate `.venv` whenever you
-work with this repository. Training and evaluation take explicit input and
-output paths; they do not move or overwrite datasets.
+Use the PyTorch build that matches your machine. On the Jetson, keep the system
+OpenCV. The `camera` extra installs pip's `opencv-python-headless`, which would
+shadow it, so add `camera` only on a machine with no OpenCV.
+
+## Capturing camera data on the Jetson
+
+The camera is an Arducam OV9281 on `/dev/video0`. Plug it straight into the
+Jetson, not through a shared hub.
 
 ```bash
-python3 -m flow_cnn.train /path/to/new-training-run \
+python3 arducam_capture.py --device 0 --frames 1800 --output captures/<run-id>
+python3 arducam_capture.py --device 0 --seconds 60  --output captures/<run-id>
+```
+
+- Frames are saved as 64×64 grayscale centre-square crops, the same
+  preprocessing the model uses (`flow_cnn.preprocess.square_crop_resize`).
+  Use `--raw` to keep full-size colour frames instead, for example for calibration.
+- `frames.csv` holds `frame, host_receive_time_unix_ns, source_width,
+  source_height, file`. Each row is written as soon as its frame is saved, so an
+  interrupted capture keeps its timestamps.
+- The output folder must not already exist, so captures are never overwritten.
+  Without `--output`, the folder is `captures/arducam_<date>_<time>`.
+- Defaults are MJPG at 640×480. On the drone the camera shares a USB 2.0 hub
+  with the RealSense, which a cuVSLAM ROS node streams from boot. Uncompressed
+  YUYV doesn't fit beside it and times out (`select() timeout`). `--fourcc YUYV`
+  only works when the camera is alone on its bus.
+
+Camera settings that matter on this Jetson, and why `arducam_capture.py` uses them:
+
+- Open the camera through V4L2 by device path. OpenCV's default GStreamer
+  backend hangs when it opens the camera by index.
+- Use a single-buffer queue (`CAP_PROP_BUFFERSIZE=1`). The default queue
+  deadlocks after 4 frames, with `uvcvideo ... Non-zero status (-71)` in `dmesg`.
+- Use MJPG on the drone. YUYV needs too much USB bandwidth next to the RealSense.
+- A dropped frame is retried up to 10 times before the capture stops.
+
+## Recording a test with Vicon
+
+The laptop receives Vicon poses and is the time server. The Jetson syncs its
+clock to the laptop with chrony, so camera frames (Jetson clock) and poses
+(laptop clock) share one time base. Pair the two datasets by timestamp. Folder
+names only tell you which files belong together.
+
+Give each test one run ID, made once on the laptop, in the form
+`<YYYYmmdd_HHMMSS>_<label>`, for example `20261116_141500_motion_01`. Use it
+both for the laptop experiment folder and for the Jetson `captures/` folder.
+
+1. **Check sync.** `chronyc sources -v` on the Jetson must show the laptop line
+   starting with `^*`. Save `date -Ins; chronyc tracking; chronyc sources -v`
+   into the run folder on both machines before and after the run.
+2. **Laptop:** start the Vicon logger first:
+   ```bash
+   ./vicon_pose_logger 192.168.100.10:801 <subject> <segment> "$EXP/vicon.csv"
+   ```
+3. **Jetson:** capture:
+   ```bash
+   python3 arducam_capture.py --device 0 --frames 1800 --output captures/<run-id>
+   ```
+4. **Laptop:** after the capture finishes, stop the logger with Ctrl+C, then copy
+   the capture into the experiment folder:
+   ```bash
+   rsync -a jetson@10.42.0.1:~/Documents/flow_cnn/captures/<run-id>/ "$EXP/camera/"
+   ```
+5. Write a short `notes.txt` describing what happened, e.g. "still 20 s, two lifts".
+
+The finished experiment folder holds `vicon.csv`, `camera/frames.csv` plus the
+frames, the chrony snapshots from both machines, and `notes.txt`.
+
+## Training and evaluation
+
+Training and evaluation take explicit input and output paths, and never move or
+overwrite datasets. Each training run creates a new output directory.
+
+```bash
+python3 -m flow_cnn.train runs/<new-run> \
   --architecture attention --epochs 30 \
-  --train /path/to/train-flight.npz --val /path/to/validation-flight.npz
-python3 -m flow_cnn.evaluate /path/to/new-training-run/model.pt \
-  /path/to/test-flight.npz /path/to/new-evaluation
+  --train /path/to/train/*.npz --val /path/to/validation/*.npz
+python3 -m flow_cnn.evaluate runs/<new-run>/model.pt /path/to/test.npz runs/<new-eval>
+python3 -m flow_cnn.visualize /path/to/test.npz runs/<new-eval>/predictions.npz \
+  runs/<new-run>/history.json runs/<new-viz>
+tensorboard --logdir runs/<new-run>/tensorboard
 ```
 
-Set `--architecture baseline` to use the original CNN. Both models take the same
-inputs and return signed forward and right velocities. Checkpoints without
-architecture metadata load as baseline models.
+- `--architecture baseline` gives the original CNN. Both architectures take the
+  same input and return signed forward and right velocities. Checkpoints saved
+  without an architecture field load as baseline.
+- A run directory contains `model.pt` (the best validation vector RMSE),
+  `history.json` (per-epoch metrics), `report.json`, `selection.json`
+  (accepted pairs per flight) and TensorBoard events. Metrics are not sent to W&B.
+- CPU defaults: 4 threads, batch size 128, Adam with learning rate 1e-3, seed 7.
+  Flights stream one at a time as uint8, so memory use is bounded by the largest
+  single flight.
+- Height filter: the default is 1.2–2.0 m. For the sim campaign use
+  `--min-height 0.3 --max-height 5.2`. New checkpoints store `height_range_m`,
+  and `evaluate` reuses it.
+- Keep `data/sim-250/test` out of model selection.
 
-Each training run creates a new output directory. It contains `model.pt` from
-the epoch with the best validation vector RMSE, `history.json` with the training
-and validation metrics for every epoch, and `report.json` with a run summary.
-The trainer prints progress to the console and writes JSON files plus TensorBoard
-events for training MSE and validation vector RMSE. It does not send metrics to
-W&B. Start TensorBoard with:
+Offline analysis of a frozen model: `flow_cnn.inspect_features`,
+`flow_cnn.stress_replay` and `flow_cnn.compare_attention` apply synthetic pixel
+disturbances to recorded flights. They are not new flight tests.
 
-```bash
-tensorboard --logdir /path/to/new-training-run/tensorboard
-```
+### Using a checkpoint
 
-Open the local address printed by TensorBoard to view the training curves.
-
-To evaluate a checkpoint on a held-out flight and plot its predictions alongside
-the training curve, run:
-
-```bash
-python -m flow_cnn.evaluate /path/to/run/model.pt \
-  /path/to/test-flight.npz /path/to/evaluation
-python -m flow_cnn.visualize /path/to/test-flight.npz \
-  /path/to/evaluation/predictions.npz /path/to/run/history.json \
-  /path/to/visualization
-```
-
-The `.pt` file is a PyTorch checkpoint, not a standalone program. A separate
-inference app can load it with `flow_cnn.model.load_model`, then pass in the same
-two-frame, 64×64 grayscale input used during training, built with
-`flow_cnn.preprocess.square_crop_resize`:
+`model.pt` holds PyTorch weights and metadata, not a standalone program. Feed it
+the same two-frame 64×64 grayscale input used in training:
 
 ```python
 import torch
 from flow_cnn.model import load_model
 
-model = load_model("/path/to/run/model.pt")
-
-def predict_velocity(image_pair):
-    # image_pair has shape (1, 2, 64, 64) and pixel values scaled to 0–1.
-    with torch.inference_mode():
-        return model(image_pair)
+model = load_model("runs/<run>/model.pt")
+with torch.inference_mode():
+    velocity = model(image_pair)   # image_pair: (1, 2, 64, 64), values 0–1
 ```
 
-## Recording a flight with Vicon
-
-Recording runs on the Jetson Orin Nano (JetPack 6, ROS 2 Humble). Vicon poses
-arrive over VRPN through `vrpn_mocap`; camera frames and poses are both stamped
-with the Jetson clock, so no clock sync between machines is needed.
-
-Set up once on the Jetson. The virtual environment must see the system `rclpy`
-and OpenCV:
-
-```bash
-sudo apt install ros-humble-vrpn-mocap
-python3 -m venv --system-site-packages .venv
-source .venv/bin/activate
-python -m pip install --no-deps -e .
-```
-
-For each flight, start the VRPN client in one terminal (leave
-`use_vrpn_timestamps` at its default `false`):
-
-```bash
-source /opt/ros/humble/setup.bash
-ros2 launch vrpn_mocap client.launch.yaml server:=<vicon-pc-ip> port:=3883
-```
-
-and record in another:
-
-```bash
-source /opt/ros/humble/setup.bash && source .venv/bin/activate
-python3 vicon_recorder.py --body <vicon-body-name> --scene-group 1 \
-  --seconds 120 --output recordings/flight_001
-```
-
-Use the same `--scene-group` number for flights that share a floor and lighting
-setup; `check_splits` then keeps them out of each other's splits. The recorder
-crops each frame to a centred square and stores it at 64×64, prints the frame
-rate it achieved, and warns if no Vicon poses arrived.
-
-Convert the session on any machine with this package installed:
-
-```bash
-python -m flow_cnn.recording recordings/flight_001 recordings/flight_001.npz \
-  --camera-latency 0
-```
-
-`--camera-latency` is the delay in seconds from exposure to the frame's host
-timestamp; 0 means it has not been measured yet. `--yaw-offset-deg` gives the
-camera's forward direction relative to the Vicon body's X axis (counter-clockwise),
-for example from the hand-eye calibration. The converter refuses Vicon data in
-millimetres or stamped on another clock, and prints how many image pairs pass the
-training filters.
-
-## Recording contract and current limitations
-
-NPZ recordings use these fields:
+## NPZ training format
 
 | Field | Meaning |
 |---|---|
-| `images` | N × 64 × 64 grayscale uint8 images |
+| `images` | N × 64 × 64 grayscale uint8 |
 | `image_times` | N capture timestamps, seconds |
-| `truth_times` | M reference-pose timestamps on the same clock |
-| `poses` | M × 7: x, y, z in metres, then quaternion x, y, z, w |
-| `seed` | Integer scene-group identifier, checked for split overlap |
-| `predictions` | K × 5: first/second image time, forward/right m/s, model-call milliseconds; empty (0,5) when absent |
+| `truth_times` | M pose timestamps on the same clock |
+| `poses` | M × 7: x, y, z in metres, then quaternion x, y, z, w (ENU) |
+| `seed` | Scene-group ID; flights sharing one are kept out of each other's splits |
+| `predictions` | K × 5: first/second image time, forward/right m/s, model ms; empty `(0, 5)` when absent |
 
-Pose coordinates use the ENU convention. The vehicle heading rotates the
-average velocity over each frame interval into forward/right axes. Frames in a
-pair must be 0.1 seconds apart, with a tolerance of 0.008 seconds. The default
-filters keep near-level flight with model-origin height from 1.2 to 2.0 m,
-vertical speed below 0.12 m/s, roll and pitch below 0.12 radians, and enough
-image contrast. These thresholds come from the original experiment setup and
-may not suit real flights.
+Labels average the Vicon velocity over each frame interval and rotate it into
+forward/right axes by vehicle heading. A pair's frames must be 0.1 s apart
+(±0.008 s). Default filters keep near-level flight: vertical speed below
+0.12 m/s, roll and pitch below 0.12 rad, the height range above, and enough
+image contrast. These thresholds come from the original experiment and may not
+suit real flights.
 
-`vicon_recorder.py` and `flow_cnn.recording` provide synchronized timestamps and
-the shared camera preprocessing, but the camera latency and the camera-to-body
-yaw offset still have to be measured and passed to the converter. The older
-capture scripts do not produce the training format. The eligibility filters are
-unchanged and were set for the original experiment.
+## Legacy: all-on-Jetson recording (`vicon_recorder.py`)
+
+`vicon_recorder.py` records the camera together with ROS 2 `vrpn_mocap` poses,
+both stamped with the Jetson clock. `python -m flow_cnn.recording <session>
+<out>.npz --camera-latency 0 [--yaw-offset-deg D]` converts its output to the
+NPZ format. Today this is the only converter.
+
+The recorder predates the camera fixes above. It opens the camera by bare index
+and without the V4L2/YUYV/single-buffer settings, so expect the hangs described
+in the capture section until it is updated. It also needs
+`ros-humble-vrpn-mocap` and a sourced `/opt/ros/humble/setup.bash`.
 
 ## Architecture diagram
-
-To draw the historical baseline, provide any preprocessed pair of 64×64 grayscale
-images captured 0.1 seconds apart:
 
 ```bash
 python3 -m flow_cnn.render_architecture first.png second.png architecture.svg
 inkscape architecture.svg --export-type=png --export-filename=architecture.png
 ```
 
-The SVG contains both images. The renderer needs Pillow; convert it to PNG or PDF
-with Inkscape.
+The diagram draws the historical baseline, with attention marked as a proposed
+addition. It does not read a checkpoint. Update it by hand when the architecture
+changes.
 
-The diagram shows the historical baseline and marks attention as a proposed
-addition. It does not read a checkpoint or determine layer dimensions. Update it
-manually when documenting a different architecture.
+## Known limitations
 
-## Training the simulation campaign on CPU
-
-The recordings in `data/sim-250` remain read-only inputs. Training processes one
-flight at a time, keeps its pairs as uint8, and normalizes samples to 0–1 as they
-enter a batch. This bounds image memory by the largest individual recording,
-rather than the number of flights. It decompresses and selects each flight again
-on each epoch; that trades CPU time for lower memory use. Flights and pairs within
-each flight are shuffled reproducibly, not mixed in a single global shuffle.
-The architecture, 64×64 grayscale input, 0.1-second pairing interval, and
-forward/right velocity labels are unchanged.
-
-Start with a one-epoch timing run from this project directory:
-
-```bash
-.venv/bin/python -m flow_cnn.train runs/sim250-attention-timing \
-  --architecture attention --epochs 1 --min-height 0.3 --max-height 5.2 \
-  --train data/sim-250/train/*.npz --val data/sim-250/validation/*.npz
-```
-
-For the full run, use a new output directory and `--epochs 30`. The existing CPU
-settings are four PyTorch threads, batches of 128, Adam with learning rate 0.001,
-and seed 7. Leave `data/sim-250/test` out of model selection. Training writes
-TensorBoard events, the best checkpoint, history, and `selection.json` with the
-accepted pair count for every training and validation recording. Zero-pair flights
-are listed and skipped; a split with no usable pairs fails clearly.
-
-The 0.3–5.2 m bounds include measured heights around the requested 0.5–5 m flight
-conditions. These are data-selection bounds, not flight commands or safety limits.
-The old 1.2–2.0 m bounds remain the default when no flags are given. Vertical-speed,
-tilt, contrast, and timestamp checks remain unchanged, so some fast maneuvers or
-dark images can still be excluded. The selection audit in
-`data/sim-250-audit/selection.json` lists retained counts, and `sha256.json` records
-the source files for integrity checks.
-
-New checkpoints store `height_range_m`; `flow_cnn.evaluate` reads that range so
-training and evaluation use the same selection rules. Older checkpoints retain
-the original height selection. New checkpoints do not claim a fixed 1.5 m height.
-Other inspection utilities still use their existing selection defaults.
-
-These changes do not modify the NPZ recordings, real-camera capture, image
-preprocessing, label units, or coordinate conventions. Real-camera use still
-requires synchronized reference poses, a calibrated camera, and compatible frames.
-Image motion alone does not uniquely identify speed across unknown heights: the
-same apparent motion can correspond to different speeds and distances from the
-floor. This image-only model remains an experiment; broader simulation training
-is not evidence that its velocity estimates will transfer to the real drone.
+- The laptop Vicon CSV and the Jetson `frames.csv` cannot be turned into a
+  training NPZ yet. This converter is the next missing piece.
+- Camera latency (exposure to host timestamp) and the camera-to-body yaw offset
+  are unmeasured.
+- From images alone, speed and height can't be separated: the same image motion
+  can mean different speeds at different heights. Results from simulation
+  training are not evidence that the model will work on the real drone.
