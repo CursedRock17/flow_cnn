@@ -98,6 +98,31 @@ def predict_velocity(image_pair):
         return model(image_pair)
 ```
 
+## Shadow-mode evaluation during a mission
+
+`live_eval.py` runs a checkpoint on the live camera and logs its predictions; it
+sends nothing to the flight controller. It defaults to `models/best.pt` (see
+`models/best.json` for how it was chosen); pass `--checkpoint` for any other.
+
+```bash
+python3 live_eval.py --camera 4 --output recordings/live_001   # Ctrl+C to stop
+python3 live_eval.py --checkpoint runs/<study>/<job>/train/model.pt --seconds 300
+```
+
+The output folder holds frames and `frames.csv` in the `arducam_capture.py`
+layout, plus `predictions.csv`. Pair it with the Vicon CSV logged during the
+same flight, then score the logged predictions or re-score any other model:
+
+```bash
+python -m flow_cnn.import_flowdata recordings/live_001 vicon_live_001.csv \
+  recordings/live_001.npz --seed 101
+python -m flow_cnn.evaluate models/best.pt recordings/live_001.npz \
+  evaluations/live_001 --live
+```
+
+Use a seed not used for training. The model's run time per pair is logged in
+`model_ms`; the frame rate it achieved is printed at the end.
+
 ## Recording a flight with Vicon
 
 Recording runs on the Jetson Orin Nano (JetPack 6, ROS 2 Humble). Vicon poses

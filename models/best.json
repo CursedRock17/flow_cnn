@@ -1,0 +1,18 @@
+{
+  "source": "runs/ablation-20261120/real/depth_3/seed0/train/model.pt",
+  "chosen_by": "lowest real validation RMSE among real, real_aug and sim_to_real runs (test set not used)",
+  "variant": "depth_3",
+  "architecture": "attention",
+  "model_config": {
+    "widths": [
+      24,
+      32,
+      48
+    ]
+  },
+  "best_validation_rmse_mps": 0.4427562654018402,
+  "real_test_rmse_mps": 0.6072947382926941,
+  "real_test_zero_rmse_mps": 0.7982596158981323,
+  "preprocessing": "full 640x480 frame, grayscale, cv2.resize INTER_AREA to 64x64 (arducam_capture.training_frame)",
+  "caveats": "clock offset and camera yaw assumed 0; shadow mode only"
+}

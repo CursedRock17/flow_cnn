@@ -9,9 +9,7 @@ import time
 import cv2
 
 
-def capture(device, output, frame_count=None, seconds=None, raw=False, width=640, height=480):
-    # Create a fresh folder so this capture cannot overwrite earlier frames.
-    output.mkdir(parents=True, exist_ok=False)
+def open_camera(device, width=640, height=480):
     # Force V4L2 by device path; OpenCV's default GStreamer backend fails to
     # open this camera by bare index on this machine.
     camera = cv2.VideoCapture(f"/dev/video{device}", cv2.CAP_V4L2)
@@ -27,6 +25,31 @@ def capture(device, output, frame_count=None, seconds=None, raw=False, width=640
     # exactly 4 frames (uvcvideo logs "Non-zero status (-71)" and every read
     # times out from then on); a single-buffer queue streams indefinitely.
     camera.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+    return camera
+
+
+def read_frame(camera):
+    # A handheld camera cable can flex and drop a frame or two; retry briefly
+    # before giving up, instead of losing the whole recording to one glitch.
+    ok, frame = camera.read()
+    retries = 0
+    while not ok and retries < 10:
+        time.sleep(0.05)
+        ok, frame = camera.read()
+        retries += 1
+    return frame if ok else None
+
+
+def training_frame(frame):
+    # The 64x64 grayscale frame the real training data was recorded with.
+    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    return cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
+
+
+def capture(device, output, frame_count=None, seconds=None, raw=False, width=640, height=480):
+    # Create a fresh folder so this capture cannot overwrite earlier frames.
+    output.mkdir(parents=True, exist_ok=False)
+    camera = open_camera(device, width, height)
 
     start = time.monotonic()
     index = 0
@@ -42,23 +65,12 @@ def capture(device, output, frame_count=None, seconds=None, raw=False, width=640
             while seconds is not None or index < frame_count:
                 if seconds is not None and time.monotonic() - start >= seconds:
                     break
-                # A handheld camera cable can flex and drop a frame or two; retry briefly
-                # before giving up, instead of losing the whole recording to one glitch.
-                ok, frame = camera.read()
-                retries = 0
-                while not ok and retries < 10:
-                    time.sleep(0.05)
-                    ok, frame = camera.read()
-                    retries += 1
-                if not ok:
+                frame = read_frame(camera)
+                if frame is None:
                     raise RuntimeError(f"Camera stopped before frame {index}")
                 received_ns = time.time_ns()
                 # --raw keeps the full-size colour frame; otherwise shrink to the training crop.
-                if raw:
-                    to_save = frame
-                else:
-                    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
-                    to_save = cv2.resize(gray, (64, 64), interpolation=cv2.INTER_AREA)
+                to_save = frame if raw else training_frame(frame)
                 filename = f"frame_{index:05d}.png"
                 if not cv2.imwrite(str(output / filename), to_save):
                     raise RuntimeError(f"Could not save {filename}")
