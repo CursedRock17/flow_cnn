@@ -102,3 +102,32 @@ def test_training_checkpoint_and_evaluation_share_height_selection(tmp_path):
     report = json.loads((tmp_path / "evaluation/report.json").read_text())
     assert report["eligible_pairs"] == report["evaluated_pairs"] == 6
     assert list((output / "tensorboard").glob("events.*"))
+
+
+def test_preloaded_split_matches_streamed_pairs(tmp_path):
+    # The GPU path must feed the same pixels and labels as the streaming path.
+    from flow_cnn.train import PreloadedSplit, batches, predict
+
+    file, low = tmp_path / "flight.npz", tmp_path / "low.npz"
+    recording(file)
+    recording(low, height=0.45, seed=2)
+    images, labels, _, _ = flight_pairs(file)
+    data = PreloadedSplit([file, low], (1.2, 2.0))
+    assert data.flight_counts == {str(file): 6, str(low): 0}
+    x, y = zip(*batches(data, "cpu", batch_size=4))
+    np.testing.assert_array_equal(torch.cat(x), images.astype(np.float32) / 255)
+    np.testing.assert_array_equal(torch.cat(y), labels)
+    model = torch.nn.Sequential(torch.nn.Flatten(), torch.nn.Linear(2 * 64 * 64, 2))
+    np.testing.assert_allclose(
+        predict(model, data), predict(model, dataset([file, low])), rtol=1e-6
+    )
+
+
+def test_augment_keeps_range_and_leaves_some_pairs_untouched():
+    from flow_cnn.train import augment
+
+    x = torch.rand(256, 2, 64, 64)
+    out = augment(x, torch.Generator().manual_seed(0))
+    assert out.shape == x.shape and 0 <= out.min() and out.max() <= 1
+    unchanged = (out == x).flatten(1).all(dim=1)
+    assert 0.3 < unchanged.float().mean() < 0.7

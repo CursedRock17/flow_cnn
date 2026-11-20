@@ -1,5 +1,6 @@
 """Saved observer checkpoints preserve image-only predictions."""
 
+import pytest
 import torch
 
 from flow_cnn.model import VelocityCNN, load_model
@@ -62,3 +63,32 @@ def test_unknown_architecture_is_rejected(tmp_path):
     )
     with pytest.raises(ValueError, match="architecture"):
         load_model(p)
+
+
+@pytest.mark.parametrize(
+    "config",
+    [
+        {"widths": [24, 32, 48]},
+        {"widths": [12, 16, 24, 32, 48], "first_kernel": 7},
+        {"heads": 4, "positional": True},
+        {"input_norm": False},
+    ],
+)
+def test_configured_attention_checkpoint_reloads(tmp_path, config):
+    # Ablation variants must rebuild from the settings stored in the checkpoint.
+    torch.manual_seed(7)
+    model = VelocityCNN(attention=True, **config).eval()
+    x = torch.rand(3, 2, 64, 64)
+    p = tmp_path / "variant.pt"
+    torch.save(
+        {
+            "state_dict": model.state_dict(),
+            "pair_dt": 0.1,
+            "image_size": 64,
+            "architecture": "attention",
+            "model_config": config,
+        },
+        p,
+    )
+    with torch.inference_mode():
+        torch.testing.assert_close(load_model(p)(x), model(x))
