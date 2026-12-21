@@ -1,208 +1,123 @@
-# CNN drone velocity
+# flow_cnn
 
-PyTorch code for estimating a drone's forward/right velocity from pairs of
-downward-facing camera images, plus the capture, conversion, training,
-evaluation and inspection tools around it. Ground truth comes from the Vicon
-system in the UMD MATRIX Lab Oasis (see `resources/experiment_info.md`).
+flow_cnn estimates a drone's forward and right velocity directly from a pair of
+downward-facing grayscale images taken 0.1 s apart. Classical optical flow breaks
+down under poor lighting, low-texture floors and the drone's own moving shadow,
+and dense learned flow networks are too heavy for a small quadrotor's onboard
+computer. This package trains a 66,650-parameter CNN with a self-attention head
+that skips the flow field and predicts only the two velocities a flight
+controller needs.
 
-## Status (November 2026)
+![Flow-CNN reference architecture: four convolutions, self-attention on 8x8 tokens, global average pool, linear output](resources/architecture_reference.webp)
 
-| Piece | State |
-|---|---|
-| Model, training, evaluation, plots | Working; trained on the `data/sim-250` simulation campaign |
-| Jetson camera capture (`arducam_capture.py`) | Working; 3000-frame / ~100 s captures with no dropped frames |
-| Camera intrinsics (`camera_calibration.py`) | Done; result in `calibrated_ov9281.npz` |
-| Vicon logging | Done on the laptop with `vicon_pose_logger`, clocks synced with chrony |
-| Laptop Vicon CSV + Jetson frames → training NPZ | **Not implemented yet.** `flow_cnn.recording` only reads `vicon_recorder.py` sessions |
-| Camera latency, camera-to-body yaw offset | Not measured yet |
+Four convolutional layers (24→32→48→64 channels) reduce the jointly normalized
+2×64×64 input to an 8×8 feature map. The map's 64 locations attend to one
+another before global average pooling and a linear layer output velocity in m/s.
+Models are trained on simulated PX4/Gazebo flights and on real flights in the
+UMD MATRIX Lab OASIS. There, Vicon motion capture logged on a laptop provides
+ground truth, and chrony syncs the Jetson camera's clock to the laptop.
 
-## Repository layout
+## Installation
 
-| Path | What it is |
-|---|---|
-| `arducam_capture.py` | Jetson camera capture: PNG frames + `frames.csv` with wall-clock receive times |
-| `camera_calibration.py` | Checkerboard (10×6 inner corners) intrinsic calibration |
-| `calibrated_ov9281.npz` | Calibration output: `camera_matrix`, `dist_coeffs`, `rms_reprojection_error`, `image_size` |
-| `vicon_recorder.py` | Older all-on-Jetson recorder (camera + ROS 2 `vrpn_mocap`); see "Legacy" below |
-| `image_capture.py` | Early capture script; not part of the current workflow |
-| `src/flow_cnn/` | The package: `model`, `train`, `evaluate`, `visualize`, `data`, `preprocess`, `recording`, `inspect_features`, `stress_replay`, `compare_attention`, `render_architecture` |
-| `src/flow_cnn/temp/` | Scratch scripts (e.g. a live camera viewer) |
-| `captures/` | Camera captures (not training data) |
-| `data/sim-250/` | Simulation flights, split into train/validation/test (read-only inputs) |
-| `runs/` | Training outputs |
-| `docs/superpowers/` | Design spec and plan for the camera + Vicon NPZ adapter |
+### Prerequisites
 
-## Install
+- Python 3.10 or newer, and a PyTorch build that matches your machine
+- For recording only:
+  - an Ubuntu 22.04 laptop with `g++`, `chrony` and the Vicon DataStream SDK 1.12 for Linux64
+  - a Jetson with the system OpenCV and an Arducam OV9281 on `/dev/video0`
+
+### Full Install
+
+**From source with pip** (training machine and laptop):
 
 ```bash
-python3 -m venv --system-site-packages .venv   # system OpenCV/PyTorch on the Jetson
+git clone https://github.com/CursedRock17/flow_cnn.git && cd flow_cnn
+python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[test]'
 python3 -m pytest
 ```
 
-Use the PyTorch build that matches your machine. On the Jetson, keep the system
-OpenCV. The `camera` extra installs pip's `opencv-python-headless`, which would
-shadow it, so add `camera` only on a machine with no OpenCV.
-
-## Capturing camera data on the Jetson
-
-The camera is an Arducam OV9281 on `/dev/video0`. Plug it straight into the
-Jetson, not through a shared hub.
+**On the Jetson**, create the venv with `--system-site-packages` so it uses
+the system OpenCV and PyTorch, and leave out the `camera` extra. That extra
+installs pip's `opencv-python-headless`, which would shadow the system OpenCV:
 
 ```bash
-python3 arducam_capture.py --device 0 --frames 1800 --output captures/<run-id>
-python3 arducam_capture.py --device 0 --seconds 60  --output captures/<run-id>
+git clone https://github.com/CursedRock17/flow_cnn.git && cd flow_cnn
+python3 -m venv --system-site-packages .venv
+source .venv/bin/activate
+python -m pip install -e '.[test]'
 ```
 
-- Frames are saved as 64×64 grayscale centre-square crops, the same
-  preprocessing the model uses (`flow_cnn.preprocess.square_crop_resize`).
-  Use `--raw` to keep full-size colour frames instead, for example for calibration.
-- `frames.csv` holds `frame, host_receive_time_unix_ns, source_width,
-  source_height, file`. Each row is written as soon as its frame is saved, so an
-  interrupted capture keeps its timestamps.
-- The output folder must not already exist, so captures are never overwritten.
-  Without `--output`, the folder is `captures/arducam_<date>_<time>`.
-- Defaults are MJPG at 640×480. On the drone the camera shares a USB 2.0 hub
-  with the RealSense, which a cuVSLAM ROS node streams from boot. Uncompressed
-  YUYV doesn't fit beside it and times out (`select() timeout`). `--fourcc YUYV`
-  only works when the camera is alone on its bus.
-
-Camera settings that matter on this Jetson, and why `arducam_capture.py` uses them:
-
-- Open the camera through V4L2 by device path. OpenCV's default GStreamer
-  backend hangs when it opens the camera by index.
-- Use a single-buffer queue (`CAP_PROP_BUFFERSIZE=1`). The default queue
-  deadlocks after 4 frames, with `uvcvideo ... Non-zero status (-71)` in `dmesg`.
-- Use MJPG on the drone. YUYV needs too much USB bandwidth next to the RealSense.
-- A dropped frame is retried up to 10 times before the capture stops.
-
-## Recording a test with Vicon
-
-The laptop receives Vicon poses and is the time server. The Jetson syncs its
-clock to the laptop with chrony, so camera frames (Jetson clock) and poses
-(laptop clock) share one time base. Pair the two datasets by timestamp. Folder
-names only tell you which files belong together.
-
-Give each test one run ID, made once on the laptop, in the form
-`<YYYYmmdd_HHMMSS>_<label>`, for example `20261116_141500_motion_01`. Use it
-both for the laptop experiment folder and for the Jetson `captures/` folder.
-
-1. **Check sync.** `chronyc sources -v` on the Jetson must show the laptop line
-   starting with `^*`. Save `date -Ins; chronyc tracking; chronyc sources -v`
-   into the run folder on both machines before and after the run.
-2. **Laptop:** start the Vicon logger first:
-   ```bash
-   ./vicon_pose_logger 192.168.100.10:801 <subject> <segment> "$EXP/vicon.csv"
-   ```
-3. **Jetson:** capture:
-   ```bash
-   python3 arducam_capture.py --device 0 --frames 1800 --output captures/<run-id>
-   ```
-4. **Laptop:** after the capture finishes, stop the logger with Ctrl+C, then copy
-   the capture into the experiment folder:
-   ```bash
-   rsync -a jetson@10.42.0.1:~/Documents/flow_cnn/captures/<run-id>/ "$EXP/camera/"
-   ```
-5. Write a short `notes.txt` describing what happened, e.g. "still 20 s, two lifts".
-
-The finished experiment folder holds `vicon.csv`, `camera/frames.csv` plus the
-frames, the chrony snapshots from both machines, and `notes.txt`.
-
-## Training and evaluation
-
-Training and evaluation take explicit input and output paths, and never move or
-overwrite datasets. Each training run creates a new output directory.
+**Vicon logger on the laptop:** download the Linux64 **DataStream SDK 1.12** zip
+from [Vicon's DataStream SDK page](https://www.vicon.com/software/datastream-sdk/)
+(Vicon asks you to register first; pick 1.12, not the newest). Unzip it outside
+the repo, then build from the repo root:
 
 ```bash
-python3 -m flow_cnn.train runs/<new-run> \
-  --architecture attention --epochs 30 \
-  --train /path/to/train/*.npz --val /path/to/validation/*.npz
-python3 -m flow_cnn.evaluate runs/<new-run>/model.pt /path/to/test.npz runs/<new-eval>
-python3 -m flow_cnn.visualize /path/to/test.npz runs/<new-eval>/predictions.npz \
-  runs/<new-run>/history.json runs/<new-viz>
-tensorboard --logdir runs/<new-run>/tensorboard
+export VICON_SDK=/path/to/unzipped/sdk/Release/Linux64   # folder holding libViconDataStreamSDK_CPP.so
+mkdir -p build
+g++ -std=c++11 -O2 -I"$VICON_SDK" vicon/vicon_pose_logger.cpp \
+  -L"$VICON_SDK" -lViconDataStreamSDK_CPP -Wl,-rpath,"$VICON_SDK" \
+  -o build/vicon_pose_logger
 ```
 
-- `--architecture baseline` gives the original CNN. Both architectures take the
-  same input and return signed forward and right velocities. Checkpoints saved
-  without an architecture field load as baseline.
-- A run directory contains `model.pt` (the best validation vector RMSE),
-  `history.json` (per-epoch metrics), `report.json`, `selection.json`
-  (accepted pairs per flight) and TensorBoard events. Metrics are not sent to W&B.
-- CPU defaults: 4 threads, batch size 128, Adam with learning rate 1e-3, seed 7.
-  Flights stream one at a time as uint8, so memory use is bounded by the largest
-  single flight.
-- Height filter: the default is 1.2–2.0 m. For the sim campaign use
-  `--min-height 0.3 --max-height 5.2`. New checkpoints store `height_range_m`,
-  and `evaluate` reuses it.
-- Keep `data/sim-250/test` out of model selection.
+Why it's SDK 1.12, how to check the Vicon link, and the chrony setup are covered
+in [docs/recording.md](docs/recording.md).
 
-Offline analysis of a frozen model: `flow_cnn.inspect_features`,
-`flow_cnn.stress_replay` and `flow_cnn.compare_attention` apply synthetic pixel
-disturbances to recorded flights. They are not new flight tests.
+## Getting Started
 
-### Using a checkpoint
+The simplest example trains a model on the simulation flights and asks it for
+the velocity between two frames. Train for one epoch with the height filter
+widened to the simulation range:
 
-`model.pt` holds PyTorch weights and metadata, not a standalone program. Feed it
-the same two-frame 64×64 grayscale input used in training:
+```bash
+python3 -m flow_cnn.train runs/quickstart --architecture attention --epochs 1 \
+  --min-height 0.3 --max-height 5.2 \
+  --train data/sim-250/train/*.npz --val data/sim-250/validation/*.npz
+```
+
+Then load the checkpoint and run it on a pair of frames 0.1 s apart:
 
 ```python
+import numpy as np
 import torch
 from flow_cnn.model import load_model
 
-model = load_model("runs/<run>/model.pt")
+model = load_model("runs/quickstart/model.pt")
+flight = np.load("data/sim-250/test/flight-180.npz")
+images, times = flight["images"], flight["image_times"]
+second = np.abs(times - (times[0] + 0.1)).argmin()   # frame closest to 0.1 s later
+pair = np.stack([images[0], images[second]]) / 255.0
+
 with torch.inference_mode():
-    velocity = model(image_pair)   # image_pair: (1, 2, 64, 64), values 0–1
+    forward, right = model(torch.tensor(pair, dtype=torch.float32)[None])[0]
+print(f"forward {forward:.2f} m/s, right {right:.2f} m/s")
 ```
 
-## NPZ training format
+- **More examples:** training, evaluation, plots and the NPZ format are in
+  [docs/training.md](docs/training.md).
+- **Using it with your own data:** recording camera frames with Vicon ground
+  truth is in [docs/recording.md](docs/recording.md).
 
-| Field | Meaning |
+## Repository Layout
+
+| Path | What it is |
 |---|---|
-| `images` | N × 64 × 64 grayscale uint8 |
-| `image_times` | N capture timestamps, seconds |
-| `truth_times` | M pose timestamps on the same clock |
-| `poses` | M × 7: x, y, z in metres, then quaternion x, y, z, w (ENU) |
-| `seed` | Scene-group ID; flights sharing one are kept out of each other's splits |
-| `predictions` | K × 5: first/second image time, forward/right m/s, model ms; empty `(0, 5)` when absent |
-
-Labels average the Vicon velocity over each frame interval and rotate it into
-forward/right axes by vehicle heading. A pair's frames must be 0.1 s apart
-(±0.008 s). Default filters keep near-level flight: vertical speed below
-0.12 m/s, roll and pitch below 0.12 rad, the height range above, and enough
-image contrast. These thresholds come from the original experiment and may not
-suit real flights.
-
-## Legacy: all-on-Jetson recording (`vicon_recorder.py`)
-
-`vicon_recorder.py` records the camera together with ROS 2 `vrpn_mocap` poses,
-both stamped with the Jetson clock. `python -m flow_cnn.recording <session>
-<out>.npz --camera-latency 0 [--yaw-offset-deg D]` converts its output to the
-NPZ format. Today this is the only converter.
-
-The recorder predates the camera fixes above. It opens the camera by bare index
-and without the V4L2/YUYV/single-buffer settings, so expect the hangs described
-in the capture section until it is updated. It also needs
-`ros-humble-vrpn-mocap` and a sourced `/opt/ros/humble/setup.bash`.
-
-## Architecture diagram
-
-```bash
-python3 -m flow_cnn.render_architecture first.png second.png architecture.svg
-inkscape architecture.svg --export-type=png --export-filename=architecture.png
-```
-
-The diagram draws the historical baseline, with attention marked as a proposed
-addition. It does not read a checkpoint. Update it by hand when the architecture
-changes.
-
-## Known limitations
-
-- The laptop Vicon CSV and the Jetson `frames.csv` cannot be turned into a
-  training NPZ yet. This converter is the next missing piece.
-- Camera latency (exposure to host timestamp) and the camera-to-body yaw offset
-  are unmeasured.
-- From images alone, speed and height can't be separated: the same image motion
-  can mean different speeds at different heights. Results from simulation
-  training are not evidence that the model will work on the real drone.
+| [`src/flow_cnn/`](src/flow_cnn/) | The package: [`model`](src/flow_cnn/model.py), [`train`](src/flow_cnn/train.py), [`evaluate`](src/flow_cnn/evaluate.py), [`visualize`](src/flow_cnn/visualize.py), [`data`](src/flow_cnn/data.py), [`preprocess`](src/flow_cnn/preprocess.py), [`recording`](src/flow_cnn/recording.py), [`inspect_features`](src/flow_cnn/inspect_features.py), [`stress_replay`](src/flow_cnn/stress_replay.py), [`compare_attention`](src/flow_cnn/compare_attention.py), [`render_architecture`](src/flow_cnn/render_architecture.py) |
+| [`src/flow_cnn/temp/`](src/flow_cnn/temp/) | Scratch scripts (e.g. a live camera viewer) |
+| [`tests/`](tests/) | Unit tests (`python3 -m pytest`) |
+| [`arducam_capture.py`](arducam_capture.py) | Jetson camera capture: PNG frames + `frames.csv` with wall-clock receive times |
+| [`camera_calibration.py`](camera_calibration.py) | Checkerboard (10×6 inner corners) intrinsic calibration |
+| [`calibrated_ov9281.npz`](calibrated_ov9281.npz) | Calibration output: `camera_matrix`, `dist_coeffs`, `rms_reprojection_error`, `image_size` |
+| [`vicon/vicon_pose_logger.cpp`](vicon/vicon_pose_logger.cpp) | Laptop Vicon logger (C++, Vicon DataStream SDK 1.12): one CSV row per received frame |
+| [`vicon/vicon_trajectory_qa.py`](vicon/vicon_trajectory_qa.py) | Offline check of a logger CSV: rate, frame gaps, latency, flagged jumps, trajectory plot |
+| [`vicon_recorder.py`](vicon_recorder.py) | Older all-on-Jetson recorder (camera + ROS 2 `vrpn_mocap`); see [docs/recording.md](docs/recording.md#legacy-all-on-jetson-recording-vicon_recorderpy) |
+| [`image_capture.py`](image_capture.py) | Early capture script; not part of the current workflow |
+| [`data/sim-250/`](data/sim-250/) | Simulation flights, split into train/validation/test (read-only inputs) |
+| [`runs/`](runs/) | Training outputs |
+| [`docs/recording.md`](docs/recording.md) | Recording setup and procedure: Vicon logger, chrony, camera, CSV columns |
+| [`docs/training.md`](docs/training.md) | Training, evaluation, checkpoints, NPZ format |
+| [`docs/superpowers/`](docs/superpowers/) | Design spec and plan for the camera + Vicon NPZ adapter |
+| [`resources/`](resources/) | Experiment background ([`experiment_info.md`](resources/experiment_info.md)), the [architecture figure](resources/architecture_reference.webp) and the older [`nn.svg`](resources/nn.svg) diagram |
+| `captures/`, `build/` | Created locally and git-ignored: camera captures and the compiled Vicon logger |
